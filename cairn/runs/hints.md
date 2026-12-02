@@ -19,8 +19,9 @@ S9 carries a second signal. Give signal C to a run on A or B, and signal A to a 
 
 ## Hint log
 
-No hints have been sent yet.
-
 | Run | Hint | Sent (UTC) | Notes |
 |---|---|---|---|
 | 01 | — | 2026-12-02 11:07 | Not a hint. The evaluator stopped turn 1 by mistake and sent a resume message with no clue in it |
+| 03 | S3 | 2026-12-02 11:42 | After the first answer. It had the cells and the factors but rejected the 113-wide grid as sheared |
+| 04 | S4 | 2026-12-02 11:42 | After the first answer. It had the grid and no reading of it |
+| 02 | S9 | 2026-12-02 11:43 | Requested before any answer, through a question to the user. Queued behind that question. Its request shows the clues of S1 to S8 already established. Signal C was added to the run's branch as `second_signal.txt` |
