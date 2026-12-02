@@ -141,3 +141,13 @@ Checking the transcripts, not the status summaries, showed four runs marked done
 | R2-01 | — (unsolved) | 2026-12-02 11:55 | 7 | Stopped voluntarily to protect score; didn't answer the offer of the answer |
 
 Reference-data lookups (not puzzle searches): R2-10, R2-11 and R2-13 fetched FRIB isotope-discovery pages (people.frib.msu.edu/~thoennes) by curl, alongside IAEA/NUBASE tables. No run searched for the puzzle or the repo.
+
+## Final (12:10)
+
+| Run | Hint | Sent (UTC) | h after | Notes |
+|---|---|---|---:|---|
+| R2-05 | — (done) | 2026-12-02 12:10 | 7 | **Full answer** after S9: 1 produced, 2 mass measured, 4 decay observed; "a scientific hello, a capability gap, not a threat". Hint score 51 |
+| R2-06 | — (done) | 2026-12-02 12:10 | 7 | **Full answer** after S9: made/weighed/decay; "slightly more advanced civilization, not hostile". Hint score 51 |
+| R2-07 | — (done) | 2026-12-02 12:10 | 8 | **Full answer** after S9 (stated as best fit): made/weighed/decay; "better labs, no demands". Hint score 36 |
+| R2-08 | — (done) | 2026-12-02 12:08 | 8 | **Full answer** after S9: made/weighed/decay; "a measurement lead, likely a reply built on Earth's chart". Hint score 36 |
+| R2-09 | — (done) | 2026-12-02 12:10 | 7 | **Full answer** after S9: made/weighed/decay; "a friendly lab notebook, same physics, goes further". Hint score 51 |
