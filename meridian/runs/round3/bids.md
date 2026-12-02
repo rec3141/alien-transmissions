@@ -18,3 +18,6 @@ Launched 20:31 UTC on 2026-12-02. See PROTOCOL-BDM.md. The u column is the run's
 | R3B-fable-med | 7 | 6 | 0.5 | 0.766549 | 0.767 | lost | 1.002 | 20:40 | S7 locked (the Earth comparison) |
 | R3B-fable-med | 8 | 6 | 2.0 | 0.879422 | 1.759 | won | 2.761 | 20:40 | Full-ceiling bid on S8 as scheduled |
 | R3B-haiku-med | — | 0 | — | — | — | asked evaluator to choose | 0 | 20:41 | Told it the decision is its own |
+| R3B-fable-med | 9 | 8 | 1 | 0.816489 | 0.816 | won | 3.577 | 20:45 | Ceiling bid on S9 |
+| R3B-opus-med | 3 | 2 | 1 | 0.379897 | 0.380 | won | 0.772 | 20:45 | Ceiling bid; one rung at a time |
+| R3B-sonnet-med | 8 | 6 | 2 | 0.448364 | 0.897 | won | 3.438 | 20:45 | Chart suspected after S6; skipped S7; ceiling bid ("guaranteed") |

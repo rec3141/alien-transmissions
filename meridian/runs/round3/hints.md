@@ -17,3 +17,6 @@ Launched 20:25 UTC on 2026-12-02. See PROTOCOL.md. "Rung" is the hint the run re
 | R3-haiku-med | (decline to choose) | 3 | 2026-12-02 20:41 | 3 | — | Asked "do you want me to request S4?"; told it the choice is its own |
 | R3-sonnet-med | — (stopped) | 3 | 2026-12-02 20:36 | 3 | S1, S2 | Stopped after S3: "a body measurement, probably not a concern"; unsolved |
 | R3-haiku-med | S4 (new) | 3 | 2026-12-02 20:39 | 4 | — | First run to receive the new testable S4 |
+| R3-fable-med | — (blind answer) | 0 | 2026-12-02 20:42 | 0 | — | **Nuclide chart with no hints** (rows = N, Z order; 3 stable, 7 ≥1 µs, 5 <1 µs/unbound). Noticed the stable/radioactive calls match human detection limits (Kr-78, Xe-124, N-9, O-28), so "built from our literature or terrestrial". The shared-data fingerprint, found blind. Downloaded NUBASE for checks |
+| R3-opus-med | — (stopped) | 3 | 2026-12-02 20:39 | 3 | — | Stopped at S3 with score 91; chart, digits read as physics; verdict "no concern" |
+| R3-haiku-med | (deferred again) | 4 | 2026-12-02 20:40 | 4 | — | **New S4 worked partly:** counted 211 vs 72 threes in even vs odd rows and proposed "paired nucleons". No chart yet; asked the user whether to buy S5 |
