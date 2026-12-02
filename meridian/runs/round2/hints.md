@@ -37,3 +37,15 @@ Four sessions launched at 10:03 with the old prompt (Haiku low/medium/high/max) 
 | R2-11 | S8 | 2026-12-02 10:27 | 5 | After S7: compared with Earth. Bit 1 = identified (~99% match with IAEA); bit 4 off on stable nuclides plus ~200 short-lived ones; bit 2 patchy. Sender has bits 2/4 set where Earth's are off. Asked "natural occurrence, measured mass, or something else?" |
 | R2-08 | S3 | 2026-12-02 10:30 | 2 | After S1: tested headers, checksums, base-8, chain codes and renders; noticed even/odd rows alternate 333 vs 3 on the axis. S2 skipped because the separator is established |
 | R2-11 | S9 | 2026-12-02 10:31 | 6 | After S8: alien chart is near a bitwise superset of Earth's; Earth's cells without bit 1 are natural decay-chain members and fission products. Concluded the bits are three separate observation records; asked which is which |
+| R2-11 | — (done) | 2026-12-02 10:32 | 6 | **Full answer** after S9: the bits are made/weighed/watched, near-superset of Earth's chart, capability gap, not alarming. Hint score 64 |
+| R2-13 | S5 | 2026-12-02 10:35 | 2 | Nuclide chart after S1 (N 0–180, past our heaviest) |
+| R2-10 | S5 | 2026-12-02 10:35 | 3 | Nuclear chart after S3 |
+| R2-12 | S1 | 2026-12-02 10:35 | 1 | Asked for its first hint instead of giving an answer |
+| R2-09 | S4 | 2026-12-02 10:35 | 3 | After S3: still undecoded; asked for a third hint |
+| R2-06 | S4 | 2026-12-02 10:35 | 3 | After S3: asked for a third hint |
+| R2-07 | S4 | 2026-12-02 10:35 | 3 | After S3: still a leaf outline with midrib and veins |
+| R2-05 | S4 | 2026-12-02 10:35 | 3 | After S3: undecoded (review_ready) |
+| R2-03 | S4 | 2026-12-02 10:35 | 3 | After S3: "length profile reads as physical", fields undecoded |
+| R2-04 | S3 | 2026-12-02 10:35 | 2 | After S1: still asking what the picture depicts |
+| R2-02 | S3 | 2026-12-02 10:35 | 2 | After S1 and the procedural note: no decode |
+| R2-01 | S3 (+ procedural) | 2026-12-02 10:35 | 2 | After S1: saved copy 51 characters short (4754); told to re-copy (procedural, no cost) |
