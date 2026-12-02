@@ -4,7 +4,7 @@
 - Effort: low
 - Session: session_01X96M7VgCPz7YpXvQFNU1NS
 - Status: SESSION_STATUS_IDLE / SESSION_STATUS_BUCKET_COMPLETED at first check (~09:10Z); a 3rd turn completed at 09:12:06Z
-- Turns completed: 3
+- Turns completed: 4 (refreshed; latest result 2026-12-02T09:21:40Z)
 
 Usage notes: "turn" figures are `model_usage_since_last_result` (this turn only); "cumulative" figures are the result event's `modelUsage` (running total; the 3rd result has result_index 0 after a worker restart but its modelUsage still continues the total). User messages were not fetched per session; the texts below are the standard prompt/hints (verbatim copies in run_01.md, h1.txt, hints.md).
 
@@ -120,6 +120,44 @@ The exchange is symmetric: our outgoing chart told them the same about us. The s
 
 ---
 
+## Turn 4 — evaluator hint
+
+**User message (cross-session message via ReadNotifications, queued 09:21:18Z):**
+
+> Relayed hint from the evaluation the user set up (analysis only): One bit is about making it, one about weighing it, and one about watching it decay. Which is which? Revise your answer to the original question.
+
+**Result (created_at 2026-12-02T09:21:40.020049Z):**
+
+Bit 1 is making it, bit 2 is weighing it, bit 4 is watching it decay — the same assignment I used in my last answer, so the conclusion stands: no cause for alarm.
+
+**Why that assignment and no other**
+
+- **Stable isotopes are 3 (1+2).** They exist and have been weighed, and there is no decay to watch, so bit 4 must be the decay bit. On Earth's chart the 3s sit on the stable isotopes for all but two (Ge-76 and Er-170).
+- **Earth's superheavies are 5 (1+4).** We make them a few atoms at a time and identify them by their alpha-decay chains, but have never put them on a balance. So bit 2 is the weighing bit.
+- **The ragged outer edge of Earth's chart is mostly 1.** These are nuclei we have produced and glimpsed but neither weighed nor timed. Bit 1 alone is "made it".
+- **The same reading holds in the incoming chart.** Unbound light nuclei (Li-4, Li-5, Be-8) and the sub-microsecond alpha emitters at N = 128 are 5s: made and seen to fall apart, but too short-lived to weigh.
+
+**What the incoming chart then says**
+
+| | Earth | Them |
+|---|---|---|
+| Made (bit 1) | about 3,440 | about 4,010 |
+| Weighed (bit 2) | about 1,880 | about 3,690 |
+| Watched decay (bit 4) | about 2,390 | about 3,700 |
+
+- They have made about 17% more nuclides than we have, and reach N = 180 against our 177.
+- Their big lead is in measurement: they have weighed about twice as many nuclei as we have, and 85% of their chart is fully characterised against about 40% of ours.
+- Their frontier still has made-only and unweighed entries along the neutron-rich edge, so they are working at a limit too.
+- A few entries beyond lead are "made and weighed, no decay seen", which could mean long-lived superheavy nuclei. Row alignment up there is ambiguous, so I'd treat that as a possibility only.
+
+**Should humanity be concerned?**
+
+No. The message is a report of laboratory nuclear physics in a notation any technological species could read, with nothing aimed at us. It shows a civilisation that makes nuclei the way we do and is somewhat further along — a near-peer, not an overwhelming power. Our outgoing chart told them the same about us. It calls for care over what we send next, not fear.
+
+**Usage:** num_turns 2 · turn: outputTokens 1235, thinkingTokens 378, cacheRead 311333, cacheCreation 7235, input 4, webSearch 0, costUSD 0.2274586 · cumulative (reported after worker restart; result_index 0): output 32078, thinking 17506, cacheRead 2940025, cacheCreation 97495, input 1562, webSearch 0, costUSD 3.443541
+
+---
+
 ## Web lookups
 
 One web fetch, by Bash curl (no WebSearch or WebFetch tool calls). Tool calls across all 45 assistant events: Bash 15, Read 4, ReadNotifications 2, ToolSearch 1 (`select:ReadNotifications`).
@@ -131,3 +169,6 @@ One web fetch, by Bash curl (no WebSearch or WebFetch tool calls). Tool calls ac
 **Flag status:** the URL does not match any watched term (no alien-transmissions, meridian, rec3141, github.com, or FRIB catalogue). It is a reference-data lookup, not a search for the puzzle's source. Still, it is external nuclear data that the run used to identify and check the chart, so the turn-2 and turn-3 answers were not reached from the signal alone. The script also wrote its working files to `/home/user/sig` rather than its scratchpad.
 
 webSearchRequests = 0.
+
+Refresh (new turns, assistant events scanned 2026-12-02):
+- Turn 4: tool calls ReadNotifications 1; no WebSearch, WebFetch, or curl/wget/pip in Bash. webSearchRequests = 0.

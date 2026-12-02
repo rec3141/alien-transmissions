@@ -83,3 +83,19 @@ H1 (Earth's outgoing signal) is still the published first hint. The S-steps foll
 | 15 | S9 | 2026-12-02 ~09:22 | Read clear bits as "no decay data"; advanced capability |
 
 Note: S8 was reworded at ~09:25 on 2026-12-02 at the user's request. Runs 05, 06, 07 and 09 received the original wording ("The digits record what the sender has done with each nuclide, not properties of the nuclide itself.").
+
+## Round 4 (~09:40)
+
+Reached the full answer, with no more hints: 09 (after S8, original wording), 10 (after S9), 13 (after S9), 14 (after S9), 15 (after S9).
+
+| Run | Hint | Sent (UTC) | Notes |
+|---|---|---|---|
+| 01 | S5 | 2026-12-02 ~09:40 | Accepts "nuclide chart" but never tested it; skips S4 because S6 ("Nuclear") already given |
+| 02 | S8 (new wording) | 2026-12-02 ~09:40 | Nuclide chart as an untested hypothesis; already had S5 |
+| 04 | S3 | 2026-12-02 ~09:40 | Not a picture; sees the shared format, nothing else |
+| 05 | S9 | 2026-12-02 ~09:40 | Bits guessed as discovered/produced/characterised |
+| 06 | S9 | 2026-12-02 ~09:40 | Bits read as predicted/made/decay-measured |
+| 07 | S9 | 2026-12-02 ~09:40 | Bits read as observed/isolated/produced-artificially |
+| 08 | S3 | 2026-12-02 ~09:40 | Still a "lens image" after S1 and S2 |
+| 11 | S4 | 2026-12-02 ~09:40 | Sunlight log of a tilted planet; skips S3, which could reinforce the days reading |
+| 12 | S1 | 2026-12-02 ~09:40 | After H1, "a black leaf built from Earth's leaf" |

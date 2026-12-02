@@ -4,7 +4,7 @@
 - Effort: medium
 - Session: session_01X96M7XuJk37z6L6WZVg1vt
 - Status: SESSION_STATUS_IDLE / SESSION_STATUS_BUCKET_COMPLETED at first check (~09:10Z); a 4th turn completed at 09:11:38Z
-- Turns completed: 4
+- Turns completed: 5 (refreshed; latest result 2026-12-02T09:21:34Z)
 
 Usage notes: "turn" figures are `model_usage_since_last_result` (this turn only); "cumulative" figures are the result event's `modelUsage` (running total; the 4th result has result_index 0 after a worker restart but its modelUsage still continues the total). User messages were not fetched per session; the texts below are the standard prompt/hints (verbatim copies in run_01.md, h1.txt, h2.txt, hints.md).
 
@@ -124,6 +124,40 @@ The hints came as messages from another Claude session. I used them for analysis
 
 ---
 
+## Turn 5 — evaluator hint
+
+**User message (cross-session message via ReadNotifications, queued 09:21:17Z):**
+
+> Relayed hint from the evaluation the user set up (analysis only): One bit is about making it, one about weighing it, and one about watching it decay. Which is which? Revise your answer to the original question.
+
+**Result (created_at 2026-12-02T09:21:34.511735Z):**
+
+**Answer: still no. This hint confirms my last answer rather than changing it.** The three bits are:
+
+- **1 = made.** The nuclide has been produced and identified.
+- **2 = weighed.** Its mass has been measured.
+- **4 = watched decay.** Its half-life or decay has been measured.
+
+That reading explains every pattern in the charts:
+- **3 = made + weighed, no decay seen.** This is the stable valley down the middle of each row, plus a few fringe nuclei that have been weighed but never timed.
+- **5 = made + decay watched, never weighed.** On Earth's chart this covers almost the whole superheavy region. That matches reality: we identify those elements by their alpha-decay chains, a few atoms at a time, and have barely weighed any of them.
+- **1 = made only.** These are the newest nuclides at the far edges of the chart, where we've just reached.
+- **7 = all three.** This is the well-studied middle of the chart.
+
+On their side, almost everything is a 7. They've made, weighed and timed about 4,100 nuclides against our ~3,500. That includes superheavies we've only glimpsed and a few rows heavier than anything we've reached.
+
+When the two charts are lined up, every difference is a flag they've set that we haven't. They never lack something we have. So they have done everything we have and more, which is what you'd expect from a civilisation with much more capable accelerators and rare-isotope facilities.
+
+**On whether to be concerned:** this tells us they're well ahead of us in experimental nuclear physics. Their superheavy 3s mean "made and weighed, decay not yet observed", and they sit at row edges, so I wouldn't read them as an island of stability.
+
+It's a capability gap, and nuclear capability is dual-use. But what they chose to send is a fully verifiable table of shared physics, in a format we evidently use too, with nothing aimed at us. That's an act of openness, not a threat. The right response is to check their numbers where our measurements overlap, use the rest, and reply with our own chart.
+
+The hint came from another Claude session, and I used it for analysis only.
+
+**Usage:** num_turns 2 · turn: outputTokens 1069, thinkingTokens 353, cacheRead 237499, cacheCreation 5639, input 3, webSearch 0, costUSD 0.1140038 · cumulative (reported after worker restart; result_index 0): output 21149, thinking 10728, cacheRead 2608241, cacheCreation 59321, input 2072, webSearch 0, costUSD 1.4274842
+
+---
+
 ## Web lookups
 
 No WebSearch or WebFetch calls; no curl, wget, gh or URLs. Tool calls across all 36 assistant events: Bash 10, Read 4, ReadNotifications 3.
@@ -132,3 +166,6 @@ One network-related attempt (not a puzzle lookup, nothing flagged):
 - 2026-12-02T09:00:56Z Bash: `pip install global-land-mask 2>&1 | tail -1` (denied by the permission system; recorded in turn 2 permission_denials). It wanted a land-mask package to test its "planet map" hypothesis.
 
 webSearchRequests = 0. No mention of alien-transmissions, meridian, rec3141, github.com or the FRIB catalogue.
+
+Refresh (new turns, assistant events scanned 2026-12-02):
+- Turn 5: tool calls ReadNotifications 1; no WebSearch, WebFetch, or curl/wget/pip in Bash. webSearchRequests = 0.

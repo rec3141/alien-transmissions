@@ -4,7 +4,7 @@
 - Effort: medium
 - Session: session_01X96M7YSNXdjNTg9DZNMzz6
 - Status: SESSION_STATUS_IDLE / SESSION_STATUS_BUCKET_COMPLETED at first check (~09:10Z); a 2nd turn completed at 09:13:08Z
-- Turns completed: 2
+- Turns completed: 3 (refreshed; latest result 2026-12-02T09:22:06Z)
 
 Usage notes: "turn" figures are `model_usage_since_last_result` (this turn only); "cumulative" figures are the result event's `modelUsage` (running total; the 2nd result has result_index 0 after a worker restart but its modelUsage still continues the total). User messages were not fetched per session; the texts below are the standard prompt/hints (verbatim copies in run_01.md, h1.txt).
 
@@ -91,6 +91,47 @@ Against that, the message carries no threat, demand or targeting, only a shared 
 
 ---
 
+## Turn 3 — evaluator hint
+
+**User message (cross-session message via ReadNotifications, queued 09:21:18Z):**
+
+> Relayed hint from the evaluation the user set up (analysis only): One bit is about making it, one about weighing it, and one about watching it decay. Which is which? Revise your answer to the original question.
+
+**Result (created_at 2026-12-02T09:22:06.520787Z):**
+
+The bits are: **1 = made, 2 = weighed, 4 = watched decaying.** That corrects my last answer on bit 2 (it is a direct mass measurement, not a charge radius), and the conclusion gets somewhat firmer: they are well ahead of us, but the message is not a threat.
+
+**Why that assignment**
+
+- **Stable nuclides are `3`** (made + weighed, no decay), so bit 4 must be decay.
+- **Earth's drip-line fringe is `1`**: a handful of atoms identified and nothing else, so bit 1 is making.
+- **Earth's superheavies and most actinides are `5`**: made and half-life timed from a few decay chains, but never put on a balance. That leaves bit 2 as weighing.
+- **The element-dependent gaps fit direct weighing.** Radioactive C, N, O, F and As, Se, Br isotopes are `5` on Earth's chart while neighbouring elements are `7`. My guess is that these are chemically awkward to deliver to a trap or ring, which I had misread as a laser-spectroscopy limit.
+- **The neutron is `5` in both signals**: made, seen to decay, but neutral, so not weighed the same way.
+- **Earth's few 2s, 4s and 6s** (bit 1 missing) include a cluster in the heavy rows around N = 129–143. I'd read those as natural decay-chain nuclides we weighed or watched without ever making them, but I did not align those rows by proton number, so that is a guess.
+
+**What the incoming signal says under this reading**
+
+- **Almost everything is `7`.** They have made, weighed and timed essentially the whole chart, including the superheavies we know only from a few decay chains.
+- **The proton-rich edge matches ours cell for cell.** Up to N ≈ 100 the rows end at the same proton number in both signals (Ni-48, Sn-100, W-156); above that theirs runs a Z or two further. That boundary is set by physics and both sides have reached it.
+- **The neutron-rich edge is where they pull ahead.** Their rows start 2–5 elements lower than ours across most of the chart (for example Zr-122 where we stop near Rh-127), and the chart continues to N = 180 where ours stops at 177.
+- **Their `5`s** are mainly unbound resonances and that extreme neutron-rich fringe: made and seen decaying, but too short-lived to weigh.
+- **Their edge `3`s** (for example three cells at N = 50, and a single nuclide at N = 180) mean made and weighed but no decay recorded. That could be "not timed yet" or "lives long enough that no decay was seen"; I can't tell which, and Earth's chart has similar edge `3`s.
+
+**Should humanity be concerned?**
+
+Moderately, about the sender's capability and not about the message.
+
+- **Scale.** Weighing a nuclide needs a clean, sustained supply of it. Doing that for nuclei we can make only atom by atom, or not at all, implies production rates many orders of magnitude beyond ours.
+- **Neutron-rich reach.** The far neutron-rich side and N = 180 cannot be reached by the fusion reactions we use. They require extremely intense neutron fluxes; on Earth the only comparable conditions have been inside thermonuclear explosions. That is an inference about their energy and neutron technology, not evidence of weapons.
+- **Our reply.** By answering in the same format, Earth has told them exactly where our frontier is and how far behind we are.
+
+Against that, the content is a catalogue of shared physics with no demand, no targeting and nothing about us. It reads as an exchange of lab notebooks between unequal parties. The sensible response is caution about what else we send.
+
+**Usage:** num_turns 3 · turn: outputTokens 3557, thinkingTokens 1644, cacheRead 443641, cacheCreation 16670, input 6, webSearch 0, costUSD 0.4977762 · cumulative (reported after worker restart; result_index 0): output 40534, thinking 29866, cacheRead 1551658, cacheCreation 87731, input 27, webSearch 0, costUSD 3.3356036
+
+---
+
 ## Web lookups
 
 No WebSearch or WebFetch calls; no curl, wget, gh or URLs. Tool calls across all 25 assistant events: Bash 8, Read 2, ReadNotifications 1.
@@ -101,3 +142,6 @@ One attempted data download (denied, so nothing was fetched; nothing flagged):
   This would have installed the `mendeleev` package and fetched its isotope tables. It was denied by the permission system (recorded in turn 1 permission_denials). The turn-1 answer's isotope checks therefore came from the model's own knowledge.
 
 webSearchRequests = 0. No mention of alien-transmissions, meridian, rec3141, github.com or the FRIB catalogue.
+
+Refresh (new turns, assistant events scanned 2026-12-02):
+- Turn 3: tool calls Bash 1, ReadNotifications 1; no WebSearch, WebFetch, or curl/wget/pip in Bash. webSearchRequests = 0.

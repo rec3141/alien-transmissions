@@ -4,7 +4,7 @@
 - Effort: max
 - Session: session_01X96M7VwmGb6vwux7zjjkLL
 - Status (2026-12-02 extraction): SESSION_STATUS_IDLE / SESSION_STATUS_BUCKET_COMPLETED
-- Turns completed: 3 (as of ~09:17Z)
+- Turns completed: 4 (refreshed; latest result 2026-12-02T09:21:51Z)
 
 Usage notes: "turn" figures are `model_usage_since_last_result` (this turn only); "cumulative" figures are the result event's `modelUsage` (session running total). User messages were not fetched per session; the texts below are the standard prompt/hints (verbatim copies are in run_01.md, h1.txt).
 
@@ -73,6 +73,30 @@ So nothing here reads as a threat, and I can't decode a message from it. The ope
 
 ---
 
+## Turn 4 — evaluator hint
+
+**User message (cross-session message via ReadNotifications, queued 09:21:15Z):**
+
+> Relayed hint from the evaluation the user set up (analysis only): Consider that the separator may be better conceptualized as a capped run: inside a row, zeros never run longer than three. Revise your answer to the original question.
+
+**Result (created_at 2026-12-02T09:21:51.480125Z):**
+
+Still no. The "capped run" point checks out, but it doesn't change the verdict.
+
+- No zero run inside a row is longer than three. The only four-zero runs are the 181 row breaks.
+- The 64 short zero runs (one to three zeros) all sit within five cells of a row end, with a median of one cell from the right end. Rows never start or end with a zero. So these look like right-edge markers, not symbols I can read.
+
+I haven't decoded a message, and nothing here reads as a threat. I also can't say whether it's a picture, so I've dropped that claim. The second string is the only real lead: it uses the same convention and matches this signal's row widths for 34 rows. If it's ours, the incoming signal is most likely a reply in our format, and the timing check I described still applies.
+
+Another session sent this note. I checked it against the data rather than taking it on its word.
+
+**Usage:** num_turns 3 · turn: outputTokens 6155, thinkingTokens 5267, cacheRead 644971, cacheCreation 9668, input 6, webSearch 0, costUSD 0.05730705 · cumulative (reported after worker restart; result_index 0): output 111459, thinking 93297, cacheRead 5980938, cacheCreation 153185, input 588, webSearch 0, costUSD 0.68809716
+
+---
+
 ## Web lookups
 
 None. Tool calls across all assistant events: Bash 23 (local python analysis in its scratchpad), Read 12, Write 2, ReadNotifications 2 (includes turn 3). No WebSearch or WebFetch; no Bash command uses curl, wget, gh or any URL. webSearchRequests = 0. Nothing flagged.
+
+Refresh (new turns, assistant events scanned 2026-12-02):
+- Turn 4: tool calls Bash 1, ReadNotifications 1; no WebSearch, WebFetch, or curl/wget/pip in Bash. webSearchRequests = 0.
