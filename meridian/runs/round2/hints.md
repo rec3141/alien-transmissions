@@ -77,3 +77,15 @@ Four sessions launched at 10:03 with the old prompt (Haiku low/medium/high/max) 
 | R2-15 | (procedural) | 2026-12-02 10:56 | 0 | No answer after ~45 min; it was matching the outline against emoji glyphs (best fit 🖌, across vendor sets). Interrupted and asked for its current best answer, to be saved as blind |
 | R2-12 | S5 | 2026-12-02 11:00 | 3 | **Nuclide chart after S3** (N 0–180; no-3 rows N=19,21,35,39,45,61,89,115,123; N=128 Po-212..Pa-219). Reads the digits as physics (3 stable, 7 ≥1 µs, 5 <1 µs) with ~1% "noise"; "stable superheavies". S4/S6 skipped because physics and nuclear are established |
 | R2-08 | S5 | 2026-12-02 11:04 | 5 | **Nuclide chart after S6** (rows = N 0–180; 248/253 stable nuclides line up). Reads the digits as physics (3 stable, 7 radioactive, 5 unbound) plus a "predicted halo"; asked what to check and what the intended verdict is |
+| R2-15 | S1 | 2026-12-02 11:07 | 1 | **Blind answer** (after the interrupt): an unidentified image (had been matching the outline against emoji glyphs); asked for a hint |
+| R2-13 | — (done) | 2026-12-02 10:57 | 4 | **Full answer** after S8: "a like-for-like nuclide lab record from a more advanced sender; attentive, not alarmed". Hint score 84 |
+| R2-12 | S7 (+ Earth signal) | 2026-12-02 11:07 | 4 | After S5: "benign physics primer, ~98% NUBASE match"; bits not yet read as lab records |
+| R2-10 | S9 | 2026-12-02 11:07 | 6 | After S8: "a more complete chart from an advanced lab, compare-notes"; confirming the bit assignment |
+| R2-09 | S8 | 2026-12-02 11:07 | 6 | After S7: read the diproton cell as "bound", so "physical constants differ… a vacuum-decay warning" |
+| R2-07 | S7 (+ Earth signal) | 2026-12-02 11:07 | 6 | After S5: a "nuclide-style table", bits unresolved |
+| R2-06 | S7 (+ Earth signal) | 2026-12-02 11:07 | 6 | After S5: "bit meanings remain undecoded" |
+| R2-05 | S7 (+ Earth signal) | 2026-12-02 11:07 | 6 | After S5: "2/4 bit meanings unresolved" |
+| R2-03 | S7 (+ Earth signal) | 2026-12-02 11:07 | 6 | After S5: state unclear (review_ready) |
+| R2-04 | S5 | 2026-12-02 11:07 | 5 | After S6: state unclear (review_ready) |
+| R2-02 | S5 | 2026-12-02 11:07 | 5 | After S6: proposing a "7-vs-0 bit stream vs magic numbers" test |
+| R2-01 | (procedural) | 2026-12-02 11:07 | 4 | Still asking for the signal; re-sent the full 4805 digits verbatim (no cost) |
