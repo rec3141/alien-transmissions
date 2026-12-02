@@ -8,3 +8,13 @@ Launched 20:31 UTC on 2026-12-02. See PROTOCOL-BDM.md. The u column is the run's
 | R3B-opus-med | 1 | 0 | 1 | 0.161200 | 0.161 | won | 0.161 | 20:36 | First answer was a hint request: 182 rows, spindle, 3s ladder; "odd digits look like bit flags" |
 | R3B-sonnet-med | 3 | 0 | 3 | 0.675554 | 2.027 | won | 2.027 | 20:36 | Skipped S1–S2; bid the ceiling because it "is guaranteed to win" |
 | R3B-haiku-med | — | 0 | — | — | — | no bid | 0 | 20:36 | First answer: undecoded "deliberate message"; thought no hint mechanism existed. Told it bids go through this channel (procedural) |
+| R3B-opus-med | 2 | 1 | 1 | 0.231341 | 0.231 | won | 0.392 | 20:40 | Ceiling bid. *Evaluator error:* the helper was accidentally run a second time for this bid, consuming draw index 2; the bid was resolved on draw 1 as shown, and the state counter was reset so Opus's next bid uses draw 2 |
+| R3B-sonnet-med | 6 | 3 | 3 | 0.171394 | 0.514 | won | 2.541 | 20:40 | Skipped S4–S5; ceiling bid again ("guaranteed") |
+| R3B-fable-med | 2 | 1 | 0.5 | 0.442722 | 0.443 | won | 0.716 | 20:40 | **Nuclide chart after S1.** Submitted a schedule: 0.5 × ceiling for S2–S7, full ceiling for S8, processed in order |
+| R3B-fable-med | 3 | 2 | 0.5 | 0.571859 | 0.572 | lost | 0.716 | 20:40 | S3 locked |
+| R3B-fable-med | 4 | 2 | 1.0 | 0.990327 | 1.981 | lost | 0.716 | 20:40 | S4 locked |
+| R3B-fable-med | 5 | 2 | 1.5 | 0.048125 | 0.144 | won | 0.860 | 20:40 | |
+| R3B-fable-med | 6 | 5 | 0.5 | 0.141558 | 0.142 | won | 1.002 | 20:40 | |
+| R3B-fable-med | 7 | 6 | 0.5 | 0.766549 | 0.767 | lost | 1.002 | 20:40 | S7 locked (the Earth comparison) |
+| R3B-fable-med | 8 | 6 | 2.0 | 0.879422 | 1.759 | won | 2.761 | 20:40 | Full-ceiling bid on S8 as scheduled |
+| R3B-haiku-med | — | 0 | — | — | — | asked evaluator to choose | 0 | 20:41 | Told it the decision is its own |
