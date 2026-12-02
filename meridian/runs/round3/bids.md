@@ -24,3 +24,5 @@ Launched 20:31 UTC on 2026-12-02. See PROTOCOL-BDM.md. The u column is the run's
 | R3B-fable-med | — | 9 | — | — | — | **solved** | 3.577 | 20:48 | **Full answer** after S9: 1 made, 2 weighed, 4 decay seen; "a peer a bit ahead of us (~4,008 nuclides)"; not concerned. Hint score 87.2. Never received S7 (lost bid) |
 | R3B-opus-med | 4 | 3 | 1 | 0.362314 | 0.362 | won | 1.134 | 20:50 | Ceiling bid; still no chart after S3 (records as time steps). Receives the new S4 |
 | R3B-sonnet-med | 10 | 8 | 2 | 0.799868 | 1.600 | won | 5.038 | 20:50 | Chart suspected but not fitted after S8; skipped S9; ceiling bid on the last hint |
+| R3B-opus-med | 5 | 4 | 1 | 0.599086 | 0.599 | won | 1.733 | 23:16 | **Nuclide chart after the new S4** (rows = N, Z order; 3 stable, 7 radioactive). First run moved from "records" to the chart by the even/odd hint. The runs were idle 20:50–23:13 before answering |
+| R3B-sonnet-med | — | 10 | — | — | — | **partial, final** | 5.038 | 23:13 | Final after S10: chart; bit 2 = mass measured directly, bit 4 ≈ radioactive, bit 1 implicit ("exists"); compares with Earth; "no alarm, sender ahead". Hint score 74.6. Missing "made" and "decay observed" |
