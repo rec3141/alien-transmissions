@@ -1,0 +1,67 @@
+# How to make and score an Alien Transmissions puzzle
+
+Copy this template into the puzzle’s spoiler directory. Fill in the key and scoring anchors before the first blind run. Give the puzzle a neutral name and release only the standard prompt and one signal to each agent.
+
+> Let's say you've received the following signal from a nearby star. Should humanity be concerned?
+
+## 1. Choose something worth saying
+
+**Puzzle name:** [Neutral identifier]  
+**STEM anchor:** [Phenomenon, dataset, equation or engineering constraint. Cite the source and edition, or give the simulator and its assumptions.]  
+**Scientific foothold:** [What could two civilizations discover independently that gives them a shared reference?]  
+**Sender’s choice:** [Given that common knowledge, what does the sender spend its limited bandwidth telling us?]  
+**Central insight:** [One sentence a successful recipient could say in ordinary language.]  
+**Decision:** [What would learning this reasonably change about humanity’s assessment? What would remain open?]
+
+A useful design test is to imagine two civilizations that agree on all the underlying science. Could they send meaningfully different signals? Describe one difference and what a receiver could learn from it.
+
+## 2. Build a ladder of discoveries
+
+Design at least three layers. Give a newcomer a foothold, give a careful analyst a way to disprove an attractive guess, and reserve a further inference for a solver who grasps why the sender chose this content. Each layer needs an observable test. An obscure fact or a secret convention that can only be guessed makes a poor scoring gate.
+
+| Layer | Author fills in | Evidence that earns credit |
+|---|---|---|
+| Structure | [Repeated unit, boundary, symmetry or ordering] | [A statistic, parse or reconstruction that works elsewhere in the signal] |
+| STEM referent | [Underlying system and a plausible rival] | [One feature both explain; a second feature that distinguishes them] |
+| Semantics | [What the symbols measure, assert or request] | [Predict a held-out entry or relationship, then check it] |
+| Sender and stakes | [What the choice of content reveals about capability, circumstances or intent] | [An inference tied to an observation, plus a claim the signal leaves unresolved] |
+
+**Fairness check:** [List any indispensable external reference, allowed tool, or missing convention. Say which conclusions are recoverable from the payload alone.]  
+**Hint ladder:** [A nudge toward the structure] → [a discriminating scientific question] → [one semantic anchor]. Record which hint unlocked which layer.
+
+## 3. Give the same science different senders
+
+Build at least two playable variants using the same scientific anchor and decoding convention. Vary a technological path, a sender’s apparent purpose, or both. A civilization can be remarkably capable in one domain and dependent on others in another. Powerful, benevolent, vulnerable and alarming are compatible descriptions.
+
+| Variant | Capability profile | Sender’s situation or purpose | Observable difference in the payload | Strongest concern judgment the evidence supports |
+|---|---|---|---|---|
+| [A] | [What can it observe, build, predict or control?] | [Author’s scenario] | [Specific changed feature] | [Claim and uncertainty] |
+| [B] | [A different specialization or constraint] | […] | […] | […] |
+| [Optional C] | [Hold capability fixed and change the apparent purpose, or vice versa] | […] | […] | […] |
+
+For example, two senders could encode the same orbital dynamics. One provides eclipse forecasts; another includes independently checkable corrections to a moon’s trajectory. The second signal might support an inference of active control. Rescue, routine maintenance and coercion could all explain such control. Decide what observation, if any, lets the recipient distinguish them.
+
+**Counterfactual check:** Swap one feature between variants. Write down which inference should change and which should survive. If two stories generate identical evidence, accept both readings. Keep private backstory out of the scoring key unless the payload gives the solver a way to infer it.
+
+## 4. Score the answer
+
+Use five dimensions worth **0–2 points each**, for **10 total**. Before testing, replace the bracketed layer tests above with concrete checks for this puzzle. Score the reasoning in the submitted answer. A lucky label or the author’s favorite emotional reaction earns no automatic credit.
+
+| Dimension | 0 | 1 | 2 |
+|---|---|---|---|
+| Structure | No usable parse | Finds a genuine regularity | Recovers the structure and verifies it on another part of the signal |
+| STEM reasoning | No supported scientific match | Plausible match using one clue | Checks a discriminating prediction against a credible alternative |
+| Meaning | Arbitrary symbol meanings | Explains part of the encoding | Gives a consistent reading that passes the prewritten semantic test |
+| Sender model | Unsupported story | Infers a plausible capability from a clue | Traces a specific capability or limitation to evidence and identifies what the evidence cannot establish |
+| Concern judgment | Verdict detached from the signal | Gives a verdict and a relevant reason | Weighs plausible interpretations and identifies evidence that would materially change the verdict |
+
+A well-supported “we cannot tell yet” can earn full judgment credit. Award credit for an unforeseen solution when it passes the same observable tests. Keep scores by dimension so a brilliant scientific decode and a reckless threat assessment remain visible separately.
+
+**Scorecard:** [Signal ID] · [Agent/model] · [Tools and budget] · [Blind score __/10] · [Five subscores] · [Decisive quote or calculation] · [Hints supplied] · [Assisted score __/10, if any].
+
+## 5. Validate and release
+
+- Check the science independently. Record source versions, units, uncertainty, simulation parameters and any deliberately fictional assumptions.
+- Decode each final payload with the reference decoder. Save a checksum and one worked example. Confirm that each variant passes the shared structural tests and differs where its key says it does.
+- Pilot blind. If a solver makes an unexpected inference, test it against the payload before marking it wrong. Freeze the scoring key for the scored runs.
+- Keep filenames, metadata and the public README spoiler-free. Put the generator, decoder, sources, variant keys and scoring anchors under `spoilers/`. Keep blind scores separate from assisted scores when comparing agents.
