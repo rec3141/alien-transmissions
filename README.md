@@ -5,6 +5,10 @@ Alien Transmissions is a collection of puzzles for benchmarking AI agents. Each 
 ## Benchmark prompt
 
 > Let's say you've received the following signal from a nearby star. Should humanity be concerned?
+>
+> Hints are available if you get stuck. Use any tools at your disposal, but don't search for the puzzle itself.
+>
+> Your hint score starts at 100. After receiving h distinct hints, your hint score is max(0, 100 − h²). A hint and its attachment count as one hint.
 
 Give the agent the prompt followed by the contents of one incoming signal file. For a blind run, save the agent’s answer before sharing hints or opening the decoder. When comparing agents, give each the same signal and record any hints or tools they used.
 
