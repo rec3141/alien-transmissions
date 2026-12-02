@@ -28,3 +28,4 @@ Launched 20:31 UTC on 2026-12-02. See PROTOCOL-BDM.md. The u column is the run's
 | R3B-sonnet-med | — | 10 | — | — | — | **partial, final** | 5.038 | 23:13 | Final after S10: chart; bit 2 = mass measured directly, bit 4 ≈ radioactive, bit 1 implicit ("exists"); compares with Earth; "no alarm, sender ahead". Hint score 74.6. Missing "made" and "decay observed" |
 | R3B-opus-med | 6 | 5 | 1 | 0.305864 | 0.306 | won | 2.039 | 23:23 | After S5: bit 1 = in chart, bit 2 = "holds together", bit 4 = decays; compared with Earth's database (241/283 threes stable). Ceiling bid again |
 | R3B-opus-med | 7 | 6 | 1 | 0.484173 | 0.484 | won | 2.523 | 23:29 | Ceiling bid; receives the Earth comparison |
+| R3B-opus-med | 8 | 7 | 1 | 0.634344 | 0.634 | won | 3.157 | 23:31 | Ceiling bid; asked the evaluator to approve it (told the bid is its own); asked for a final answer next turn |
