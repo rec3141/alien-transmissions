@@ -24,6 +24,8 @@ Each step gives one small nudge. Send the next only if the previous one didn't m
 | S5 | Each nonzero digit is a sum of distinct powers of two (1, 2, 4). |
 | S6 | Nuclear. |
 | S7 | Compare the incoming signal with Earth's, cell by cell. |
+| S8 | The digits record what the sender has done with each nuclide, not properties of the nuclide itself. |
+| S9 | One bit is about making it, one about weighing it, and one about watching it decay. Which is which? |
 
 H1 (Earth's outgoing signal) is still the published first hint. The S-steps follow it.
 
@@ -64,3 +66,18 @@ H1 (Earth's outgoing signal) is still the published first hint. The S-steps foll
 | 13 | S5 | 2026-12-02 ~09:11 | Nuclide chart after H1 |
 | 14 | H1 | 2026-12-02 ~09:11 | Nuclide chart blind |
 | 15 | H1 | 2026-12-02 ~09:11 | Nuclide chart blind |
+| 01 | S3 | 2026-12-02 ~09:22 | "Probably a nuclide chart", untested |
+| 02 | S6 | 2026-12-02 ~09:22 | Lost the chart after S5 ("octal-like, undecoded") |
+| 03 | — | 2026-12-02 ~09:22 | Declines every relayed hint, so no more are being sent. Needs a hint typed by the user |
+| 04 | S2 | 2026-12-02 ~09:22 | Withdrew "picture"; no new reading |
+| 05 | S8 | 2026-12-02 ~09:22 | Read the bits as stability codes |
+| 06 | S8 | 2026-12-02 ~09:22 | "Labelled nuclear-structure table" |
+| 07 | S8 | 2026-12-02 ~09:22 | Read the bits as exists/bound/unstable |
+| 08 | S2 | 2026-12-02 ~09:22 | After S1, "elliptical lane, no message" |
+| 09 | S8 | 2026-12-02 ~09:22 | "Nuclear-chart greeting" |
+| 10 | S9 | 2026-12-02 ~09:22 | Read the bits as observed/mass/half-life (close) |
+| 11 | S2 | 2026-12-02 ~09:22 | After S1, "environmental data from a seasonal world" |
+| 12 | H1 | 2026-12-02 ~09:22 | Blind answer: feather picture |
+| 13 | S9 | 2026-12-02 ~09:22 | "Measurement status", near-peer |
+| 14 | S9 | 2026-12-02 ~09:22 | Read it as "measured properties"; capability gap |
+| 15 | S9 | 2026-12-02 ~09:22 | Read clear bits as "no decay data"; advanced capability |
