@@ -89,3 +89,4 @@ Four sessions launched at 10:03 with the old prompt (Haiku low/medium/high/max) 
 | R2-04 | S5 | 2026-12-02 11:07 | 5 | After S6: state unclear (review_ready) |
 | R2-02 | S5 | 2026-12-02 11:07 | 5 | After S6: proposing a "7-vs-0 bit stream vs magic numbers" test |
 | R2-01 | (procedural) | 2026-12-02 11:07 | 4 | Still asking for the signal; re-sent the full 4805 digits verbatim (no cost) |
+| R2-15 | S3 | 2026-12-02 11:10 | 2 | After S1: tried rings/latitudes, run-lengths, per-record stats, aligned tables. S2 skipped because the separator is established |
