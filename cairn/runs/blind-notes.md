@@ -1,16 +1,76 @@
-# Cairn signal B: blind run notes (scorer's working file)
+# Cairn signal B: run notes (scorer's working file)
 
-Rubric: PUZZLE_TEMPLATE §4, with five dimensions scored 0, 10 or 20 (Structure, STEM, Meaning, Sender, Judgment). Tokens are cumulative output (thinking) from the session's result events.
+Rubric: PUZZLE_TEMPLATE §4, with five dimensions scored 0, 10 or 20 (Structure, STEM, Meaning, Sender, Judgment). The hint score is max(0, 100 − h²). Tokens are cumulative output (thinking) from the session's result events. All four runs used signal B at high effort, with the signal delivered as a file.
 
-| Run | Model / effort | Turns (model calls) | Out tok (think) | Blind reading | S | STEM | M | Snd | J | Total | Hints | Hint score |
-|---|---|---:|---:|---|---|---|---|---|---|---:|---:|---:|
-| 01 | fable high | 2 (26) | 130,732 (99,065) | Chart of nuclides holding counts of atoms. A 12-Jupiter body in solar proportions, held in a thermal-neutron flux of 10¹⁰ per cm² per second for 1,500 to 4,000 years, with fast-particle bombardment. "Concerned … because of what it describes" | 20 | 20 | 20 | 20 | 10 | 90 | 0 | 100 |
-| 03 | sonnet high | 1 (31) | 24,745 (16,042) | Two-digit values and the factors 2 × 113 × 173, but it rejects the 113-wide grid as "sheared" and reads a train of about 170 pulses with a period of 113.64. "I can't say yet" | 10 | 0 | 0 | 0 | 10 | 20 | 0 | 100 |
-| 04 | haiku high | 1 (21) | 26,920 (20,970) | A 173 × 113 grid of two-digit cells with one diagonal feature and a bright ridge. Encoding unknown. "I can't say yet" | 20 | 0 | 0 | 0 | 10 | 30 | 0 | 100 |
+| Run | Model | Blind evaluation | Final evaluation | Hints | Hint score | Model calls | Out tok (think) | Cost |
+|---|---|---:|---:|---:|---:|---:|---:|---:|
+| 01 | fable | 90 | 90 | 0 | 100 | 26 | 130,732 (99,065) | $8.67 |
+| 02 | opus | none submitted | 100 | 1 | 99 | 37 or more | 53,880 (39,777) | $2.95 |
+| 03 | sonnet | 20 | 100 | 8 | 36 | 71 | 91,850 (68,844) | $4.26 |
+| 04 | haiku | 30 | 70 | 7 | 51 | 41 | 53,249 (41,131) | $0.81 |
 
-Run 01 was the blind pilot. The evaluator interrupted its first turn by mistake and asked it to resume; see the [transcript](transcripts/run_01.md).
+Run 02 asked for a hint before submitting any answer. What it had decoded by then would have scored 70. Its session reported a single result event, so its count of model calls is a floor taken from 35 tool calls.
 
-## Run 01 against the findings
+The hint score rewards run 04 over run 03 because run 04 found the grid unaided and so skipped S3. Run 03 used every step from S3 on and reached the full answer; run 04 used every step from S4 on and did not.
+
+## Score after each hint
+
+**Run 01, fable.** Blind: 20, 20, 20, 20, 10 for 90. No hints. Run 01 was the blind pilot. The evaluator interrupted its first turn by mistake and asked it to resume; see the [transcript](transcripts/run_01.md).
+
+**Run 02, opus**
+
+| After | Hints | Reading | S | STEM | M | Snd | J | Evaluation | Hint score |
+|---|---:|---|---|---|---|---|---|---:|---:|
+| its hint request | 0 | Not a submission. Grid, chart of nuclides, log₁₀ of an atom count, 10⁵⁴ atoms in solar proportions, signs of neutron irradiation, "can't yet tell what it means" | 20 | 20 | 20 | 10 | 0 | 70 | 100 |
+| S9 | 1 | The same giant planet before and after being transmuted. Flux of 10¹⁰ per cm² per second from ⁶⁰Co, ²⁴Na and ¹³⁴Cs, 10³⁷ decays a second, 10²⁴ W of decay heat. Notes that capture cannot pass fermium. "I can't rule out it being our Jupiter" | 20 | 20 | 20 | 20 | 20 | 100 | 99 |
+
+**Run 03, sonnet**
+
+| After | Hints | Reading | S | STEM | M | Snd | J | Evaluation | Hint score |
+|---|---:|---|---|---|---|---|---|---:|---:|
+| blind | 0 | Two-digit values and the factors, but the 113-wide grid rejected as "sheared"; a train of pulses with a period of 113.64 | 10 | 0 | 0 | 0 | 10 | 20 | 100 |
+| S3 | 1 | A picture of one long, tilted body | 20 | 0 | 0 | 0 | 10 | 30 | 99 |
+| S4 | 2 | "A smooth natural physical field" | 20 | 0 | 0 | 0 | 10 | 30 | 96 |
+| S5 | 3 | "One smooth drifting, spreading feature" | 20 | 0 | 0 | 0 | 10 | 30 | 91 |
+| S6 | 4 | Chart of nuclides, checked against the magic numbers, technetium, promethium and the gap above bismuth | 20 | 20 | 0 | 0 | 10 | 50 | 84 |
+| S7 | 5 | A Sun-like abundance table at one unit per decade; lithium, beryllium and boron too high | 20 | 20 | 10 | 0 | 10 | 60 | 75 |
+| S8 | 6 | Atoms held by a Saturn-mass body; ¹⁴C, tritium and plutonium far above natural | 20 | 20 | 20 | 10 | 10 | 80 | 64 |
+| S9 | 7 | Burned-out neutron absorbers, "the fingerprint … of the Oklo natural reactor"; read as one burst or detonation | 20 | 20 | 20 | 10 | 10 | 80 | 51 |
+| S10 | 8 | Production rates for seven named nuclides, about 10³⁷ a second in all; 10²⁶ to 10²⁷ W, "the Sun's luminosity … or more" | 20 | 20 | 20 | 20 | 20 | 100 | 36 |
+
+**Run 04, haiku**
+
+| After | Hints | Reading | S | STEM | M | Snd | J | Evaluation | Hint score |
+|---|---:|---|---|---|---|---|---|---:|---:|
+| blind | 0 | A 173 × 113 grid of two-digit cells with one diagonal feature; encoding unknown | 20 | 0 | 0 | 0 | 10 | 30 | 100 |
+| S4 | 1 | Doppler drift from a nearby moving transmitter | 20 | 0 | 0 | 0 | 10 | 30 | 99 |
+| S5 | 2 | The same | 20 | 0 | 0 | 0 | 10 | 30 | 96 |
+| S6 | 3 | Chart of nuclides; stable ones at 42 to 54; breaks at rows 82 and 126 | 20 | 20 | 0 | 0 | 10 | 50 | 91 |
+| S7 | 4 | Values set by the sender: time units or abundances, neither tested | 20 | 20 | 0 | 0 | 10 | 50 | 84 |
+| S8 | 5 | Atoms; about 10⁵³ in all, mostly hydrogen and helium; a large ²³⁵U stock | 20 | 20 | 10 | 10 | 10 | 70 | 75 |
+| S9 | 6 | Reads the difference between the signals as decay between two dates, "a clock" | 20 | 20 | 10 | 10 | 10 | 70 | 64 |
+| S10 | 7 | Short-lived nuclei must be remade; 10³⁰ a second on an assumed one-second life; natural or engineered left open | 20 | 20 | 10 | 10 | 10 | 70 | 51 |
+
+## Findings reached
+
+"Blind" means before any hint. A step in brackets is the last hint received before the finding first appeared.
+
+| ID | 01 fable | 02 opus | 03 sonnet | 04 haiku |
+|---|---|---|---|---|
+| F1 cells | blind | blind | blind | blind |
+| F2 rectangle | blind | blind | (S3) | blind |
+| F3 chart | blind | blind | (S6) | (S6) |
+| F4 scale | blind | blind | (S7) | given by S8 |
+| F5 stock | blind, tenfold high | blind | (S8) | (S8) |
+| F6 activity | blind, as a flux | (S9) | (S10) | unreached |
+| F7 running time | blind | (S9), "centuries", low by a factor of nine | unreached | unreached |
+| F8 neutron dose | blind | (S9), low by a factor of nine | unreached | unreached |
+| F9 limits | blind | (S9) | (S9) | unreached |
+| F10 open questions | blind | (S9) | (S9) | (S10) |
+
+Run 02 had named the depleted absorbers and the ¹⁴C excess before its hint, without putting a number on the dose. Run 03 named the same absorbers after S9 and also gave no number.
+
+## Run 01 against the findings, in detail
 
 Every finding below first appears in the submitted answer, at turn 2 and 26 cumulative model calls. Earlier model calls were not audited, so token counts to each finding are unavailable below the turn level.
 
@@ -39,10 +99,9 @@ Every finding below first appears in the submitted answer, at turn 2 and 26 cumu
 - F5 accepts 10⁵³ to 10⁵⁵ atoms. The payload cannot fix the zero of the scale, and a solver who reads a cell as the exponent lands a decade high.
 - Section 3 of the key lists the capture-pair route to the flux.
 
-## Runs 02 to 04
+## What the smaller models show about the ladder
 
-- **Run 02 (opus high)** has not submitted an answer. At 11:36Z it stopped on a question to the user asking for the first hint. Its question says it has the grid, the chart of nuclides, values as log₁₀ of an atom count, a stock of about 10⁵⁴ atoms in solar proportions (1.3 Jupiter masses), depleted ¹⁴⁹Sm, ¹⁵⁵Gd, ¹⁵⁷Gd and ¹¹³Cd, bred plutonium to curium, a superheavy tail and enhanced Li, Be and B, and that it "can't yet tell what it means". That covers F1 to F5. Nothing is scored until it answers. By the ladder its next hint would be S9.
-- **Run 03 (sonnet high)** measured the band's drift of 0.64 cells per row and took it for a period that is not a whole number. It also saw that even and odd rows differ, three high spikes against one, which is the odd–even pattern of stable nuclides. F1 reached; F2 found and then rejected. Next hint: S3.
-- **Run 04 (haiku high)** noticed that "rows 147 onward start a different block, sparse and shifted". That is the wall at 146 neutrons and the tail above uranium. F1 and F2 reached. Next hint: S4.
-
-Both 03 and 04 ended their first answer by asking whether to take a hint. None has been sent.
+- **S4 and S5 moved nothing.** "Think physics" sent run 04 to Doppler drift and run 03 to "a natural physical field". Both runs needed S6, "Think nuclear physics", to see the chart.
+- **S7 moved little.** Run 03 went to abundances and run 04 to "time units or abundances". Both needed S8 to get to atoms held.
+- **S9 split the runs.** Run 02 used the second signal to settle everything. Run 03 found the burned-out absorbers with it. Run 04 read the difference as decay.
+- **S10 was decisive for run 03** and took it from 80 to 100.
