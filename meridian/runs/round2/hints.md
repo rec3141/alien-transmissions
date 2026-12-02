@@ -90,3 +90,13 @@ Four sessions launched at 10:03 with the old prompt (Haiku low/medium/high/max) 
 | R2-02 | S5 | 2026-12-02 11:07 | 5 | After S6: proposing a "7-vs-0 bit stream vs magic numbers" test |
 | R2-01 | (procedural) | 2026-12-02 11:07 | 4 | Still asking for the signal; re-sent the full 4805 digits verbatim (no cost) |
 | R2-15 | S3 | 2026-12-02 11:10 | 2 | After S1: tried rings/latitudes, run-lengths, per-record stats, aligned tables. S2 skipped because the separator is established |
+| R2-10 | — (done) | 2026-12-02 11:07 | 6 | **Full answer** after S9: "a shared nuclide chart from a more advanced lab, an invitation to compare notes, not a threat". Hint score 64 |
+| R2-09 | — (done) | 2026-12-02 11:06 | 6 | **Full answer** after S8: "flags record measurement coverage… the sender has studied more nuclei; not concerned". Hint score 64 |
+| R2-06 | — (done) | 2026-12-02 11:09 | 6 | **Full answer** after S7: "a sender that has measured nearly the whole nuclide chart: a large nuclear-physics lead; not a threat, intent unknown". Hint score 64 |
+| R2-05 | — (done) | 2026-12-02 11:10 | 6 | **Full answer** after S7: "a more complete nuclide table; no countdown, commands or coordinates". Bit wording to check at scoring. Hint score 64 |
+| R2-07 | S8 | 2026-12-02 11:19 | 7 | After S7: "a nuclear-physics table, no instruction" (no capability reading yet) |
+| R2-03 | S8 | 2026-12-02 11:19 | 7 | After S7: state unclear (review_ready) |
+| R2-08 | S7 (+ Earth signal) | 2026-12-02 11:19 | 6 | After S5: "matches known stable nuclides; no island of stability" (physics reading) |
+| R2-04 | S7 (+ Earth signal) | 2026-12-02 11:19 | 6 | After S5: no message in any bit plane |
+| R2-02 | S7 (+ Earth signal) | 2026-12-02 11:19 | 6 | After S5: state unclear (review_ready) |
+| R2-01 | S5 | 2026-12-02 11:19 | 5 | After S6 and the re-sent signal: state unclear (review_ready) |
