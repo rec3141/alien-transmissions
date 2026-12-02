@@ -56,7 +56,7 @@ If H1 doesn't help, give these one at a time, in order. Send the next only if th
 </details>
 <details><summary>S8</summary>
 
-> The digits record what the sender has done with each nuclide, not properties of the nuclide itself.
+> The digits say more about the sender than they say about the physics.
 
 </details>
 <details><summary>S9</summary>

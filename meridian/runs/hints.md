@@ -24,7 +24,7 @@ Each step gives one small nudge. Send the next only if the previous one didn't m
 | S5 | Each nonzero digit is a sum of distinct powers of two (1, 2, 4). |
 | S6 | Nuclear. |
 | S7 | Compare the incoming signal with Earth's, cell by cell. |
-| S8 | The digits record what the sender has done with each nuclide, not properties of the nuclide itself. |
+| S8 | The digits say more about the sender than they say about the physics. |
 | S9 | One bit is about making it, one about weighing it, and one about watching it decay. Which is which? |
 
 H1 (Earth's outgoing signal) is still the published first hint. The S-steps follow it.
@@ -81,3 +81,5 @@ H1 (Earth's outgoing signal) is still the published first hint. The S-steps foll
 | 13 | S9 | 2026-12-02 ~09:22 | "Measurement status", near-peer |
 | 14 | S9 | 2026-12-02 ~09:22 | Read it as "measured properties"; capability gap |
 | 15 | S9 | 2026-12-02 ~09:22 | Read clear bits as "no decay data"; advanced capability |
+
+Note: S8 was reworded at ~09:25 on 2026-12-02 at the user's request. Runs 05, 06, 07 and 09 received the original wording ("The digits record what the sender has done with each nuclide, not properties of the nuclide itself.").
