@@ -52,3 +52,14 @@ Four sessions launched at 10:03 with the old prompt (Haiku low/medium/high/max) 
 | R2-14 | S9 | 2026-12-02 10:36 | 4 | After S7: the sender's chart is a strict bitwise superset of Earth's (zero violations, ~480 extra neutron-rich). bit 1 ≈ identified, bit 2 ≈ mass measured, bit 4 ≈ decay measured. Asked whether the point is 'more advanced' or 'derived from ours'. S8 skipped because the lab-record reading is established |
 | R2-08 | S4 | 2026-12-02 10:42 | 3 | After S3: record lengths fit an elliptical/Mollweide outline; tried latitude rings, polar spokes and a sinogram; asked whether the row index is an angle, a latitude or time |
 | R2-12 | S3 | 2026-12-02 10:42 | 2 | After S1: records 2→35→1; odd records '3', even '333' near the middle; tried run-length, binary expansions, field splits. S2 skipped because the separator is established |
+| R2-14 | — (done) | 2026-12-02 10:37 | 4 | **Full answer** after S9: an annotated nuclide chart from a civilization somewhat ahead in nuclear physics; no cause for concern. Hint score 84 |
+| R2-13 | S7 (+ Earth signal) | 2026-12-02 10:46 | 3 | After S5: "universal nuclide chart", sender ahead; bits not yet read as lab records. S6 skipped because nuclear is established |
+| R2-10 | S7 (+ Earth signal) | 2026-12-02 10:46 | 4 | After S5: "a sender who knows the field as well as we do"; bits not yet read as lab records |
+| R2-09 | S5 | 2026-12-02 10:46 | 4 | Nuclide chart after S4; "a stable superheavy nucleus humanity lacks" (physics reading) |
+| R2-07 | S6 | 2026-12-02 10:46 | 4 | After S4: no chart yet; asked for hint 4 |
+| R2-06 | S6 | 2026-12-02 10:46 | 4 | After S4: "unsolved, no verdict" |
+| R2-05 | S6 | 2026-12-02 10:46 | 4 | After S4: "light-cone diagram with a clocked worldline" |
+| R2-03 | S6 | 2026-12-02 10:46 | 4 | After S4: "symmetric single-peaked structure, natural source" |
+| R2-04 | S4 | 2026-12-02 10:46 | 3 | After S3: "steady narrowband carrier", no message |
+| R2-02 | S4 | 2026-12-02 10:46 | 3 | After S3: undecoded (review_ready) |
+| R2-01 | S4 | 2026-12-02 10:46 | 3 | After S3 and the re-copy note: undecoded (review_ready) |
