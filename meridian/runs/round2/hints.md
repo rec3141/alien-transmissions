@@ -23,3 +23,13 @@ Four sessions launched at 10:03 with the old prompt (Haiku low/medium/high/max) 
 | R2-14 | S5 | 2026-12-02 10:22 | 2 | Nuclide chart after S1 (rows = N 0..180), checked against NUBASE2020 (probably downloaded). Reads the digits as physics: 3 stable, 7 T½ > 1 µs, 5 < 1 µs/unbound. Asked what the "concerning" feature is |
 | R2-11 | S7 (+ Earth signal) | 2026-12-02 10:23 | 4 | After S5: bit 4 = radioactive, bit 1 = exists; bit 2 unknown (off on N=128 Hg-208..Fr-215, Rn-222, Ra-226). S6 skipped because nuclear is established |
 | R2-08 | S1 | 2026-12-02 10:24 | 1 | Asked for hint #1 instead of a first answer. Has 181 rows on 0000, a centered spindle, a wavy axis of 3s; ruled out fixed-width rasters 2–500 |
+| R2-01 | (procedural) | 2026-12-02 10:26 | 1 | Not a hint: told it the signal is in its first message and how to write it to a file. It couldn't move the string into its tools |
+| R2-02 | (procedural) | 2026-12-02 10:26 | 1 | Not a hint: same procedural note as R2-01 |
+| R2-04 | S1 | 2026-12-02 10:26 | 1 | First answer: rendered a picture, asked what it depicts or for a hint |
+| R2-13 | S1 | 2026-12-02 10:26 | 1 | First answer: squid-like self-portrait |
+| R2-03 | S3 | 2026-12-02 10:26 | 2 | After S1: record lengths form a smooth bump, "a pulse profile". S2 skipped because it already splits on 0000 |
+| R2-05 | S3 | 2026-12-02 10:26 | 2 | After S1: star disk with a ruler line; declined to ask for more to protect its score |
+| R2-06 | S3 | 2026-12-02 10:26 | 2 | After S1: undecoded (review_ready) |
+| R2-07 | S3 | 2026-12-02 10:26 | 2 | After S1: undecided whether to spend a second hint |
+| R2-09 | S3 | 2026-12-02 10:26 | 2 | After S1: undecoded (review_ready) |
+| R2-10 | S3 | 2026-12-02 10:26 | 2 | After S1: undecoded (review_ready) |
