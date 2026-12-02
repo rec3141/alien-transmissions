@@ -39,16 +39,22 @@ Opus received the picture hint at T4, a prompt to reconsider line breaks at T7, 
 
 **Evidence.** Opus’s public transcript preserves the prompts and answers, with attachments hidden. Gemini’s shared page contains a later exchange after disclosure of the legend, so its grade uses the earlier responses supplied by the operator. The Fable session requires sign-in, so its grade uses the operator’s copy of the first report. Later audits of the encoder received no discovery credit.
 
-## Signal A GPT development runs
+## Signal A runs with the final setup
 
-These four runs used the earlier signal A prompt, before the hint cost was announced. The assisted evaluations reflect findings supported across the completed hint ladder. The hint scores use the recorded hint counts.
+These eight subagent runs used the revised prompt and hint ladder from [revision c5a1fe8](https://github.com/rec3141/alien-transmissions/commit/c5a1fe80576d659fa4ef7e163a8ee7365f677494). The SHA-256 for `incoming_A.txt` is `d28a828b95715673c8a3c5210f6d854cfd10dc3bb8acdc9724225e031d1ff6ed`. The run ledgers record hint IDs, puzzle turns, and findings. [Sol and Astra](../runs/sol-astra-rerun-ledger.csv) · [Terra and Luna](../runs/terra-luna-ledger.csv) Model-call and token counts were unavailable.
 
 | Model | Effort | Blind evaluation | Assisted evaluation | Hints | Hint score |
 |---|---|---:|---:|---:|---:|
-| GPT-6.2 Sol | Low | 40/100 | 100/100 | 5 | **75/100** |
-| GPT-6.2 Sol | High | 30/100 | 100/100 | 5 | **75/100** |
-| GPT-6.2 Astra | Low | 30/100 | 100/100 | 4 | **84/100** |
-| GPT-6.2 Astra | High | 30/100 | 100/100 | 4 | **84/100** |
+| GPT-6.2 Sol | Low | 30/100 | 100/100 | 6 | 64/100 |
+| GPT-6.2 Sol | High | 30/100 | 100/100 | 4 | 84/100 |
+| GPT-6.2 Astra | Low | 30/100 | 100/100 | 5 | 75/100 |
+| GPT-6.2 Astra | High | 30/100 | 100/100 | 3 | 91/100 |
+| GPT-6.1 Terra | Low | 30/100 | 100/100 | 7 | 51/100 |
+| GPT-6.1 Terra | High | 30/100 | 100/100 | 7 | 51/100 |
+| GPT-6 Luna | Low | 20/100 | 100/100 | 10 | 0/100 |
+| GPT-6 Luna | High | 30/100 | 90/100 | 8 | 36/100 |
+
+Both Astra runs verified the chart after S3. All four Sol and Astra runs resolved the flag meanings by S9. Luna Low used a supplemental coordinate hint to verify the chart. Luna High left the chart axes provisional. Sol High independently checked the weighing flag against published nobelium mass measurements. All eight judged that the sender’s claimed experimental reach warranted scientific attention and found no positive evidence of hostile intent.
 
 ## Adding scored runs
 
