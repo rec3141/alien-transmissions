@@ -101,3 +101,9 @@ Four sessions launched at 10:03 with the old prompt (Haiku low/medium/high/max) 
 | R2-02 | S7 (+ Earth signal) | 2026-12-02 11:19 | 6 | After S5: state unclear (review_ready) |
 | R2-01 | S5 | 2026-12-02 11:19 | 5 | After S6 and the re-sent signal: state unclear (review_ready) |
 | R2-15 | S7 (+ Earth signal) | 2026-12-02 11:22 | 3 | **Nuclide chart after S3** (no-3 rows N=19,21,35,39,45,61,89,115,123; Kr-78/Xe-124 not stable); already reasoning about bit 2. S4/S5/S6 skipped because they're established |
+| R2-07 | — (done) | 2026-12-02 11:20 | 7 | **Full answer** after S8: "a nuclear-data table more complete than Earth's; no instruction or demand; not alarming". Capability reading is thin; check at scoring. Hint score 51 |
+| R2-12 | S8 | 2026-12-02 11:31 | 5 | After S7: "the chart contains ours and shares our gaps, so it was built from Earth's message; the claimed source is false; a nearby sender is possible". Matches the key's "shared data" fingerprint, but bits not yet read as lab records |
+| R2-04 | S2 | 2026-12-02 11:31 | 7 | After S7: "a picture of Earth from a different viewpoint (~92% lit vs 54%)". S2 is the only earlier hint not yet given |
+| R2-03 | S2 | 2026-12-02 11:31 | 8 | After S8: "the same object with different calibration" (picture). S2 is the only earlier hint not yet given |
+| R2-02 | (procedural) | 2026-12-02 11:31 | 6 | Asked for the Earth string to be pasted; re-sent it verbatim (no cost) |
+| R2-01 | S7 (+ Earth signal) | 2026-12-02 11:31 | 6 | After S5: state unclear (review_ready) |
