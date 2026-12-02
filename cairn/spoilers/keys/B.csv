@@ -1,0 +1,3804 @@
+Z,N,A,nuclide,cell,log10_atoms,mean_life_s,main_route
+1,0,1,1H,54,53.96,inf,stock
+0,1,1,1n,34,33.04,879.8,free neutrons
+1,1,2,2H,50,49.49,inf,stock
+2,1,3,3He,50,49.10,inf,stock
+1,2,3,3H,44,43.25,5.609e+08,light fragments
+2,2,4,4He,53,52.95,inf,stock
+3,3,6,6Li,45,44.64,inf,spallation
+4,3,7,7Be,41,40.72,6.634e+06,spallation
+5,3,8,8B,34,33.29,1.114,spallation
+6,3,9,9C,32,31.46,0.1825,spallation
+2,4,6,6He,33,32.84,1.164,spallation
+3,4,7,7Li,46,45.53,inf,stock
+6,4,10,10C,35,34.77,27.85,spallation
+3,5,8,8Li,34,33.41,1.21,spallation
+4,5,9,9Be,46,45.01,inf,spallation
+5,5,10,10B,45,44.80,inf,spallation
+6,5,11,11C,38,37.33,1761,spallation
+7,5,12,12N,32,31.55,0.01587,spallation
+8,5,13,13O,31,30.68,0.01238,evaporated protons and alphas
+2,6,8,8He,31,30.51,0.1724,spallation
+3,6,9,9Li,32,31.87,0.2571,spallation
+4,6,10,10Be,45,44.39,6.315e+13,spallation
+5,6,11,11B,46,45.46,inf,decay of by-products
+6,6,12,12C,51,50.51,inf,stock
+7,6,13,13N,38,37.02,862.6,spallation
+8,6,14,14O,36,35.39,101.9,spallation
+4,7,11,11Be,34,33.75,19.85,spallation
+5,7,12,12B,32,31.84,0.02914,spallation
+6,7,13,13C,49,48.54,inf,stock
+7,7,14,14N,51,50.01,inf,stock
+8,7,15,15O,37,36.41,176.4,spallation
+10,7,17,17Ne,32,31.72,0.1575,evaporated protons and alphas
+12,7,19,19Mg,20,19.52,7.213e-12,evaporated protons and alphas
+3,8,11,11Li,29,28.09,0.01262,spallation
+4,8,12,12Be,30,29.84,0.03096,spallation
+5,8,13,13B,31,30.88,0.02476,spallation
+6,8,14,14C,48,47.14,2.595e+11,neutron capture
+7,8,15,15N,48,47.60,inf,stock
+8,8,16,16O,51,50.89,inf,stock
+9,8,17,17F,36,35.51,92.87,spallation
+10,8,18,18Ne,34,33.51,2.401,evaporated protons and alphas
+12,8,20,20Mg,31,30.33,0.1304,evaporated protons and alphas
+14,8,22,22Si,25,24.59,0.04141,spallation
+5,9,14,14B,30,29.10,0.01783,spallation
+6,9,15,15C,33,32.49,3.533,spallation
+7,9,16,16N,34,33.81,10.29,spallation
+8,9,17,17O,48,47.47,inf,stock
+9,9,18,18F,38,37.70,9499,spallation
+10,9,19,19Ne,35,34.99,24.9,spallation
+11,9,20,20Na,33,32.34,0.6462,spallation
+12,9,21,21Mg,32,31.04,0.1731,evaporated protons and alphas
+13,9,22,22Al,31,30.29,0.1314,evaporated protons and alphas
+14,9,23,23Si,29,28.93,0.06103,evaporated protons and alphas
+4,10,14,14Be,27,26.03,0.006535,spallation
+5,10,15,15B,28,27.89,0.01469,spallation
+6,10,16,16C,32,31.04,1.082,spallation
+7,10,17,17N,33,32.84,6.02,spallation
+8,10,18,18O,49,48.20,inf,stock
+9,10,19,19F,47,46.45,inf,stock
+10,10,20,20Ne,51,50.02,inf,stock
+11,10,21,21Na,35,34.57,32.4,spallation
+12,10,22,22Mg,34,33.30,5.59,spallation
+13,10,23,23Al,32,31.60,0.6434,evaporated protons and alphas
+14,10,24,24Si,31,30.08,0.2066,evaporated protons and alphas
+6,11,17,17C,30,29.16,0.2784,spallation
+7,11,18,18N,31,30.91,0.8933,spallation
+8,11,19,19O,34,33.55,38.19,spallation
+9,11,20,20F,34,33.91,15.88,spallation
+10,11,21,21Ne,48,47.41,inf,stock
+11,11,22,22Na,42,41.44,1.185e+08,spallation
+12,11,23,23Mg,35,34.41,16.31,spallation
+13,11,24,24Al,33,32.77,2.962,spallation
+14,11,25,25Si,31,30.97,0.3183,evaporated protons and alphas
+15,11,26,26P,31,30.04,0.0629,evaporated protons and alphas
+16,11,27,27S,29,28.59,0.02352,evaporated protons and alphas
+5,12,17,17B,25,24.79,0.007329,spallation
+6,12,18,18C,28,27.70,0.1327,spallation
+7,12,19,19N,30,29.65,0.4847,spallation
+8,12,20,20O,33,32.42,19.49,spallation
+9,12,21,21F,33,32.98,5.999,spallation
+10,12,22,22Ne,49,48.88,inf,stock
+11,12,23,23Na,49,48.27,inf,stock
+12,12,24,24Mg,50,49.44,inf,stock
+13,12,25,25Al,34,33.94,10.34,spallation
+14,12,26,26Si,33,32.87,3.239,spallation
+15,12,27,27P,32,31.39,0.3751,evaporated protons and alphas
+16,12,28,28S,31,30.03,0.1803,evaporated protons and alphas
+18,12,30,30Ar,15,14.49,1.443e-11,spallation
+19,12,31,31K,12,11.71,1.443e-11,spallation
+6,13,19,19C,26,25.58,0.06665,spallation
+7,13,20,20N,28,27.64,0.1962,spallation
+8,13,21,21O,31,30.42,4.934,spallation
+9,13,22,22F,32,31.68,6.103,spallation
+10,13,23,23Ne,36,35.26,53.6,neutron capture
+11,13,24,24Na,39,38.88,7.768e+04,neutron capture
+12,13,25,25Mg,49,48.54,inf,stock
+13,13,26,26Al,45,44.26,3.265e+13,spallation
+14,13,27,27Si,34,33.90,5.94,spallation
+15,13,28,28P,32,31.72,0.39,spallation
+16,13,29,29S,31,30.80,0.2712,evaporated protons and alphas
+18,13,31,31Ar,29,28.32,0.02164,evaporated protons and alphas
+5,14,19,19B,21,20.96,0.004213,spallation
+6,14,20,20C,24,23.65,0.02308,spallation
+7,14,21,21N,27,26.12,0.1226,spallation
+8,14,22,22O,30,29.08,3.246,spallation
+9,14,23,23F,31,30.49,3.217,spallation
+10,14,24,24Ne,34,33.58,292.6,spallation
+11,14,25,25Na,35,34.05,85.26,spallation
+12,14,26,26Mg,49,48.59,inf,stock
+13,14,27,27Al,49,48.44,inf,stock
+14,14,28,28Si,50,49.48,inf,stock
+15,14,29,29P,34,33.43,5.918,spallation
+16,14,30,30S,33,32.37,1.702,spallation
+17,14,31,31Cl,31,30.98,0.2741,evaporated protons and alphas
+18,14,32,32Ar,30,29.67,0.1414,evaporated protons and alphas
+7,15,22,22N,24,23.54,0.03318,spallation
+8,15,23,23O,27,26.23,0.1399,spallation
+9,15,24,24F,29,28.34,0.554,spallation
+10,15,25,25Ne,30,29.82,0.8685,spallation
+11,15,26,26Na,32,31.16,1.546,spallation
+12,15,27,27Mg,37,36.07,816.7,neutron capture
+13,15,28,28Al,37,36.09,194.3,neutron capture
+14,15,29,29Si,49,48.18,inf,stock
+15,15,30,30P,36,35.33,216.4,spallation
+16,15,31,31S,34,33.44,3.684,spallation
+17,15,32,32Cl,32,31.37,0.4299,evaporated protons and alphas
+18,15,33,33Ar,31,30.46,0.2496,evaporated protons and alphas
+20,15,35,35Ca,28,27.83,0.03708,evaporated protons and alphas
+6,16,22,22C,20,19.38,0.008945,spallation
+7,16,23,23N,23,22.18,0.02005,spallation
+8,16,24,24O,25,24.77,0.1117,spallation
+9,16,25,25F,27,26.43,0.1154,spallation
+10,16,26,26Ne,29,28.26,0.2842,spallation
+11,16,27,27Na,30,29.68,0.4343,spallation
+12,16,28,28Mg,37,36.13,1.086e+05,spallation
+13,16,29,29Al,35,34.72,567.8,spallation
+14,16,30,30Si,49,48.00,inf,stock
+15,16,31,31P,48,47.53,inf,stock
+16,16,32,32S,50,49.20,inf,stock
+17,16,33,33Cl,33,32.75,3.612,spallation
+18,16,34,34Ar,32,31.83,1.221,evaporated protons and alphas
+19,16,35,35K,31,30.27,0.2528,evaporated protons and alphas
+20,16,36,36Ca,29,28.99,0.1456,evaporated protons and alphas
+9,17,26,26F,25,24.04,0.01183,spallation
+10,17,27,27Ne,27,26.21,0.04458,spallation
+11,17,28,28Na,28,27.65,0.04775,spallation
+12,17,29,29Mg,31,30.44,1.875,spallation
+13,17,30,30Al,32,31.88,5.223,spallation
+14,17,31,31Si,38,37.17,1.36e+04,neutron capture
+15,17,32,32P,40,39.18,1.779e+06,neutron capture
+16,17,33,33S,48,47.13,inf,stock
+17,17,34,34Cl,33,32.90,2.203,spallation
+18,17,35,35Ar,33,32.72,2.562,spallation
+19,17,36,36K,31,30.93,0.492,spallation
+20,17,37,37Ca,30,29.87,0.2611,evaporated protons and alphas
+22,17,39,39Ti,28,27.74,0.04112,evaporated protons and alphas
+8,18,26,26O,12,11.44,6.059e-12,spallation
+9,18,27,27F,23,22.43,0.007213,spallation
+10,18,28,28Ne,25,24.74,0.02712,spallation
+11,18,29,29Na,27,26.65,0.06232,spallation
+12,18,30,30Mg,29,28.86,0.4573,spallation
+13,18,31,31Al,31,30.33,0.9291,spallation
+14,18,32,32Si,42,41.18,7.148e+09,spallation
+15,18,33,33P,39,38.59,3.16e+06,spallation
+16,18,34,34S,48,47.87,inf,stock
+17,18,35,35Cl,48,47.10,inf,stock
+18,18,36,36Ar,49,48.44,inf,stock
+19,18,37,37K,33,32.14,1.784,spallation
+20,18,38,38Ca,32,31.09,0.6401,spallation
+22,18,40,40Ti,29,28.53,0.0756,evaporated protons and alphas
+24,18,42,42Cr,22,21.49,0.01919,spallation
+10,19,29,29Ne,24,23.26,0.02121,spallation
+11,19,30,30Na,26,25.43,0.06622,spallation
+12,19,31,31Mg,28,27.70,0.3895,spallation
+13,19,32,32Al,29,28.09,0.04703,spallation
+14,19,33,33Si,32,31.48,8.916,spallation
+15,19,34,34P,33,32.70,17.93,spallation
+16,19,35,35S,41,40.38,1.089e+07,neutron capture
+17,19,36,36Cl,46,45.69,1.372e+13,neutron capture
+18,19,37,37Ar,42,41.77,4.364e+06,neutron capture
+19,19,38,38K,36,35.19,662.3,spallation
+20,19,39,39Ca,33,32.14,1.241,spallation
+21,19,40,40Sc,31,30.26,0.263,evaporated protons and alphas
+22,19,41,41Ti,30,29.23,0.1182,evaporated protons and alphas
+24,19,43,43Cr,24,23.93,0.03044,spallation
+26,19,45,45Fe,19,18.44,0.003607,spallation
+9,20,29,29F,20,19.07,0.003607,spallation
+10,20,30,30Ne,22,21.52,0.01042,spallation
+11,20,31,31Na,24,23.69,0.02424,spallation
+12,20,32,32Mg,27,26.00,0.116,spallation
+13,20,33,33Al,28,27.16,0.05981,spallation
+14,20,34,34Si,31,30.25,3.996,spallation
+15,20,35,35P,33,32.56,68.24,spallation
+16,20,36,36S,46,45.42,inf,stock
+17,20,37,37Cl,47,46.73,inf,stock
+18,20,38,38Ar,48,47.72,inf,stock
+19,20,39,39K,48,47.06,inf,stock
+20,20,40,40Ca,49,48.29,inf,stock
+21,20,41,41Sc,32,31.36,0.8603,spallation
+22,20,42,42Ti,31,30.28,0.3005,evaporated protons and alphas
+23,20,43,43V,28,28.00,0.1144,spallation
+24,20,44,44Cr,27,26.16,0.06175,spallation
+26,20,46,46Fe,22,21.59,0.01876,spallation
+28,20,48,48Ni,16,15.56,0.00404,spallation
+10,21,31,31Ne,20,19.66,0.004905,spallation
+11,21,32,32Na,23,22.17,0.01861,spallation
+12,21,33,33Mg,25,24.78,0.1327,spallation
+13,21,34,34Al,27,26.13,0.07752,spallation
+14,21,35,35Si,29,28.69,1.125,spallation
+15,21,36,36P,31,30.77,8.079,spallation
+16,21,37,37S,34,33.70,437.1,spallation
+17,21,38,38Cl,36,35.85,3223,neutron capture
+18,21,39,39Ar,44,43.70,1.22e+10,neutron capture
+19,21,40,40K,45,44.42,5.682e+16,neutron capture
+20,21,41,41Ca,45,44.86,4.526e+12,neutron capture
+21,21,42,42Sc,33,32.08,0.9821,spallation
+22,21,43,43Ti,32,31.25,0.7343,spallation
+23,21,44,44V,30,29.46,0.1601,spallation
+24,21,45,45Cr,28,27.91,0.08786,spallation
+25,21,46,46Mn,27,26.09,0.05223,spallation
+26,21,47,47Fe,24,23.94,0.03159,spallation
+28,21,49,49Ni,19,18.67,0.01082,spallation
+9,22,31,31F,16,15.64,0.002885,spallation
+10,22,32,32Ne,19,18.10,0.005049,spallation
+11,22,33,33Na,21,20.52,0.01183,spallation
+12,22,34,34Mg,24,23.14,0.06478,spallation
+13,22,35,35Al,25,24.77,0.05505,spallation
+14,22,36,36Si,28,27.42,0.7257,spallation
+15,22,37,37P,30,29.43,3.333,spallation
+16,22,38,38S,35,34.24,1.474e+04,spallation
+17,22,39,39Cl,35,34.75,4865,spallation
+18,22,40,40Ar,45,44.92,inf,stock
+19,22,41,41K,46,45.92,inf,stock
+20,22,42,42Ca,47,46.11,inf,stock
+21,22,43,43Sc,37,36.86,2.021e+04,spallation
+22,22,44,44Ti,42,41.49,2.691e+09,spallation
+23,22,45,45V,32,31.18,0.7892,spallation
+24,22,46,46Cr,30,29.75,0.3236,spallation
+25,22,47,47Mn,29,28.04,0.127,spallation
+26,22,48,48Fe,27,26.06,0.06535,spallation
+28,22,50,50Ni,22,21.36,0.02669,spallation
+11,23,34,34Na,19,18.83,0.007935,spallation
+12,23,35,35Mg,22,21.14,0.0163,spallation
+13,23,36,36Al,24,23.86,0.1298,spallation
+14,23,37,37Si,26,25.70,0.2034,spallation
+15,23,38,38P,28,27.83,0.9233,spallation
+16,23,39,39S,31,30.38,16.59,spallation
+17,23,40,40Cl,33,32.35,116.9,spallation
+18,23,41,41Ar,36,35.32,9488,spallation
+19,23,42,42K,38,37.13,6.417e+04,neutron capture
+20,23,43,43Ca,46,45.44,inf,stock
+21,23,44,44Sc,38,37.11,2.099e+04,spallation
+22,23,45,45Ti,37,36.76,1.6e+04,spallation
+23,23,46,46V,32,31.83,0.6097,spallation
+24,23,47,47Cr,32,31.06,0.6659,spallation
+25,23,48,48Mn,30,29.50,0.2281,spallation
+26,23,49,49Fe,28,27.72,0.09334,spallation
+27,23,50,50Co,26,25.72,0.05598,spallation
+28,23,51,51Ni,24,23.43,0.03434,spallation
+10,24,34,34Ne,15,14.59,0.002885,spallation
+11,24,35,35Na,17,16.73,0.002164,spallation
+12,24,36,36Mg,20,19.25,0.005627,spallation
+13,24,37,37Al,22,21.64,0.01645,spallation
+14,24,38,38Si,25,24.13,0.09089,spallation
+15,24,39,39P,27,26.36,0.4068,spallation
+16,24,40,40S,30,29.27,12.7,spallation
+17,24,41,41Cl,32,31.15,55.4,spallation
+18,24,42,42Ar,40,39.66,1.498e+09,spallation
+19,24,43,43K,37,36.46,1.158e+05,spallation
+20,24,44,44Ca,47,46.62,inf,stock
+21,24,45,45Sc,46,45.08,inf,stock
+22,24,46,46Ti,46,45.82,inf,stock
+23,24,47,47V,36,36.00,2822,spallation
+24,24,48,48Cr,38,37.03,1.12e+05,spallation
+25,24,49,49Mn,31,30.85,0.5511,spallation
+26,24,50,50Fe,30,29.29,0.2193,spallation
+27,24,51,51Co,29,28.71,0.09926,evaporated protons and alphas
+28,24,52,52Ni,26,25.37,0.0603,spallation
+30,24,54,54Zn,17,16.23,0.002597,spallation
+12,25,37,37Mg,19,18.14,0.01154,spallation
+13,25,38,38Al,21,20.22,0.01298,spallation
+14,25,39,39Si,23,22.73,0.05944,spallation
+15,25,40,40P,25,24.96,0.2164,spallation
+16,25,41,41S,28,27.58,2.871,spallation
+17,25,42,42Cl,30,29.45,9.81,spallation
+18,25,43,43Ar,33,32.31,464.8,spallation
+19,25,44,44K,34,33.95,1916,spallation
+20,25,45,45Ca,40,39.88,2.027e+07,neutron capture
+21,25,46,46Sc,40,39.66,1.044e+07,neutron capture
+22,25,47,47Ti,46,45.77,inf,stock
+23,25,48,48V,40,39.13,1.991e+06,spallation
+24,25,49,49Cr,37,36.07,3662,spallation
+25,25,50,50Mn,32,31.47,0.4086,spallation
+26,25,51,51Fe,31,30.60,0.4406,spallation
+27,25,52,52Co,30,29.47,0.1611,evaporated protons and alphas
+28,25,53,53Ni,29,28.10,0.07964,evaporated protons and alphas
+30,25,55,55Zn,20,19.46,0.02857,spallation
+11,26,37,37Na,14,13.57,0.001443,spallation
+12,26,38,38Mg,17,16.18,0.002885,spallation
+13,26,39,39Al,19,18.90,0.01096,spallation
+14,26,40,40Si,22,21.46,0.04501,spallation
+15,26,41,41P,24,23.70,0.1457,spallation
+16,26,42,42S,27,26.26,1.466,spallation
+17,26,43,43Cl,29,28.16,4.516,spallation
+18,26,44,44Ar,32,31.79,1027,spallation
+19,26,45,45K,34,33.09,1541,spallation
+20,26,46,46Ca,44,43.90,inf,stock
+21,26,47,47Sc,38,37.32,4.175e+05,spallation
+22,26,48,48Ti,47,46.76,inf,stock
+23,26,49,49V,41,40.55,4.113e+07,spallation
+24,26,50,50Cr,47,46.28,inf,stock
+25,26,51,51Mn,37,36.04,3965,spallation
+26,26,52,52Fe,37,36.38,4.298e+04,spallation
+27,26,53,53Co,31,30.75,0.3529,evaporated protons and alphas
+28,26,54,54Ni,30,29.06,0.1646,evaporated protons and alphas
+29,26,55,55Cu,29,28.42,0.08065,evaporated protons and alphas
+30,26,56,56Zn,22,21.55,0.04674,spallation
+13,27,40,40Al,18,17.84,0.01443,spallation
+14,27,41,41Si,21,20.12,0.02885,spallation
+15,27,42,42P,23,22.29,0.06997,spallation
+16,27,43,43S,25,24.66,0.3823,spallation
+17,27,44,44Cl,27,26.52,0.8108,spallation
+18,27,45,45Ar,30,29.51,30.99,spallation
+19,27,46,46K,32,31.37,138.9,spallation
+20,27,47,47Ca,37,36.05,5.654e+05,spallation
+21,27,48,48Sc,37,36.38,2.268e+05,spallation
+22,27,49,49Ti,46,45.67,inf,stock
+23,27,50,50V,44,43.70,1.234e+25,spallation
+24,27,51,51Cr,41,40.12,3.453e+06,neutron capture
+25,27,52,52Mn,39,38.69,6.969e+05,spallation
+26,27,53,53Fe,36,35.28,736.6,spallation
+27,27,54,54Co,32,31.09,0.2788,evaporated protons and alphas
+28,27,55,55Ni,31,30.29,0.2942,evaporated protons and alphas
+29,27,56,56Cu,30,29.06,0.1166,evaporated protons and alphas
+30,27,57,57Zn,28,27.81,0.06593,evaporated protons and alphas
+32,27,59,59Ge,16,15.76,0.01919,spallation
+11,28,39,39Na,11,10.84,0.001443,spallation
+12,28,40,40Mg,14,13.36,0.001443,spallation
+13,28,41,41Al,17,16.36,0.008656,spallation
+14,28,42,42Si,19,18.67,0.01803,spallation
+15,28,43,43P,21,20.98,0.05165,spallation
+16,28,44,44S,24,23.21,0.1443,spallation
+17,28,45,45Cl,26,25.55,0.5958,spallation
+18,28,46,46Ar,29,28.50,12.12,spallation
+19,28,47,47K,31,30.22,25.07,spallation
+20,28,48,48Ca,46,45.57,2.55e+27,stock
+21,28,49,49Sc,36,35.30,4950,decay of by-products
+22,28,50,50Ti,46,45.61,inf,stock
+23,28,51,51V,46,45.99,inf,stock
+24,28,52,52Cr,48,47.57,inf,stock
+25,28,53,53Mn,45,44.15,1.685e+14,spallation
+26,28,54,54Fe,49,48.23,inf,stock
+27,28,55,55Co,38,37.10,9.105e+04,evaporated protons and alphas
+28,28,56,56Ni,38,37.36,7.572e+05,spallation
+29,28,57,57Cu,30,30.00,0.2833,evaporated protons and alphas
+30,28,58,58Zn,29,28.61,0.1241,evaporated protons and alphas
+32,28,60,60Ge,19,18.10,0.0303,spallation
+13,29,42,42Al,14,13.06,0.004328,spallation
+14,29,43,43Si,17,16.34,0.04328,spallation
+15,29,44,44P,19,18.25,0.02669,spallation
+16,29,45,45S,21,20.78,0.0981,spallation
+17,29,46,46Cl,24,23.14,0.3347,spallation
+18,29,47,47Ar,26,25.51,1.775,spallation
+19,29,48,48K,28,27.73,9.854,spallation
+20,29,49,49Ca,35,34.46,754.6,neutron capture
+21,29,50,50Sc,32,31.45,147.9,spallation
+22,29,51,51Ti,34,33.67,498.6,neutron capture
+23,29,52,52V,36,35.18,324,neutron capture
+24,29,53,53Cr,47,46.62,inf,stock
+25,29,54,54Mn,41,40.68,3.89e+07,spallation
+26,29,55,55Fe,43,42.68,1.255e+08,neutron capture
+27,29,56,56Co,40,39.23,9.627e+06,evaporated protons and alphas
+28,29,57,57Ni,38,37.26,1.849e+05,spallation
+29,29,58,58Cu,32,31.27,4.622,evaporated protons and alphas
+30,29,59,59Zn,30,29.42,0.2578,evaporated protons and alphas
+31,29,60,60Ga,23,22.67,0.1045,spallation
+32,29,61,61Ge,21,20.26,0.05872,spallation
+34,29,63,63Se,15,14.66,0.01904,spallation
+13,30,43,43Al,12,11.46,0.005771,spallation
+14,30,44,44Si,14,13.83,0.005771,spallation
+15,30,45,45P,17,16.44,0.01443,spallation
+16,30,46,46S,20,19.20,0.07213,spallation
+17,30,47,47Cl,22,21.39,0.1457,spallation
+18,30,48,48Ar,24,23.69,0.5987,spallation
+19,30,49,49K,26,25.70,1.818,spallation
+20,30,50,50Ca,29,28.15,19.4,spallation
+21,30,51,51Sc,30,29.45,17.89,spallation
+22,30,52,52Ti,32,31.68,147.2,spallation
+23,30,53,53V,33,32.89,133.6,spallation
+24,30,54,54Cr,47,46.05,inf,stock
+25,30,55,55Mn,48,47.49,inf,stock
+26,30,56,56Fe,50,49.43,inf,stock
+27,30,57,57Co,40,39.90,3.388e+07,decay of by-products
+28,30,58,58Ni,49,48.04,inf,stock
+29,30,59,59Cu,33,32.83,117.6,evaporated protons and alphas
+30,30,60,60Zn,33,32.85,206,evaporated protons and alphas
+31,30,61,61Ga,28,27.19,0.2393,evaporated protons and alphas
+32,30,62,62Ge,23,22.19,0.119,spallation
+34,30,64,64Se,18,17.13,0.0326,spallation
+14,31,45,45Si,12,11.58,0.005771,spallation
+15,31,46,46P,15,14.24,0.01298,spallation
+16,31,47,47S,17,16.82,0.03462,spallation
+17,31,48,48Cl,19,18.90,0.04328,spallation
+18,31,49,49Ar,22,21.59,0.3405,spallation
+19,31,50,50K,24,23.52,0.681,spallation
+20,31,51,51Ca,27,26.34,14.43,spallation
+21,31,52,52Sc,28,27.64,11.83,spallation
+22,31,53,53Ti,30,29.55,47.18,spallation
+23,31,54,54V,31,30.98,71.85,spallation
+24,31,55,55Cr,35,34.05,302.7,neutron capture
+25,31,56,56Mn,39,38.71,1.339e+04,neutron capture
+26,31,57,57Fe,48,47.83,inf,stock
+27,31,58,58Co,39,38.43,8.831e+06,spallation
+28,31,59,59Ni,46,45.65,3.688e+12,neutron capture
+29,31,60,60Cu,35,34.05,2052,decay of by-products
+30,31,61,61Zn,33,32.69,128.5,evaporated protons and alphas
+31,31,62,62Ga,28,27.54,0.1675,evaporated protons and alphas
+32,31,63,63Ge,27,26.63,0.2216,evaporated protons and alphas
+33,31,64,64As,22,21.55,0.09955,spallation
+34,31,65,65Se,20,19.26,0.04934,spallation
+36,31,67,67Kr,14,13.67,0.01068,spallation
+15,32,47,47P,13,12.18,0.005771,spallation
+16,32,48,48S,15,14.82,0.01443,spallation
+17,32,49,49Cl,18,17.41,0.05049,spallation
+18,32,50,50Ar,20,19.77,0.1529,spallation
+19,32,51,51K,23,22.04,0.5266,spallation
+20,32,52,52Ca,25,24.74,6.636,spallation
+21,32,53,53Sc,26,25.93,3.462,spallation
+22,32,54,54Ti,28,27.24,3.03,spallation
+23,32,55,55V,30,29.04,9.435,spallation
+24,32,56,56Cr,33,32.02,514.2,spallation
+25,32,57,57Mn,33,32.49,123.2,spallation
+26,32,58,58Fe,47,46.92,inf,stock
+27,32,59,59Co,47,46.85,inf,stock
+28,32,60,60Ni,48,47.63,inf,stock
+29,32,61,61Cu,36,35.08,1.736e+04,decay of by-products
+30,32,62,62Zn,35,34.95,4.775e+04,evaporated protons and alphas
+31,32,63,63Ga,31,30.54,46.74,evaporated protons and alphas
+32,32,64,64Ge,30,29.77,91.9,evaporated protons and alphas
+33,32,65,65As,24,23.28,0.188,spallation
+34,32,66,66Se,22,21.15,0.07791,spallation
+36,32,68,68Kr,17,16.38,0.03116,spallation
+16,33,49,49S,13,12.67,0.005771,spallation
+17,33,50,50Cl,16,15.24,0.01443,spallation
+18,33,51,51Ar,18,17.73,0.04328,spallation
+19,33,52,52K,21,20.16,0.1587,spallation
+20,33,53,53Ca,23,22.49,0.6651,spallation
+21,33,54,54Sc,25,24.09,0.7589,spallation
+22,33,55,55Ti,26,25.86,1.875,spallation
+23,33,56,56V,27,26.33,0.3116,spallation
+24,33,57,57Cr,30,29.44,30.44,spallation
+25,33,58,58Mn,30,29.60,4.328,spallation
+26,33,59,59Fe,40,39.74,5.547e+06,neutron capture
+27,33,60,60Co,43,42.77,2.4e+08,neutron capture
+28,33,61,61Ni,47,46.29,inf,stock
+29,33,62,62Cu,34,33.59,837.2,spallation
+30,33,63,63Zn,34,33.99,3330,evaporated protons and alphas
+31,33,64,64Ga,32,31.36,227.4,evaporated protons and alphas
+32,33,65,65Ge,30,29.97,44.58,evaporated protons and alphas
+33,33,66,66As,25,24.39,0.1382,spallation
+34,33,67,67Se,24,23.01,0.1919,spallation
+36,33,69,69Kr,19,18.51,0.04025,spallation
+17,34,51,51Cl,14,13.57,0.007213,spallation
+18,34,52,52Ar,17,16.58,0.05771,spallation
+19,34,53,53K,19,18.41,0.04328,spallation
+20,34,54,54Ca,21,20.66,0.1298,spallation
+21,34,55,55Sc,23,22.29,0.1385,spallation
+22,34,56,56Ti,25,24.09,0.2885,spallation
+23,34,57,57V,26,25.68,0.5049,spallation
+24,34,58,58Cr,29,28.23,10.1,spallation
+25,34,59,59Mn,30,29.21,6.622,spallation
+26,34,60,60Fe,41,40.44,1.193e+14,spallation
+27,34,61,61Co,35,34.31,8564,spallation
+28,34,62,62Ni,47,46.76,inf,stock
+29,34,63,63Cu,47,46.10,inf,stock
+30,34,64,64Zn,47,46.31,inf,stock
+31,34,65,65Ga,33,32.41,1310,evaporated protons and alphas
+32,34,66,66Ge,33,32.93,1.174e+04,evaporated protons and alphas
+33,34,67,67As,29,28.46,61.31,evaporated protons and alphas
+34,34,68,68Se,27,26.71,51.22,spallation
+35,34,69,69Br,16,15.98,3.462e-08,spallation
+36,34,70,70Kr,21,20.50,0.06492,spallation
+17,35,52,52Cl,12,11.76,0.002885,spallation
+18,35,53,53Ar,15,14.96,0.02885,spallation
+19,35,54,54K,17,16.65,0.01443,spallation
+20,35,55,55Ca,19,18.82,0.03174,spallation
+21,35,56,56Sc,21,20.58,0.03751,spallation
+22,35,57,57Ti,23,22.70,0.1371,spallation
+23,35,58,58V,25,24.46,0.2756,spallation
+24,35,59,59Cr,27,26.57,1.515,spallation
+25,35,60,60Mn,28,27.29,0.404,spallation
+26,35,61,61Fe,32,31.56,517.6,spallation
+27,35,62,62Co,32,31.90,133.3,spallation
+28,35,63,63Ni,44,43.56,4.608e+09,neutron capture
+29,35,64,64Cu,38,37.52,6.596e+04,neutron capture
+30,35,65,65Zn,40,39.73,3.041e+07,neutron capture
+31,35,66,66Ga,35,34.07,4.832e+04,evaporated protons and alphas
+32,35,67,67Ge,33,32.19,1636,evaporated protons and alphas
+33,35,68,68As,30,29.70,218.7,spallation
+34,35,69,69Se,28,27.88,39.53,spallation
+35,35,70,70Br,24,23.79,0.1137,spallation
+36,35,71,71Kr,23,22.39,0.1425,spallation
+37,35,72,72Rb,15,14.70,1.486e-07,spallation
+38,35,73,73Sr,19,18.17,0.0365,spallation
+18,36,54,54Ar,13,12.97,0.007213,spallation
+19,36,55,55K,16,15.30,0.01443,spallation
+20,36,56,56Ca,18,17.22,0.01587,spallation
+21,36,57,57Sc,20,19.28,0.03174,spallation
+22,36,58,58Ti,22,21.34,0.07935,spallation
+23,36,59,59V,24,23.16,0.1371,spallation
+24,36,60,60Cr,26,25.41,0.7069,spallation
+25,36,61,61Mn,28,27.05,1.023,spallation
+26,36,62,62Fe,31,30.40,98.1,spallation
+27,36,63,63Co,32,31.15,38.81,spallation
+28,36,64,64Ni,47,46.17,inf,stock
+29,36,65,65Cu,46,45.72,inf,stock
+30,36,66,66Zn,47,46.06,inf,stock
+31,36,67,67Ga,36,35.14,4.066e+05,spallation
+32,36,68,68Ge,37,36.54,3.379e+07,spallation
+33,36,69,69As,32,31.12,1316,spallation
+34,36,70,70Se,31,30.60,3558,spallation
+35,36,71,71Br,28,27.34,30.87,spallation
+36,36,72,72Kr,26,25.95,24.76,spallation
+37,36,73,73Rb,17,16.15,1.169e-07,spallation
+38,36,74,74Sr,21,20.03,0.03982,spallation
+39,36,75,75Y,16,15.68,0.0001443,spallation
+19,37,56,56K,14,13.15,0.007213,spallation
+20,37,57,57Ca,16,15.39,0.01154,spallation
+21,37,58,58Sc,18,17.46,0.01731,spallation
+22,37,59,59Ti,20,19.57,0.04112,spallation
+23,37,60,60V,22,21.79,0.176,spallation
+24,37,61,61Cr,24,23.54,0.3506,spallation
+25,37,62,62Mn,25,24.45,0.1327,spallation
+26,37,63,63Fe,28,27.49,8.8,spallation
+27,37,64,64Co,28,27.33,0.4328,spallation
+28,37,65,65Ni,37,36.44,1.308e+04,neutron capture
+29,37,66,66Cu,35,34.68,443.2,neutron capture
+30,37,67,67Zn,46,45.22,inf,stock
+31,37,68,68Ga,34,33.35,5873,spallation
+32,37,69,69Ge,35,34.59,2.028e+05,spallation
+33,37,70,70As,33,32.08,4553,spallation
+34,37,71,71Se,31,30.32,410.3,spallation
+35,37,72,72Br,29,28.77,113.4,spallation
+36,37,73,73Kr,28,27.24,39.39,spallation
+37,37,74,74Rb,24,23.35,0.09346,spallation
+38,37,75,75Sr,23,22.06,0.1229,spallation
+39,37,76,76Y,20,19.92,0.0404,spallation
+40,37,77,77Zr,16,15.52,0.0001443,spallation
+19,38,57,57K,12,11.44,0.002885,spallation
+20,38,58,58Ca,14,13.85,0.005771,spallation
+21,38,59,59Sc,17,16.28,0.01731,spallation
+22,38,60,60Ti,19,18.36,0.03203,spallation
+23,38,61,61V,21,20.37,0.06954,spallation
+24,38,62,62Cr,23,22.54,0.2972,spallation
+25,38,63,63Mn,25,24.08,0.3967,spallation
+26,38,64,64Fe,27,26.27,2.885,spallation
+27,38,65,65Co,28,27.31,1.674,spallation
+28,38,66,66Ni,34,33.75,2.836e+05,spallation
+29,38,67,67Cu,35,34.84,3.211e+05,spallation
+30,38,68,68Zn,46,45.88,inf,stock
+31,38,69,69Ga,45,44.87,inf,stock
+32,38,70,70Ge,45,44.90,inf,stock
+33,38,71,71As,35,34.31,3.391e+05,spallation
+34,38,72,72Se,35,34.26,1.047e+06,spallation
+35,38,73,73Br,30,29.90,294.3,spallation
+36,38,74,74Kr,30,29.52,995.5,spallation
+37,38,75,75Rb,27,26.91,27.41,spallation
+38,38,76,76Sr,26,25.28,11.38,spallation
+39,38,77,77Y,22,21.77,0.09089,spallation
+40,38,78,78Zr,20,19.97,0.07213,spallation
+19,39,58,58K,11,10.05,0.002885,spallation
+20,39,59,59Ca,13,12.64,0.007213,spallation
+21,39,60,60Sc,15,14.97,0.01443,spallation
+22,39,61,61Ti,18,17.04,0.02164,spallation
+23,39,62,62V,20,19.15,0.04847,spallation
+24,39,63,63Cr,22,21.35,0.1861,spallation
+25,39,64,64Mn,23,22.66,0.1281,spallation
+26,39,65,65Fe,25,24.98,1.161,spallation
+27,39,66,66Co,26,25.61,0.2799,spallation
+28,39,67,67Ni,29,28.78,30.3,spallation
+29,39,68,68Cu,30,29.91,44.58,spallation
+30,39,69,69Zn,36,35.58,4882,neutron capture
+31,39,70,70Ga,35,34.45,1830,neutron capture
+32,39,71,71Ge,38,37.51,1.425e+06,neutron capture
+33,39,72,72As,35,34.13,1.35e+05,spallation
+34,39,73,73Se,34,33.17,3.714e+04,spallation
+35,39,74,74Br,32,31.30,2199,spallation
+36,39,75,75Kr,30,29.83,398.2,spallation
+37,39,76,76Rb,29,28.03,52.66,spallation
+38,39,77,77Sr,27,26.38,12.98,spallation
+39,39,78,78Y,23,22.93,0.07791,spallation
+40,39,79,79Zr,22,21.49,0.08079,spallation
+42,39,81,81Mo,16,15.86,0.001443,spallation
+19,40,59,59K,09,8.41,0.001443,spallation
+20,40,60,60Ca,11,10.96,0.002885,spallation
+21,40,61,61Sc,14,13.62,0.0101,spallation
+22,40,62,62Ti,16,15.70,0.01298,spallation
+23,40,63,63V,18,17.87,0.02828,spallation
+24,40,64,64Cr,20,19.90,0.06204,spallation
+25,40,65,65Mn,22,21.79,0.1326,spallation
+26,40,66,66Fe,24,23.96,0.6737,spallation
+27,40,67,67Co,26,25.19,0.4746,spallation
+28,40,68,68Ni,29,28.45,41.84,spallation
+29,40,69,69Cu,31,30.36,246.7,spallation
+30,40,70,70Zn,45,44.40,inf,stock
+31,40,71,71Ga,45,44.69,inf,stock
+32,40,72,72Ge,46,45.03,inf,stock
+33,40,73,73As,37,36.17,1.001e+07,spallation
+34,40,74,74Se,44,43.22,inf,stock
+35,40,75,75Br,33,32.28,8371,spallation
+36,40,76,76Kr,33,32.66,7.687e+04,spallation
+37,40,77,77Rb,30,29.52,327.2,spallation
+38,40,78,78Sr,29,28.44,225.2,spallation
+39,40,79,79Y,27,26.37,21.35,spallation
+40,40,80,80Zr,25,24.62,6.636,spallation
+42,40,82,82Mo,20,19.03,0.04328,spallation
+20,41,61,61Ca,10,9.31,0.001443,spallation
+21,41,62,62Sc,12,11.82,0.002885,spallation
+22,41,63,63Ti,15,14.57,0.01443,spallation
+23,41,64,64V,17,16.64,0.02164,spallation
+24,41,65,65Cr,19,18.66,0.03967,spallation
+25,41,66,66Mn,21,20.64,0.09204,spallation
+26,41,67,67Fe,23,22.92,0.5684,spallation
+27,41,68,68Co,25,24.00,0.2885,spallation
+28,41,69,69Ni,28,27.03,16.45,spallation
+29,41,70,70Cu,29,28.80,64.2,spallation
+30,41,71,71Zn,32,31.67,207.7,neutron capture
+31,41,72,72Ga,37,36.08,7.284e+04,neutron capture
+32,41,73,73Ge,45,44.47,inf,stock
+33,41,74,74As,36,35.41,2.215e+06,spallation
+34,41,75,75Se,39,38.09,1.493e+07,neutron capture
+35,41,76,76Br,34,33.57,8.414e+04,spallation
+36,41,77,77Kr,32,31.97,6284,spallation
+37,41,78,78Rb,31,30.73,1529,spallation
+38,41,79,79Sr,30,29.06,194.8,spallation
+39,41,80,80Y,28,27.48,43.43,spallation
+40,41,81,81Zr,26,25.68,7.935,spallation
+41,41,82,82Nb,23,22.34,0.07358,spallation
+42,41,83,83Mo,21,20.36,0.03318,spallation
+44,41,85,85Ru,15,14.52,0.001443,spallation
+21,42,63,63Sc,11,10.31,0.001443,spallation
+22,42,64,64Ti,14,13.11,0.007213,spallation
+23,42,65,65V,16,15.51,0.0202,spallation
+24,42,66,66Cr,18,17.56,0.03434,spallation
+25,42,67,67Mn,20,19.54,0.06737,spallation
+26,42,68,68Fe,22,21.73,0.2712,spallation
+27,42,69,69Co,24,23.18,0.2597,spallation
+28,42,70,70Ni,27,26.09,8.656,spallation
+29,42,71,71Cu,28,27.92,27.99,spallation
+30,42,72,72Zn,34,33.06,2.415e+05,spallation
+31,42,73,73Ga,34,33.11,2.524e+04,spallation
+32,42,74,74Ge,46,45.15,inf,stock
+33,42,75,75As,45,44.33,inf,stock
+34,42,76,76Se,45,44.24,inf,stock
+35,42,77,77Br,35,34.33,2.962e+05,spallation
+36,42,78,78Kr,43,42.71,inf,stock
+37,42,79,79Rb,32,31.26,1982,spallation
+38,42,80,80Sr,32,31.30,9202,spallation
+39,42,81,81Y,29,28.52,101.6,spallation
+40,42,82,82Zr,28,27.26,46.17,spallation
+41,42,83,83Nb,26,25.23,5.627,spallation
+42,42,84,84Mo,24,23.58,3.318,spallation
+44,42,86,86Ru,18,17.97,0.07213,spallation
+22,43,65,65Ti,12,11.18,0.001443,spallation
+23,43,66,66V,15,14.20,0.01443,spallation
+24,43,67,67Cr,17,16.13,0.01587,spallation
+25,43,68,68Mn,19,18.39,0.04862,spallation
+26,43,69,69Fe,21,20.72,0.2337,spallation
+27,43,70,70Co,23,22.78,0.7329,spallation
+28,43,71,71Ni,25,24.96,3.693,spallation
+29,43,72,72Cu,27,26.76,9.565,spallation
+30,43,73,73Zn,29,28.58,35.35,spallation
+31,43,74,74Ga,31,30.90,702.9,spallation
+32,43,75,75Ge,35,34.58,7166,neutron capture
+33,43,76,76As,37,36.09,1.363e+05,neutron capture
+34,43,77,77Se,45,44.21,inf,stock
+35,43,78,78Br,32,31.63,558.3,spallation
+36,43,79,79Kr,35,34.82,1.82e+05,neutron capture
+37,43,80,80Rb,30,29.96,48.19,spallation
+38,43,81,81Sr,32,31.06,1930,spallation
+39,43,82,82Y,29,28.16,11.97,spallation
+40,43,83,83Zr,29,28.05,60.59,spallation
+41,43,84,84Nb,27,26.46,14.14,spallation
+42,43,85,85Mo,25,24.77,4.617,spallation
+43,43,86,86Tc,22,21.46,0.07935,spallation
+44,43,87,87Ru,20,19.53,0.07213,spallation
+45,43,88,88Rh,16,15.61,0.001443,spallation
+22,44,66,66Ti,11,10.68,0.008063,spallation
+23,44,67,67V,13,12.92,0.01154,spallation
+24,44,68,68Cr,15,14.98,0.01443,spallation
+25,44,69,69Mn,18,17.16,0.03188,spallation
+26,44,70,70Fe,20,19.35,0.08858,spallation
+27,44,71,71Co,22,21.13,0.1154,spallation
+28,44,72,72Ni,25,24.04,2.265,spallation
+29,44,73,73Cu,27,26.03,6.059,spallation
+30,44,74,74Zn,29,28.82,137.9,spallation
+31,44,75,75Ga,31,30.12,181.8,spallation
+32,44,76,76Ge,45,44.48,8.56e+28,stock
+33,44,77,77As,36,35.02,2.015e+05,decay of by-products
+34,44,78,78Se,45,44.69,inf,stock
+35,44,79,79Br,45,44.29,inf,stock
+36,44,80,80Kr,44,43.54,inf,stock
+37,44,81,81Rb,33,32.89,2.375e+04,spallation
+38,44,82,82Sr,35,34.61,3.16e+06,spallation
+39,44,83,83Y,31,30.35,612.9,spallation
+40,44,84,84Zr,31,30.20,2233,spallation
+41,44,85,85Nb,28,27.49,29.58,spallation
+42,44,86,86Mo,27,26.43,27.56,spallation
+43,44,87,87Tc,25,24.14,3.087,spallation
+44,44,88,88Ru,23,22.37,2.164,spallation
+46,44,90,90Pd,17,16.21,0.01443,spallation
+24,45,69,69Cr,14,13.52,0.008656,spallation
+25,45,70,70Mn,16,15.91,0.02871,spallation
+26,45,71,71Fe,18,17.92,0.04948,spallation
+27,45,72,72Co,20,19.75,0.0743,spallation
+28,45,73,73Ni,23,22.54,1.212,spallation
+29,45,74,74Cu,25,24.24,2.317,spallation
+30,45,75,75Zn,27,26.42,14.72,spallation
+31,45,76,76Ga,29,28.19,44.15,spallation
+32,45,77,77Ge,35,34.42,5.823e+04,neutron capture
+33,45,78,78As,33,32.51,7851,spallation
+34,45,79,79Se,42,41.29,1.489e+13,neutron capture
+35,45,80,80Br,35,34.49,1530,neutron capture
+36,45,81,81Kr,42,41.55,1.043e+13,neutron capture
+37,45,82,82Rb,31,30.73,108.9,spallation
+38,45,83,83Sr,34,33.61,1.683e+05,spallation
+39,45,84,84Y,32,31.47,3419,spallation
+40,45,85,85Zr,31,30.18,680.4,spallation
+41,45,86,86Nb,29,28.72,127,spallation
+42,45,87,87Mo,28,27.05,20.34,spallation
+43,45,88,88Tc,26,25.55,9.233,spallation
+44,45,89,89Ru,24,23.48,1.904,spallation
+45,45,90,90Rh,21,20.13,0.04184,spallation
+46,45,91,91Pd,19,18.35,0.04617,spallation
+47,45,92,92Ag,15,14.61,0.001443,spallation
+23,46,69,69V,11,10.02,0.00445,spallation
+24,46,70,70Cr,13,12.37,0.008656,spallation
+25,46,71,71Mn,15,14.72,0.02308,spallation
+26,46,72,72Fe,17,16.59,0.02453,spallation
+27,46,73,73Co,19,18.77,0.06059,spallation
+28,46,74,74Ni,22,21.63,0.7325,spallation
+29,46,75,75Cu,24,23.48,1.766,spallation
+30,46,76,76Zn,26,25.67,8.223,spallation
+31,46,77,77Ga,28,27.39,19.04,spallation
+32,46,78,78Ge,32,31.29,7617,spallation
+33,46,79,79As,32,31.37,779.9,spallation
+34,46,80,80Se,46,45.00,inf,stock
+35,46,81,81Br,45,44.28,inf,stock
+36,46,82,82Kr,45,44.22,inf,stock
+37,46,83,83Rb,36,35.88,1.074e+07,spallation
+38,46,84,84Sr,43,42.63,inf,stock
+39,46,85,85Y,33,32.37,1.392e+04,spallation
+40,46,86,86Zr,33,32.69,8.57e+04,spallation
+41,46,87,87Nb,30,29.65,320.3,spallation
+42,46,88,88Mo,30,29.24,692.5,spallation
+43,46,89,89Tc,27,26.73,18.47,spallation
+44,46,90,90Ru,26,25.43,16.88,spallation
+45,46,91,91Rh,24,23.03,2.121,spallation
+46,46,92,92Pd,22,21.30,1.529,spallation
+47,46,93,93Ag,13,12.64,3.289e-07,spallation
+48,46,94,94Cd,16,15.75,0.1154,spallation
+25,47,72,72Mn,14,13.40,0.01731,spallation
+26,47,73,73Fe,16,15.31,0.01861,spallation
+27,47,74,74Co,18,17.67,0.04516,spallation
+28,47,75,75Ni,21,20.71,0.4784,fission in the stack
+29,47,76,76Cu,23,22.58,0.92,fission in the stack
+30,47,77,77Zn,25,24.71,3.001,fission in the stack
+31,47,78,78Ga,27,26.31,7.343,spallation
+32,47,79,79Ge,29,28.12,27.38,spallation
+33,47,80,80As,30,29.07,21.93,spallation
+34,47,81,81Se,34,33.97,1597,neutron capture
+35,47,82,82Br,36,35.95,1.832e+05,neutron capture
+36,47,83,83Kr,45,44.17,inf,stock
+37,47,84,84Rb,36,35.34,4.091e+06,spallation
+38,47,85,85Sr,36,35.88,8.083e+06,spallation
+39,47,86,86Y,34,33.32,7.656e+04,spallation
+40,47,87,87Zr,33,32.02,8725,spallation
+41,47,88,88Nb,31,30.64,1255,spallation
+42,47,89,89Mo,30,29.22,182.6,spallation
+43,47,90,90Tc,28,27.97,70.98,spallation
+44,47,91,91Ru,27,26.17,11.54,spallation
+45,47,92,92Rh,25,24.62,8.094,spallation
+46,47,93,93Pd,23,22.55,1.688,spallation
+47,47,94,94Ag,20,19.17,0.03895,spallation
+48,47,95,95Cd,18,17.06,0.04617,spallation
+49,47,96,96In,13,12.86,0.001443,spallation
+24,48,72,72Cr,10,9.83,0.008523,spallation
+25,48,73,73Mn,13,12.17,0.01731,spallation
+26,48,74,74Fe,14,13.75,0.007213,spallation
+27,48,75,75Co,17,16.61,0.03823,spallation
+28,48,76,76Ni,21,20.10,0.3385,fission in the stack
+29,48,77,77Cu,23,22.15,0.6785,fission in the stack
+30,48,78,78Zn,25,24.40,2.121,fission in the stack
+31,48,79,79Ga,26,25.84,4.109,fission in the stack
+32,48,80,80Ge,29,28.09,42.56,spallation
+33,48,81,81As,30,29.28,48.04,spallation
+34,48,82,82Se,45,44.25,3.989e+27,stock
+35,48,83,83Br,34,33.11,1.233e+04,decay of by-products
+36,48,84,84Kr,45,44.94,inf,stock
+37,48,85,85Rb,45,44.22,inf,stock
+38,48,86,86Sr,44,43.88,inf,stock
+39,48,87,87Y,35,34.23,4.145e+05,spallation
+40,48,88,88Zr,36,35.36,1.04e+07,spallation
+41,48,89,89Nb,32,31.89,1.054e+04,spallation
+42,48,90,90Mo,32,31.86,2.888e+04,spallation
+43,48,91,91Tc,30,29.13,271.8,spallation
+44,48,92,92Ru,29,28.32,315.9,spallation
+45,48,93,93Rh,27,26.02,20.05,spallation
+46,48,94,94Pd,25,24.47,13.13,spallation
+47,48,95,95Ag,23,22.24,2.568,spallation
+48,48,96,96Cd,21,20.06,1.447,spallation
+49,48,97,97In,17,16.18,0.05194,spallation
+26,49,75,75Fe,12,11.97,0.01298,spallation
+27,49,76,76Co,15,14.41,0.03318,spallation
+28,49,77,77Ni,19,18.84,0.2292,fission in the stack
+29,49,78,78Cu,22,21.29,0.4771,fission in the stack
+30,49,79,79Zn,24,23.67,1.076,fission in the stack
+31,49,80,80Ga,26,25.32,2.741,fission in the stack
+32,49,81,81Ge,27,26.72,12.98,fission in the stack
+33,49,82,82As,28,27.47,27.56,fission in the stack
+34,49,83,83Se,33,32.16,1926,neutron capture
+35,49,84,84Br,32,31.35,2749,spallation
+36,49,85,85Kr,39,38.65,4.885e+08,neutron capture
+37,49,86,86Rb,37,36.26,2.324e+06,neutron capture
+38,49,87,87Sr,44,43.72,inf,stock
+39,49,88,88Y,36,35.85,1.329e+07,spallation
+40,49,89,89Zr,35,34.14,4.07e+05,spallation
+41,49,90,90Nb,33,32.95,7.583e+04,spallation
+42,49,91,91Mo,31,30.87,1341,spallation
+43,49,92,92Tc,30,29.71,367.9,spallation
+44,49,93,93Ru,29,28.37,86.13,spallation
+45,49,94,94Rh,28,27.43,101.9,spallation
+46,49,95,95Pd,26,25.36,10.68,spallation
+47,49,96,96Ag,24,23.71,6.42,spallation
+48,49,97,97Cd,22,21.43,1.674,spallation
+49,49,98,98In,18,17.65,0.04328,spallation
+50,49,99,99Sn,15,14.97,0.03462,spallation
+25,50,75,75Mn,09,8.23,0.0048,spallation
+26,50,76,76Fe,11,10.21,0.004328,spallation
+27,50,77,77Co,13,12.88,0.02164,spallation
+28,50,78,78Ni,18,17.70,0.1763,fission in the stack
+29,50,79,79Cu,21,20.42,0.3481,fission in the stack
+30,50,80,80Zn,24,23.10,0.8111,fission in the stack
+31,50,81,81Ga,25,24.76,1.756,fission in the stack
+32,50,82,82Ge,27,26.50,6.218,fission in the stack
+33,50,83,83As,28,27.46,19.33,fission in the stack
+34,50,84,84Se,30,29.36,282.2,spallation
+35,50,85,85Br,31,30.19,251,spallation
+36,50,86,86Kr,45,44.40,inf,stock
+37,50,87,87Rb,44,43.81,2.263e+18,stock
+38,50,88,88Sr,45,44.80,inf,stock
+39,50,89,89Y,45,44.18,inf,stock
+40,50,90,90Zr,45,44.28,inf,stock
+41,50,91,91Nb,39,38.69,3.096e+10,spallation
+42,50,92,92Mo,44,43.09,inf,stock
+43,50,93,93Tc,32,31.68,1.428e+04,spallation
+44,50,94,94Ru,31,30.62,4484,spallation
+45,50,95,95Rh,29,28.72,434.5,spallation
+46,50,96,96Pd,28,27.32,176,spallation
+47,50,97,97Ag,26,25.39,36.79,spallation
+48,50,98,98Cd,24,23.47,13.4,spallation
+49,50,99,99In,22,21.03,4.487,spallation
+50,50,100,100Sn,19,18.24,1.702,spallation
+27,51,78,78Co,10,9.75,0.01587,spallation
+28,51,79,79Ni,15,14.95,0.06348,fission in the stack
+29,51,80,80Cu,20,19.01,0.1635,fission in the stack
+30,51,81,81Zn,22,21.85,0.4319,fission in the stack
+31,51,82,82Ga,24,23.77,0.8656,fission in the stack
+32,51,83,83Ge,26,25.78,2.669,fission in the stack
+33,51,84,84As,27,26.37,4.559,fission in the stack
+34,51,85,85Se,29,28.32,47.46,fission in the stack
+35,51,86,86Br,29,28.78,79.49,fission in the stack
+36,51,87,87Kr,32,31.73,6605,neutron capture
+37,51,88,88Rb,33,32.06,1539,neutron capture
+38,51,89,89Sr,37,36.34,6.303e+06,neutron capture
+39,51,90,90Y,36,35.78,3.327e+05,neutron capture
+40,51,91,91Zr,44,43.62,inf,stock
+41,51,92,92Nb,39,38.98,1.58e+15,spallation
+42,51,93,93Mo,40,39.05,1.821e+11,spallation
+43,51,94,94Tc,33,32.20,2.536e+04,spallation
+44,51,95,95Ru,32,31.30,8346,spallation
+45,51,96,96Rh,30,29.58,857,spallation
+46,51,97,97Pd,29,28.19,268.3,spallation
+47,51,98,98Ag,27,26.48,68.53,spallation
+48,51,99,99Cd,25,24.71,24.53,spallation
+49,51,100,100In,23,22.48,8.108,spallation
+50,51,101,101Sn,20,19.95,3.203,spallation
+26,52,78,78Fe,07,6.08,0.009058,spallation
+27,52,79,79Co,09,8.21,0.007714,spallation
+28,52,80,80Ni,13,12.50,0.04328,fission in the stack
+29,52,81,81Cu,17,16.52,0.1056,fission in the stack
+30,52,82,82Zn,21,20.62,0.2567,fission in the stack
+31,52,83,83Ga,23,22.78,0.4472,fission in the stack
+32,52,84,84Ge,26,25.05,1.372,fission in the stack
+33,52,85,85As,27,26.27,2.917,fission in the stack
+34,52,86,86Se,29,28.02,20.63,fission in the stack
+35,52,87,87Br,29,28.84,80.33,fission in the stack
+36,52,88,88Kr,32,31.32,1.467e+04,fission in the stack
+37,52,89,89Rb,31,30.42,1326,fission in the stack
+38,52,90,90Sr,37,36.61,1.316e+09,fission in the stack
+39,52,91,91Y,35,34.75,7.293e+06,spallation
+40,52,92,92Zr,44,43.80,inf,stock
+41,52,93,93Nb,44,43.36,inf,stock
+42,52,94,94Mo,43,42.88,inf,stock
+43,52,95,95Tc,33,32.99,1e+05,spallation
+44,52,96,96Ru,43,42.53,inf,stock
+45,52,97,97Rh,31,30.55,2657,spallation
+46,52,98,98Pd,30,29.57,1532,spallation
+47,52,99,99Ag,28,27.63,179.2,spallation
+48,52,100,100Cd,27,26.05,70.84,spallation
+49,52,101,101In,24,23.97,21.78,spallation
+50,52,102,102Sn,22,21.50,5.482,spallation
+52,52,104,104Te,08,7.69,5.771e-09,spallation
+28,53,81,81Ni,11,10.35,0.04328,fission in the stack
+29,53,82,82Cu,14,13.89,0.04905,fission in the stack
+30,53,83,83Zn,20,19.06,0.1443,fission in the stack
+31,53,84,84Ga,22,21.26,0.1408,fission in the stack
+32,53,85,85Ge,24,23.96,0.7141,fission in the stack
+33,53,86,86As,26,25.46,1.363,fission in the stack
+34,53,87,87Se,28,27.38,7.935,fission in the stack
+35,53,88,88Br,29,28.25,23.57,fission in the stack
+36,53,89,89Kr,30,29.69,272.7,fission in the stack
+37,53,90,90Rb,30,29.61,227.9,fission in the stack
+38,53,91,91Sr,33,32.14,5.012e+04,fission in the stack
+39,53,92,92Y,32,31.97,1.839e+04,fission in the stack
+40,53,93,93Zr,41,40.13,7.331e+13,neutron capture
+41,53,94,94Nb,41,40.35,9.288e+11,neutron capture
+42,53,95,95Mo,44,43.12,inf,stock
+43,53,96,96Tc,34,33.63,5.335e+05,spallation
+44,53,97,97Ru,34,33.78,3.536e+05,neutron capture
+45,53,98,98Rh,31,30.38,754.8,spallation
+46,53,99,99Pd,31,30.17,1852,spallation
+47,53,100,100Ag,29,28.28,174,spallation
+48,53,101,101Cd,28,27.06,117.7,spallation
+49,53,102,102In,26,25.13,33.61,spallation
+50,53,103,103Sn,23,22.97,10.1,spallation
+51,53,104,104Sb,20,19.68,0.6781,spallation
+52,53,105,105Te,12,11.72,9.132e-07,spallation
+26,54,80,80Fe,04,3.34,0.006001,spallation
+27,54,81,81Co,06,5.59,0.005188,spallation
+28,54,82,82Ni,09,8.44,0.02308,spallation
+29,54,83,83Cu,12,11.43,0.0303,fission in the stack
+30,54,84,84Zn,17,16.49,0.07791,fission in the stack
+31,54,85,85Ga,21,20.15,0.1375,fission in the stack
+32,54,86,86Ge,23,22.74,0.3197,fission in the stack
+33,54,87,87As,25,24.60,0.7098,fission in the stack
+34,54,88,88Se,27,26.51,2.207,fission in the stack
+35,54,89,89Br,28,27.56,6.286,fission in the stack
+36,54,90,90Kr,29,28.97,46.63,fission in the stack
+37,54,91,91Rb,30,29.29,83.96,fission in the stack
+38,54,92,92Sr,32,31.56,1.356e+04,fission in the stack
+39,54,93,93Y,33,32.39,5.287e+04,fission in the stack
+40,54,94,94Zr,44,43.81,inf,stock
+41,54,95,95Nb,36,35.21,4.362e+06,decay of by-products
+42,54,96,96Mo,44,43.15,inf,stock
+43,54,97,97Tc,40,39.36,1.917e+14,decay of by-products
+44,54,98,98Ru,43,42.05,inf,stock
+45,54,99,99Rh,35,34.08,2.007e+06,spallation
+46,54,100,100Pd,33,32.98,4.525e+05,spallation
+47,54,101,101Ag,30,29.61,960.8,spallation
+48,54,102,102Cd,29,28.38,476.1,spallation
+49,54,103,103In,27,26.47,86.56,spallation
+50,54,104,104Sn,25,24.55,30.01,spallation
+51,54,105,105Sb,22,21.43,1.616,spallation
+52,54,106,106Te,16,15.44,0.0001125,spallation
+53,54,107,107I,13,12.67,2.885e-05,spallation
+54,54,108,108Xe,11,10.82,0.0001039,spallation
+29,55,84,84Cu,09,8.77,0.005574,spallation
+30,55,85,85Zn,15,14.06,0.05771,fission in the stack
+31,55,86,86Ga,19,18.43,0.07069,fission in the stack
+32,55,87,87Ge,22,21.22,0.1486,fission in the stack
+33,55,88,88As,24,23.44,0.3895,fission in the stack
+34,55,89,89Se,26,25.30,0.6204,fission in the stack
+35,55,90,90Br,27,26.77,2.756,fission in the stack
+36,55,91,91Kr,29,28.24,12.36,fission in the stack
+37,55,92,92Rb,29,28.11,6.463,fission in the stack
+38,55,93,93Sr,31,30.23,643.2,fission in the stack
+39,55,94,94Y,31,30.68,1619,fission in the stack
+40,55,95,95Zr,36,35.44,7.982e+06,neutron capture
+41,55,96,96Nb,33,32.29,1.213e+05,spallation
+42,55,97,97Mo,43,42.90,inf,stock
+43,55,98,98Tc,39,38.72,1.912e+14,spallation
+44,55,99,99Ru,43,42.89,inf,stock
+45,55,100,100Rh,34,33.01,1.08e+05,spallation
+46,55,101,101Pd,33,32.30,4.399e+04,spallation
+47,55,102,102Ag,31,30.15,1117,spallation
+48,55,103,103Cd,30,29.13,631.9,spallation
+49,55,104,104In,28,27.51,155.8,spallation
+50,55,105,105Sn,26,25.75,47.18,spallation
+51,55,106,106Sb,23,22.43,0.8656,spallation
+52,55,107,107Te,19,18.49,0.004645,spallation
+53,55,108,108I,18,17.49,0.03809,spallation
+54,55,109,109Xe,16,15.03,0.01876,spallation
+27,56,83,83Co,03,2.68,0.003653,spallation
+28,56,84,84Ni,06,5.37,0.00967,spallation
+29,56,85,85Cu,08,7.55,0.008166,spallation
+30,56,86,86Zn,12,11.42,0.02535,fission in the stack
+31,56,87,87Ga,16,15.90,0.04184,fission in the stack
+32,56,88,88Ge,20,19.74,0.088,fission in the stack
+33,56,89,89As,23,22.38,0.3174,fission in the stack
+34,56,90,90Se,25,24.22,0.303,fission in the stack
+35,56,91,91Br,26,25.76,0.7834,fission in the stack
+36,56,92,92Kr,28,27.34,2.655,fission in the stack
+37,56,93,93Rb,29,28.10,8.425,fission in the stack
+38,56,94,94Sr,30,29.44,108.6,fission in the stack
+39,56,95,95Y,31,30.41,891.6,fission in the stack
+40,56,96,96Zr,44,43.02,1.065e+27,stock
+41,56,97,97Nb,32,31.56,6241,fission in the stack
+42,56,98,98Mo,44,43.31,inf,stock
+43,56,99,99Tc,40,39.48,9.612e+12,decay of by-products
+44,56,100,100Ru,43,42.88,inf,stock
+45,56,101,101Rh,37,36.37,1.853e+08,spallation
+46,56,102,102Pd,42,41.66,inf,stock
+47,56,103,103Ag,32,31.23,5687,spallation
+48,56,104,104Cd,31,30.56,4995,spallation
+49,56,105,105In,29,28.65,438.9,spallation
+50,56,106,106Sn,28,27.16,166.2,spallation
+51,56,107,107Sb,25,24.33,5.771,spallation
+52,56,108,108Te,23,22.59,3.03,spallation
+53,56,109,109I,17,16.53,0.0001339,spallation
+54,56,110,110Xe,18,17.62,0.1342,spallation
+55,56,111,111Cs,11,10.50,1.443e-06,spallation
+30,57,87,87Zn,09,8.87,0.01027,fission in the stack
+31,57,88,88Ga,13,12.91,0.008607,fission in the stack
+32,57,89,89Ge,19,18.18,0.08656,fission in the stack
+33,57,90,90As,21,20.57,0.101,fission in the stack
+34,57,91,91Se,24,23.29,0.3895,fission in the stack
+35,57,92,92Br,25,24.71,0.453,fission in the stack
+36,57,93,93Kr,27,26.61,1.857,fission in the stack
+37,57,94,94Rb,28,27.40,3.898,fission in the stack
+38,57,95,95Sr,29,28.87,34.48,fission in the stack
+39,57,96,96Y,29,28.18,7.704,fission in the stack
+40,57,97,97Zr,33,32.62,8.699e+04,fission in the stack
+41,57,98,98Nb,29,28.04,4.126,fission in the stack
+42,57,99,99Mo,34,33.98,3.424e+05,neutron capture
+43,57,100,100Tc,29,28.74,22.3,spallation
+44,57,101,101Ru,44,43.02,inf,stock
+45,57,102,102Rh,36,35.30,2.58e+07,spallation
+46,57,103,103Pd,35,34.74,2.118e+06,neutron capture
+47,57,104,104Ag,32,31.53,5990,spallation
+48,57,105,105Cd,31,30.96,4804,spallation
+49,57,106,106In,30,29.31,536.7,spallation
+50,57,107,107Sn,29,28.08,251,spallation
+51,57,108,108Sb,26,25.55,10.68,spallation
+52,57,109,109Te,25,24.03,6.348,spallation
+53,57,110,110I,22,21.72,0.9579,spallation
+54,57,111,111Xe,21,20.06,1.068,spallation
+55,57,112,112Cs,15,14.96,0.0007069,spallation
+56,57,113,113Ba,15,14.59,0.04328,spallation
+28,58,86,86Ni,03,2.01,0.006554,spallation
+29,58,87,87Cu,05,4.45,0.005617,spallation
+30,58,88,88Zn,08,7.30,0.01573,spallation
+31,58,89,89Ga,11,10.80,0.01295,fission in the stack
+32,58,90,90Ge,16,15.58,0.04328,fission in the stack
+33,58,91,91As,20,19.41,0.1443,fission in the stack
+34,58,92,92Se,22,21.64,0.1298,fission in the stack
+35,58,93,93Br,24,23.53,0.2193,fission in the stack
+36,58,94,94Kr,26,25.18,0.3059,fission in the stack
+37,58,95,95Rb,27,26.21,0.5449,fission in the stack
+38,58,96,96Sr,28,27.40,1.528,fission in the stack
+39,58,97,97Y,28,27.68,5.41,fission in the stack
+40,58,98,98Zr,30,29.02,44.29,fission in the stack
+41,58,99,99Nb,29,28.60,21.64,fission in the stack
+42,58,100,100Mo,43,42.91,3.219e+26,stock
+43,58,101,101Tc,32,31.62,1231,decay of by-products
+44,58,102,102Ru,44,43.28,inf,stock
+45,58,103,103Rh,43,43.00,inf,stock
+46,58,104,104Pd,43,42.80,inf,stock
+47,58,105,105Ag,35,34.66,5.147e+06,spallation
+48,58,106,106Cd,42,41.82,inf,stock
+49,58,107,107In,31,30.49,2805,spallation
+50,58,108,108Sn,30,29.25,891.6,spallation
+51,58,109,109Sb,27,26.72,24.81,spallation
+52,58,110,110Te,26,25.63,26.83,spallation
+53,58,111,111I,24,23.45,3.607,spallation
+54,58,112,112Xe,22,21.98,3.895,spallation
+55,58,113,113Cs,16,15.06,2.444e-05,spallation
+56,58,114,114Ba,18,17.57,0.6636,spallation
+31,59,90,90Ga,09,8.29,0.005939,fission in the stack
+32,59,91,91Ge,13,12.86,0.01637,fission in the stack
+33,59,92,92As,18,17.33,0.06492,fission in the stack
+34,59,93,93Se,21,20.37,0.1875,fission in the stack
+35,59,94,94Br,23,22.06,0.101,fission in the stack
+36,59,95,95Kr,25,24.01,0.1645,fission in the stack
+37,59,96,96Rb,26,25.19,0.2907,fission in the stack
+38,59,97,97Sr,27,26.66,0.6232,fission in the stack
+39,59,98,98Y,27,26.57,0.7906,fission in the stack
+40,59,99,99Zr,28,27.86,3.03,fission in the stack
+41,59,100,100Nb,28,27.70,2.164,fission in the stack
+42,59,101,101Mo,32,31.62,1265,neutron capture
+43,59,102,102Tc,29,28.26,7.617,fission in the stack
+44,59,103,103Ru,37,36.02,4.892e+06,neutron capture
+45,59,104,104Rh,33,32.91,61.03,neutron capture
+46,59,105,105Pd,43,43.00,inf,stock
+47,59,106,106Ag,32,31.23,2074,spallation
+48,59,107,107Cd,33,32.64,3.376e+04,neutron capture
+49,59,108,108In,32,31.10,5021,spallation
+50,59,109,109Sn,30,29.99,1567,spallation
+51,59,110,110Sb,28,27.52,34.05,spallation
+52,59,111,111Te,27,26.61,37.8,spallation
+53,59,112,112I,25,24.58,4.819,spallation
+54,59,113,113Xe,24,23.17,3.953,spallation
+55,59,114,114Cs,21,20.97,0.8223,spallation
+56,59,115,115Ba,20,19.15,0.6492,spallation
+57,59,116,116La,16,15.55,0.01443,spallation
+29,60,89,89Cu,02,1.39,0.004025,spallation
+30,60,90,90Zn,05,4.31,0.01036,spallation
+31,60,91,91Ga,07,6.73,0.008685,spallation
+32,60,92,92Ge,11,10.77,0.02592,fission in the stack
+33,60,93,93As,15,14.54,0.02076,fission in the stack
+34,60,94,94Se,19,18.47,0.07213,fission in the stack
+35,60,95,95Br,21,20.93,0.1154,fission in the stack
+36,60,96,96Kr,23,22.93,0.1154,fission in the stack
+37,60,97,97Rb,25,24.60,0.244,fission in the stack
+38,60,98,98Sr,27,26.41,0.9421,fission in the stack
+39,60,99,99Y,28,27.25,2.141,fission in the stack
+40,60,100,100Zr,29,28.37,10.24,fission in the stack
+41,60,101,101Nb,29,28.33,10.24,fission in the stack
+42,60,102,102Mo,31,30.25,978.1,fission in the stack
+43,60,103,103Tc,30,29.12,78.19,fission in the stack
+44,60,104,104Ru,44,43.05,inf,stock
+45,60,105,105Rh,34,33.82,1.836e+05,decay of by-products
+46,60,106,106Pd,44,43.10,inf,stock
+47,60,107,107Ag,43,42.90,inf,stock
+48,60,108,108Cd,42,41.86,inf,stock
+49,60,109,109In,33,32.01,2.16e+04,spallation
+50,60,110,110Sn,32,31.53,2.157e+04,spallation
+51,60,111,111Sb,29,28.56,108.2,spallation
+52,60,112,112Te,28,27.96,173.1,spallation
+53,60,113,113I,26,25.73,9.522,spallation
+54,60,114,114Xe,25,24.76,14.43,spallation
+55,60,115,115Cs,23,22.56,2.02,spallation
+56,60,116,116Ba,21,21.00,1.875,spallation
+57,60,117,117La,18,17.47,0.03131,spallation
+32,61,93,93Ge,09,8.23,0.01083,fission in the stack
+33,61,94,94As,12,11.88,0.009023,fission in the stack
+34,61,95,95Se,17,16.31,0.101,fission in the stack
+35,61,96,96Br,19,18.91,0.02885,fission in the stack
+36,61,97,97Kr,22,21.64,0.08974,fission in the stack
+37,61,98,98Rb,24,23.22,0.1659,fission in the stack
+38,61,99,99Sr,26,25.35,0.3884,fission in the stack
+39,61,100,100Y,27,26.30,1.356,fission in the stack
+40,61,101,101Zr,28,27.67,3.304,fission in the stack
+41,61,102,102Nb,28,27.87,6.204,fission in the stack
+42,61,103,103Mo,30,29.11,97.38,fission in the stack
+43,61,104,104Tc,31,30.14,1584,fission in the stack
+44,61,105,105Ru,33,32.89,2.305e+04,neutron capture
+45,61,106,106Rh,29,28.85,43.38,spallation
+46,61,107,107Pd,40,39.58,2.96e+14,neutron capture
+47,61,108,108Ag,33,32.76,206.2,neutron capture
+48,61,109,109Cd,37,36.01,5.75e+07,spallation
+49,61,110,110In,33,32.28,2.555e+04,spallation
+50,61,111,111Sn,31,30.99,3056,spallation
+51,61,112,112Sb,29,28.84,77.18,spallation
+52,61,113,113Te,29,28.45,147.2,spallation
+53,61,114,114I,26,25.92,2.9,spallation
+54,61,115,115Xe,26,25.90,25.97,spallation
+55,61,116,116Cs,24,23.30,1.01,spallation
+56,61,117,117Ba,23,22.32,2.525,spallation
+57,61,118,118La,20,19.80,0.2885,spallation
+58,61,119,119Ce,18,17.99,0.2885,spallation
+30,62,92,92Zn,02,1.33,0.007159,spallation
+31,62,93,93Ga,04,3.74,0.00609,spallation
+32,62,94,94Ge,07,6.65,0.01654,spallation
+33,62,95,95As,10,9.79,0.01354,fission in the stack
+34,62,96,96Se,14,13.65,0.04344,fission in the stack
+35,62,97,97Br,18,17.70,0.05771,fission in the stack
+36,62,98,98Kr,21,20.26,0.06175,fission in the stack
+37,62,99,99Rb,23,22.28,0.07791,fission in the stack
+38,62,100,100Sr,25,24.49,0.2916,fission in the stack
+39,62,101,101Y,26,25.77,0.6146,fission in the stack
+40,62,102,102Zr,28,27.35,2.9,fission in the stack
+41,62,103,103Nb,28,27.26,1.933,fission in the stack
+42,62,104,104Mo,29,28.84,86.56,fission in the stack
+43,62,105,105Tc,30,29.48,661.3,fission in the stack
+44,62,106,106Ru,35,34.20,4.634e+07,fission in the stack
+45,62,107,107Rh,31,30.28,1878,spallation
+46,62,108,108Pd,44,43.08,inf,stock
+47,62,109,109Ag,43,42.85,inf,stock
+48,62,110,110Cd,43,42.85,inf,stock
+49,62,111,111In,34,33.56,3.496e+05,spallation
+50,62,112,112Sn,43,42.08,inf,stock
+51,62,113,113Sb,31,30.05,577.4,spallation
+52,62,114,114Te,30,29.85,1316,spallation
+53,62,115,115I,29,28.09,112.5,spallation
+54,62,116,116Xe,28,27.14,85.12,spallation
+55,62,117,117Cs,26,25.27,12.12,spallation
+56,62,118,118Ba,24,23.83,7.502,spallation
+57,62,119,119La,22,21.69,1.443,spallation
+58,62,120,120Ce,20,19.45,0.3607,spallation
+59,62,121,121Pr,17,16.20,0.01731,spallation
+33,63,96,96As,08,7.42,0.00635,spallation
+34,63,97,97Se,11,10.97,0.01697,fission in the stack
+35,63,98,98Br,15,14.97,0.02164,fission in the stack
+36,63,99,99Kr,19,18.75,0.05771,fission in the stack
+37,63,100,100Rb,22,21.07,0.07401,fission in the stack
+38,63,101,101Sr,24,23.26,0.164,fission in the stack
+39,63,102,102Y,25,24.65,0.5194,fission in the stack
+40,63,103,103Zr,27,26.57,1.991,fission in the stack
+41,63,104,104Nb,27,26.43,1.414,fission in the stack
+42,63,105,105Mo,29,28.32,52.37,fission in the stack
+43,63,106,106Tc,29,28.04,51.36,fission in the stack
+44,63,107,107Ru,29,28.65,324.6,fission in the stack
+45,63,108,108Rh,28,27.96,24.24,spallation
+46,63,109,109Pd,35,34.83,7.058e+04,neutron capture
+47,63,110,110Ag,33,32.33,35.43,neutron capture
+48,63,111,111Cd,43,42.82,inf,stock
+49,63,112,112In,32,31.00,1288,spallation
+50,63,113,113Sn,36,35.44,1.434e+07,neutron capture
+51,63,114,114Sb,31,30.02,302.1,spallation
+52,63,115,115Te,30,29.79,502.1,spallation
+53,63,116,116I,28,27.13,4.198,spallation
+54,63,117,117Xe,28,27.76,88,spallation
+55,63,118,118Cs,27,26.24,20.2,spallation
+56,63,119,119Ba,25,24.74,7.791,spallation
+57,63,120,120La,24,23.16,4.04,spallation
+58,63,121,121Ce,22,21.27,1.587,spallation
+59,63,122,122Pr,20,19.18,0.7213,spallation
+31,64,95,95Ga,01,0.86,0.004431,spallation
+32,64,96,96Ge,04,3.72,0.01113,spallation
+33,64,97,97As,07,6.04,0.009272,spallation
+34,64,98,98Se,10,9.08,0.02676,fission in the stack
+35,64,99,99Br,13,12.67,0.02133,fission in the stack
+36,64,100,100Kr,17,16.65,0.01731,fission in the stack
+37,64,101,101Rb,20,19.60,0.04588,fission in the stack
+38,64,102,102Sr,23,22.01,0.09955,fission in the stack
+39,64,103,103Y,25,24.01,0.3448,fission in the stack
+40,64,104,104Zr,26,25.72,1.327,fission in the stack
+41,64,105,105Nb,27,26.59,4.198,fission in the stack
+42,64,106,106Mo,28,27.39,12.59,fission in the stack
+43,64,107,107Tc,28,27.44,30.59,fission in the stack
+44,64,108,108Ru,29,28.33,393.9,fission in the stack
+45,64,109,109Rh,29,28.41,116.6,spallation
+46,64,110,110Pd,43,42.73,inf,stock
+47,64,111,111Ag,35,34.11,9.265e+05,decay of by-products
+48,64,112,112Cd,44,43.11,inf,stock
+49,64,113,113In,42,41.41,inf,stock
+50,64,114,114Sn,42,41.92,inf,stock
+51,64,115,115Sb,32,31.17,2779,spallation
+52,64,116,116Te,32,31.47,1.293e+04,spallation
+53,64,117,117I,30,29.16,192.2,spallation
+54,64,118,118Xe,29,28.81,328.9,spallation
+55,64,119,119Cs,28,27.35,62.04,spallation
+56,64,120,120Ba,27,26.16,34.62,spallation
+57,64,121,121La,25,24.34,7.646,spallation
+58,64,122,122Ce,23,22.56,2.885,spallation
+59,64,123,123Pr,21,20.57,1.154,spallation
+60,64,124,124Nd,19,18.45,0.7213,spallation
+34,65,99,99Se,08,7.14,0.01148,spallation
+35,65,100,100Br,11,10.08,0.009512,fission in the stack
+36,65,101,101Kr,15,14.23,0.01298,fission in the stack
+37,65,102,102Rb,19,18.07,0.05338,fission in the stack
+38,65,103,103Sr,21,20.62,0.07646,fission in the stack
+39,65,104,104Y,23,22.88,0.2842,fission in the stack
+40,65,105,105Zr,25,24.64,0.9666,fission in the stack
+41,65,106,106Nb,26,25.43,1.298,fission in the stack
+42,65,107,107Mo,27,26.61,5.049,fission in the stack
+43,65,108,108Tc,27,26.40,7.459,fission in the stack
+44,65,109,109Ru,27,26.95,49.63,fission in the stack
+45,65,110,110Rh,27,26.22,4.833,spallation
+46,65,111,111Pd,32,31.37,2039,neutron capture
+47,65,112,112Ag,32,31.42,1.626e+04,spallation
+48,65,113,113Cd,40,39.14,3.661e+23,neutron capture
+49,65,114,114In,31,30.57,103.7,neutron capture
+50,65,115,115Sn,42,41.62,inf,stock
+51,65,116,116Sb,32,31.01,1368,spallation
+52,65,117,117Te,32,31.37,5367,spallation
+53,65,118,118I,31,30.24,1186,spallation
+54,65,119,119Xe,30,29.37,502.1,spallation
+55,65,120,120Cs,29,28.00,87.14,spallation
+56,65,121,121Ba,27,26.91,42.85,spallation
+57,65,122,122La,26,25.35,12.41,spallation
+58,65,123,123Ce,24,23.75,5.482,spallation
+59,65,124,124Pr,22,21.79,1.731,spallation
+60,65,125,125Nd,20,19.79,0.9378,spallation
+61,65,126,126Pm,18,17.53,0.7213,spallation
+32,66,98,98Ge,01,0.90,0.007824,spallation
+33,66,99,99As,04,3.26,0.006611,spallation
+34,66,100,100Se,07,6.02,0.01749,spallation
+35,66,101,101Br,09,8.35,0.01424,spallation
+36,66,102,102Kr,13,12.47,0.04403,fission in the stack
+37,66,103,103Rb,16,15.62,0.03751,fission in the stack
+38,66,104,104Sr,20,19.19,0.073,fission in the stack
+39,66,105,105Y,22,21.39,0.1371,fission in the stack
+40,66,106,106Zr,24,23.04,0.2582,fission in the stack
+41,66,107,107Nb,25,24.45,0.4126,fission in the stack
+42,66,108,108Mo,26,25.61,1.594,fission in the stack
+43,66,109,109Tc,26,25.25,1.306,fission in the stack
+44,66,110,110Ru,27,26.35,17.37,fission in the stack
+45,66,111,111Rh,27,26.56,15.87,spallation
+46,66,112,112Pd,32,31.17,1.093e+05,spallation
+47,66,113,113Ag,32,31.44,2.789e+04,spallation
+48,66,114,114Cd,44,43.33,inf,stock
+49,66,115,115In,43,42.68,2.008e+22,stock
+50,66,116,116Sn,44,43.28,inf,stock
+51,66,117,117Sb,33,32.35,1.543e+04,decay of by-products
+52,66,118,118Te,34,33.62,7.479e+05,spallation
+53,66,119,119I,31,30.69,1653,spallation
+54,66,120,120Xe,31,30.56,3982,spallation
+55,66,121,121Cs,29,28.81,223.6,spallation
+56,66,122,122Ba,29,28.05,168.8,spallation
+57,66,123,123La,27,26.33,24.53,spallation
+58,66,124,124Ce,25,24.95,13.13,spallation
+59,66,125,125Pr,24,23.17,4.761,spallation
+60,66,126,126Nd,22,21.06,1.443,spallation
+61,66,127,127Pm,20,19.10,1.443,spallation
+62,66,128,128Sm,17,16.41,0.7213,spallation
+35,67,102,102Br,07,6.64,0.006809,spallation
+36,67,103,103Kr,10,9.87,0.01772,fission in the stack
+37,67,104,104Rb,14,13.45,0.05049,fission in the stack
+38,67,105,105Sr,18,17.27,0.05627,fission in the stack
+39,67,106,106Y,20,19.68,0.1082,fission in the stack
+40,67,107,107Zr,21,20.83,0.2102,fission in the stack
+41,67,108,108Nb,24,23.87,0.29,fission in the stack
+42,67,109,109Mo,25,24.79,1.01,fission in the stack
+43,67,110,110Tc,26,25.04,1.298,fission in the stack
+44,67,111,111Ru,26,25.42,3.059,fission in the stack
+45,67,112,112Rh,26,25.66,4.905,fission in the stack
+46,67,113,113Pd,28,27.88,134.2,spallation
+47,67,114,114Ag,28,27.38,6.636,spallation
+48,67,115,115Cd,35,34.14,2.777e+05,neutron capture
+49,67,116,116In,33,32.27,20.34,neutron capture
+50,67,117,117Sn,43,42.98,inf,stock
+51,67,118,118Sb,31,30.56,311.6,spallation
+52,67,119,119Te,33,32.96,8.336e+04,decay of by-products
+53,67,120,120I,32,31.43,7069,spallation
+54,67,121,121Xe,31,30.74,3471,spallation
+55,67,122,122Cs,29,28.26,30.56,spallation
+56,67,123,123Ba,29,28.62,233.7,spallation
+57,67,124,124La,28,27.15,42.14,spallation
+58,67,125,125Ce,26,25.71,13.99,spallation
+59,67,126,126Pr,25,24.00,4.501,spallation
+60,67,127,127Nd,23,22.31,2.597,spallation
+61,67,128,128Pm,21,20.27,1.443,spallation
+62,67,129,129Sm,18,17.83,0.7935,spallation
+63,67,130,130Eu,13,12.42,0.001443,spallation
+33,68,101,101As,01,0.55,0.004874,spallation
+34,68,102,102Se,04,3.35,0.01199,spallation
+35,68,103,103Br,06,5.57,0.009932,spallation
+36,68,104,104Kr,09,8.33,0.02785,spallation
+37,68,105,105Rb,11,10.89,0.02211,fission in the stack
+38,68,106,106Sr,15,14.70,0.0303,fission in the stack
+39,68,107,107Y,15,14.81,0.04833,spallation
+40,68,108,108Zr,22,21.40,0.1133,fission in the stack
+41,68,109,109Nb,23,22.88,0.1542,fission in the stack
+42,68,110,110Mo,24,23.78,0.4213,fission in the stack
+43,68,111,111Tc,25,24.20,0.5049,fission in the stack
+44,68,112,112Ru,26,25.00,2.525,fission in the stack
+45,68,113,113Rh,26,25.51,4.04,fission in the stack
+46,68,114,114Pd,28,27.75,209.5,spallation
+47,68,115,115Ag,30,29.58,1731,spallation
+48,68,116,116Cd,43,42.60,1.225e+27,stock
+49,68,117,117In,32,31.44,3739,spallation
+50,68,118,118Sn,44,43.48,inf,stock
+51,68,119,119Sb,34,33.75,1.983e+05,decay of by-products
+52,68,120,120Te,42,41.15,inf,stock
+53,68,121,121I,32,31.77,1.101e+04,spallation
+54,68,122,122Xe,33,32.41,1.044e+05,spallation
+55,68,123,123Cs,30,29.72,509,spallation
+56,68,124,124Ba,30,29.58,952.2,spallation
+57,68,125,125La,28,27.98,93.49,spallation
+58,68,126,126Ce,28,27.06,73.58,spallation
+59,68,127,127Pr,25,24.91,6.059,spallation
+60,68,128,128Nd,24,23.68,7.213,spallation
+61,68,129,129Pm,22,21.75,3.462,spallation
+62,68,130,130Sm,20,19.41,1.443,spallation
+63,68,131,131Eu,16,15.39,0.02568,spallation
+36,69,105,105Kr,07,6.70,0.01221,spallation
+37,69,106,106Rb,09,8.86,0.01008,spallation
+38,69,107,107Sr,13,12.51,0.03607,fission in the stack
+39,69,108,108Y,18,17.14,0.04328,fission in the stack
+40,69,109,109Zr,21,20.54,0.08079,fission in the stack
+41,69,110,110Nb,22,21.51,0.1082,fission in the stack
+42,69,111,111Mo,23,22.73,0.2793,fission in the stack
+43,69,112,112Tc,24,23.49,0.466,fission in the stack
+44,69,113,113Ru,25,24.35,1.154,fission in the stack
+45,69,114,114Rh,25,24.91,2.669,fission in the stack
+46,69,115,115Pd,27,26.52,36.07,spallation
+47,69,116,116Ag,29,28.34,331.5,spallation
+48,69,117,117Cd,32,31.63,1.3e+04,neutron capture
+49,69,118,118In,29,28.31,7.213,spallation
+50,69,119,119Sn,44,43.03,inf,stock
+51,69,120,120Sb,31,30.92,1375,spallation
+52,69,121,121Te,35,34.56,2.407e+06,spallation
+53,69,122,122I,31,30.36,314.2,spallation
+54,69,123,123Xe,32,31.59,1.08e+04,spallation
+55,69,124,124Cs,29,28.85,44.58,spallation
+56,69,125,125Ba,30,29.31,285.7,spallation
+57,69,126,126La,29,28.29,77.91,spallation
+58,69,127,127Ce,28,27.42,49.05,spallation
+59,69,128,128Pr,26,25.44,4.112,spallation
+60,69,129,129Nd,25,24.67,9.81,spallation
+61,69,130,130Pm,23,22.82,3.751,spallation
+62,69,131,131Sm,21,20.78,1.731,spallation
+63,69,132,132Eu,18,17.71,0.1443,spallation
+64,69,133,133Gd,15,14.55,0.01443,spallation
+34,70,104,104Se,01,0.70,0.008553,spallation
+35,70,105,105Br,03,3.00,0.007185,spallation
+36,70,106,106Kr,06,5.70,0.01858,spallation
+37,70,107,107Rb,08,7.82,0.01506,spallation
+38,70,108,108Sr,11,10.63,0.0451,spallation
+39,70,109,109Y,15,14.76,0.03607,fission in the stack
+40,70,110,110Zr,19,18.56,0.0541,fission in the stack
+41,70,111,111Nb,20,19.99,0.07791,fission in the stack
+42,70,112,112Mo,22,21.46,0.1803,fission in the stack
+43,70,113,113Tc,23,22.48,0.2193,fission in the stack
+44,70,114,114Ru,24,23.80,0.7791,fission in the stack
+45,70,115,115Rh,25,24.59,1.486,fission in the stack
+46,70,116,116Pd,27,26.15,17.02,fission in the stack
+47,70,117,117Ag,28,27.52,106.2,spallation
+48,70,118,118Cd,31,30.08,4354,spallation
+49,70,119,119In,30,29.62,207.7,spallation
+50,70,120,120Sn,44,43.61,inf,stock
+51,70,121,121Sb,43,42.76,inf,stock
+52,70,122,122Te,43,42.60,inf,stock
+53,70,123,123I,33,32.80,6.868e+04,spallation
+54,70,124,124Xe,42,41.10,inf,stock
+55,70,125,125Cs,31,30.94,3839,spallation
+56,70,126,126Ba,31,31.00,8656,spallation
+57,70,127,127La,30,29.33,441.5,spallation
+58,70,128,128Ce,29,28.70,340.2,spallation
+59,70,129,129Pr,28,27.06,43.28,spallation
+60,70,130,130Nd,26,25.93,30.3,spallation
+61,70,131,131Pm,25,24.18,9.089,spallation
+62,70,132,132Sm,23,22.51,5.771,spallation
+63,70,133,133Eu,20,19.45,0.2885,spallation
+64,70,134,134Gd,18,17.82,0.5771,spallation
+65,70,135,135Tb,13,12.95,0.001457,spallation
+37,71,108,108Rb,07,6.36,0.007319,spallation
+38,71,109,109Sr,09,8.91,0.01861,spallation
+39,71,110,110Y,13,12.10,0.01504,fission in the stack
+40,71,111,111Zr,17,16.06,0.03462,fission in the stack
+41,71,112,112Nb,19,18.14,0.05482,fission in the stack
+42,71,113,113Mo,21,20.02,0.1154,fission in the stack
+43,71,114,114Tc,22,21.56,0.1746,fission in the stack
+44,71,115,115Ru,24,23.01,0.4588,fission in the stack
+45,71,116,116Rh,24,23.76,0.9882,fission in the stack
+46,71,117,117Pd,26,25.47,6.204,fission in the stack
+47,71,118,118Ag,26,25.95,5.425,spallation
+48,71,119,119Cd,29,28.48,232.9,spallation
+49,71,120,120In,28,27.54,4.444,spallation
+50,71,121,121Sn,34,33.90,1.404e+05,neutron capture
+51,71,122,122Sb,36,35.03,3.395e+05,neutron capture
+52,71,123,123Te,42,41.99,inf,stock
+53,71,124,124I,34,33.52,5.205e+05,spallation
+54,71,125,125Xe,35,34.25,8.762e+04,neutron capture
+55,71,126,126Cs,30,29.64,142,spallation
+56,71,127,127Ba,31,30.25,1099,spallation
+57,71,128,128La,30,29.56,448.4,spallation
+58,71,129,129Ce,29,28.99,303,spallation
+59,71,130,130Pr,28,27.67,57.71,spallation
+60,71,131,131Nd,27,26.68,36.64,spallation
+61,71,132,132Pm,26,25.05,8.945,spallation
+62,71,133,133Sm,24,23.45,4.169,spallation
+63,71,134,134Eu,22,21.20,0.7213,spallation
+64,71,135,135Gd,20,19.75,1.587,spallation
+65,71,136,136Tb,18,17.01,0.2885,spallation
+35,72,107,107Br,01,0.47,0.005359,spallation
+36,72,108,108Kr,04,3.21,0.01295,spallation
+37,72,109,109Rb,06,5.37,0.01067,spallation
+38,72,110,110Sr,08,7.97,0.02919,spallation
+39,72,111,111Y,11,10.25,0.02308,fission in the stack
+40,72,112,112Zr,15,14.03,0.06204,fission in the stack
+41,72,113,113Nb,17,16.25,0.04617,fission in the stack
+42,72,114,114Mo,19,18.60,0.08368,fission in the stack
+43,72,115,115Tc,21,20.46,0.1125,fission in the stack
+44,72,116,116Ru,23,22.23,0.2943,fission in the stack
+45,72,117,117Rh,24,23.53,0.6074,fission in the stack
+46,72,118,118Pd,25,24.91,2.741,fission in the stack
+47,72,119,119Ag,26,25.94,8.656,spallation
+48,72,120,120Cd,28,27.76,73.29,spallation
+49,72,121,121In,29,28.32,33.33,spallation
+50,72,122,122Sn,43,42.76,inf,stock
+51,72,123,123Sb,43,42.63,inf,stock
+52,72,124,124Te,43,42.89,inf,stock
+53,72,125,125I,37,36.19,7.403e+06,decay of by-products
+54,72,126,126Xe,42,41.14,inf,stock
+55,72,127,127Cs,33,32.12,3.246e+04,spallation
+56,72,128,128Ba,33,32.82,3.029e+05,spallation
+57,72,129,129La,31,30.08,1004,spallation
+58,72,130,130Ce,31,30.06,1982,spallation
+59,72,131,131Pr,29,28.42,129.8,spallation
+60,72,132,132Nd,28,27.81,135,spallation
+61,72,133,133Pm,27,26.14,19.48,spallation
+62,72,134,134Sm,25,24.96,13.71,spallation
+63,72,135,135Eu,23,22.82,2.164,spallation
+64,72,136,136Gd,22,21.16,1.443,spallation
+65,72,137,137Tb,20,19.06,0.8656,spallation
+66,72,138,138Dy,17,16.43,0.2885,spallation
+38,73,111,111Sr,07,6.47,0.01304,spallation
+39,73,112,112Y,09,8.52,0.01071,spallation
+40,73,113,113Zr,12,11.39,0.02164,fission in the stack
+41,73,114,114Nb,14,13.72,0.02453,fission in the stack
+42,73,115,115Mo,18,17.07,0.06564,fission in the stack
+43,73,116,116Tc,20,19.22,0.08223,fission in the stack
+44,73,117,117Ru,22,21.25,0.2178,fission in the stack
+45,73,118,118Rh,23,22.87,0.4068,fission in the stack
+46,73,119,119Pd,25,24.09,1.327,fission in the stack
+47,73,120,120Ag,25,24.95,2.193,spallation
+48,73,121,121Cd,27,26.92,19.48,spallation
+49,73,122,122In,27,26.86,2.164,spallation
+50,73,123,123Sn,36,35.26,1.61e+07,neutron capture
+51,73,124,124Sb,37,36.07,7.504e+06,neutron capture
+52,73,125,125Te,44,43.05,inf,stock
+53,73,126,126I,35,34.08,1.612e+06,spallation
+54,73,127,127Xe,35,34.84,4.53e+06,spallation
+55,73,128,128Cs,31,30.22,315.1,spallation
+56,73,129,129Ba,32,31.53,1.158e+04,spallation
+57,73,130,130La,31,30.09,753.1,spallation
+58,73,131,131Ce,30,29.91,891.6,spallation
+59,73,132,132Pr,29,28.72,129,spallation
+60,73,133,133Nd,29,28.15,101,spallation
+61,73,134,134Pm,28,27.01,31.74,spallation
+62,73,135,135Sm,26,25.79,14.86,spallation
+63,73,136,136Eu,25,24.27,4.761,spallation
+64,73,137,137Gd,23,22.72,3.174,spallation
+65,73,138,138Tb,21,20.62,1.154,spallation
+66,73,139,139Dy,19,18.54,0.8656,spallation
+67,73,140,140Ho,15,14.30,0.008656,spallation
+36,74,110,110Kr,01,0.65,0.009355,spallation
+37,74,111,111Rb,03,2.87,0.007816,spallation
+38,74,112,112Sr,06,5.49,0.01983,spallation
+39,74,113,113Y,08,7.54,0.01599,spallation
+40,74,114,114Zr,11,10.12,0.04661,spallation
+41,74,115,115Nb,13,12.04,0.03318,spallation
+42,74,116,116Mo,15,14.70,0.04617,fission in the stack
+43,74,117,117Tc,18,17.80,0.0642,fission in the stack
+44,74,118,118Ru,21,20.22,0.1428,fission in the stack
+45,74,119,119Rh,22,21.87,0.2741,fission in the stack
+46,74,120,120Pd,24,23.26,0.7098,fission in the stack
+47,74,121,121Ag,25,24.36,1.121,fission in the stack
+48,74,122,122Cd,27,26.23,7.56,spallation
+49,74,123,123In,28,27.36,8.901,spallation
+50,74,124,124Sn,43,42.86,inf,stock
+51,74,125,125Sb,37,36.23,1.256e+08,decay of by-products
+52,74,126,126Te,44,43.47,inf,stock
+53,74,127,127I,44,43.47,inf,stock
+54,74,128,128Xe,43,42.49,inf,stock
+55,74,129,129Cs,34,33.05,1.665e+05,spallation
+56,74,130,130Ba,42,41.20,inf,stock
+57,74,131,131La,32,31.03,5107,spallation
+58,74,132,132Ce,32,31.38,1.823e+04,spallation
+59,74,133,133Pr,30,29.61,562.7,spallation
+60,74,134,134Nd,30,29.37,735.8,spallation
+61,74,135,135Pm,28,27.84,70.69,spallation
+62,74,136,136Sm,28,27.22,67.81,spallation
+63,74,137,137Eu,26,25.56,12.12,spallation
+64,74,138,138Gd,25,24.13,6.781,spallation
+65,74,139,139Tb,23,22.18,2.308,spallation
+66,74,140,140Dy,21,20.08,1.01,spallation
+67,74,141,141Ho,16,15.80,0.005915,spallation
+68,74,142,142Er,11,10.86,1.443e-05,spallation
+39,75,114,114Y,07,6.05,0.007885,spallation
+40,75,115,115Zr,09,8.54,0.01966,spallation
+41,75,116,116Nb,11,10.51,0.01731,spallation
+42,75,117,117Mo,13,12.82,0.03174,spallation
+43,75,118,118Tc,17,16.35,0.04328,fission in the stack
+44,75,119,119Ru,20,19.03,0.1003,fission in the stack
+45,75,120,120Rh,21,20.68,0.187,fission in the stack
+46,75,121,121Pd,23,22.30,0.4184,fission in the stack
+47,75,122,122Ag,24,23.49,0.7632,fission in the stack
+48,75,123,123Cd,26,25.11,3.03,spallation
+49,75,124,124In,27,26.39,4.501,spallation
+50,75,125,125Sn,35,34.06,1.201e+06,neutron capture
+51,75,126,126Sb,34,33.61,1.539e+06,spallation
+52,75,127,127Te,35,34.16,4.856e+04,neutron capture
+53,75,128,128I,34,33.56,2163,neutron capture
+54,75,129,129Xe,44,43.60,inf,stock
+55,75,130,130Cs,32,31.06,2528,spallation
+56,75,131,131Ba,35,34.85,1.436e+06,neutron capture
+57,75,132,132La,32,31.79,2.384e+04,decay of by-products
+58,75,133,133Ce,32,31.17,8396,spallation
+59,75,134,134Pr,31,30.21,1472,spallation
+60,75,135,135Nd,30,29.80,1073,spallation
+61,75,136,136Pm,29,28.65,154.4,spallation
+62,75,137,137Sm,28,27.76,64.92,spallation
+63,75,138,138Eu,27,26.07,7.213,spallation
+64,75,139,139Gd,26,25.11,8.223,spallation
+65,75,140,140Tb,24,23.44,3.304,spallation
+66,75,141,141Dy,22,21.48,1.298,spallation
+67,75,142,142Ho,20,19.28,0.5771,spallation
+68,75,143,143Er,17,16.90,0.2885,spallation
+69,75,144,144Tm,10,9.58,3.318e-06,spallation
+37,76,113,113Rb,01,0.28,0.005889,spallation
+38,76,114,114Sr,03,2.93,0.01401,spallation
+39,76,115,115Y,06,5.04,0.01149,spallation
+40,76,116,116Zr,08,7.60,0.03077,spallation
+41,76,117,117Nb,10,9.56,0.02424,spallation
+42,76,118,118Mo,12,11.67,0.0303,spallation
+43,76,119,119Tc,15,14.09,0.03174,fission in the stack
+44,76,120,120Ru,18,17.17,0.06492,fission in the stack
+45,76,121,121Rh,20,19.37,0.1068,fission in the stack
+46,76,122,122Pd,22,21.40,0.2784,fission in the stack
+47,76,123,123Ag,23,22.84,0.4242,fission in the stack
+48,76,124,124Cd,25,24.71,1.803,fission in the stack
+49,76,125,125In,27,26.05,3.405,spallation
+50,76,126,126Sn,38,37.52,1.047e+13,spallation
+51,76,127,127Sb,34,33.16,4.799e+05,spallation
+52,76,128,128Te,44,43.70,1.024e+32,stock
+53,76,129,129I,41,40.02,7.349e+14,decay of by-products
+54,76,130,130Xe,43,42.83,inf,stock
+55,76,131,131Cs,35,34.81,1.208e+06,decay of by-products
+56,76,132,132Ba,42,41.16,inf,stock
+57,76,133,133La,32,31.82,2.032e+04,decay of by-products
+58,76,134,134Ce,33,32.96,3.939e+05,spallation
+59,76,135,135Pr,31,30.50,2077,spallation
+60,76,136,136Nd,31,30.67,4384,spallation
+61,76,137,137Pm,30,29.01,173.1,spallation
+62,76,138,138Sm,29,28.82,268.3,spallation
+63,76,139,139Eu,28,27.19,25.82,spallation
+64,76,140,140Gd,27,26.31,22.79,spallation
+65,76,141,141Tb,25,24.56,5.049,spallation
+66,76,142,142Dy,24,23.02,3.318,spallation
+67,76,143,143Ho,21,20.52,0.4328,spallation
+68,76,144,144Er,19,18.75,0.5771,spallation
+69,76,145,145Tm,12,11.53,4.573e-06,spallation
+39,77,116,116Y,04,3.55,0.005963,spallation
+40,77,117,117Zr,07,6.09,0.01398,spallation
+41,77,118,118Nb,09,8.11,0.01143,spallation
+42,77,119,119Mo,11,10.36,0.01731,spallation
+43,77,120,120Tc,13,12.67,0.0303,spallation
+44,77,121,121Ru,16,15.01,0.04184,spallation
+45,77,122,122Rh,19,18.06,0.07358,fission in the stack
+46,77,123,123Pd,21,20.28,0.1558,fission in the stack
+47,77,124,124Ag,22,21.93,0.2567,fission in the stack
+48,77,125,125Cd,24,23.56,0.981,spallation
+49,77,126,126In,26,25.43,2.207,spallation
+50,77,127,127Sn,31,30.40,1.091e+04,spallation
+51,77,128,128Sb,32,31.84,4.7e+04,spallation
+52,77,129,129Te,33,32.80,6025,neutron capture
+53,77,130,130I,33,32.30,6.419e+04,spallation
+54,77,131,131Xe,44,43.48,inf,stock
+55,77,132,132Cs,34,33.62,8.077e+05,spallation
+56,77,133,133Ba,37,36.92,4.798e+08,neutron capture
+57,77,134,134La,31,30.34,558.3,decay of by-products
+58,77,135,135Ce,33,32.42,9.193e+04,decay of by-products
+59,77,136,136Pr,31,30.38,1134,decay of by-products
+60,77,137,137Nd,31,30.71,3333,spallation
+61,77,138,138Pm,30,29.44,280.5,spallation
+62,77,139,139Sm,30,29.04,222.5,spallation
+63,77,140,140Eu,27,26.60,2.178,spallation
+64,77,141,141Gd,27,26.87,20.2,spallation
+65,77,142,142Tb,25,24.59,0.8613,spallation
+66,77,143,143Dy,25,24.41,8.079,spallation
+67,77,144,144Ho,23,22.08,1.01,spallation
+68,77,145,145Er,21,20.57,1.298,spallation
+69,77,146,146Tm,18,17.84,0.2236,spallation
+38,78,116,116Sr,01,0.28,0.01024,spallation
+39,78,117,117Y,03,2.47,0.00851,spallation
+40,78,118,118Zr,06,5.09,0.02123,spallation
+41,78,119,119Nb,08,7.16,0.01705,spallation
+42,78,120,120Mo,10,9.75,0.04855,spallation
+43,78,121,121Tc,12,11.67,0.03174,spallation
+44,78,122,122Ru,14,13.79,0.03607,spallation
+45,78,123,123Rh,17,16.17,0.06059,spallation
+46,78,124,124Pd,20,19.17,0.127,fission in the stack
+47,78,125,125Ag,22,21.10,0.2308,fission in the stack
+48,78,126,126Cd,24,23.39,0.7387,fission in the stack
+49,78,127,127In,26,25.02,1.567,fission in the stack
+50,78,128,128Sn,31,30.02,5113,fission in the stack
+51,78,129,129Sb,32,31.50,2.268e+04,spallation
+52,78,130,130Te,44,43.73,3.602e+28,stock
+53,78,131,131I,36,35.17,1e+06,decay of by-products
+54,78,132,132Xe,44,43.64,inf,stock
+55,78,133,133Cs,44,43.07,inf,stock
+56,78,134,134Ba,43,42.58,inf,stock
+57,78,135,135La,33,32.67,9.821e+04,decay of by-products
+58,78,136,136Ce,41,40.84,inf,stock
+59,78,137,137Pr,32,31.25,6648,decay of by-products
+60,78,138,138Nd,32,31.72,2.618e+04,spallation
+61,78,139,139Pm,30,29.69,359.2,spallation
+62,78,140,140Sm,31,30.12,1283,spallation
+63,78,141,141Eu,29,28.34,58.72,spallation
+64,78,142,142Gd,29,28.08,101.3,spallation
+65,78,143,143Tb,27,26.56,17.31,spallation
+66,78,144,144Dy,26,25.46,13.13,spallation
+67,78,145,145Ho,24,23.75,3.462,spallation
+68,78,146,146Er,23,22.11,2.453,spallation
+69,78,147,147Tm,20,19.86,0.8368,spallation
+70,78,148,148Yb,18,17.45,0.3607,spallation
+40,79,119,119Zr,04,3.09,0.01026,spallation
+41,79,120,120Nb,06,5.17,0.008509,spallation
+42,79,121,121Mo,08,7.65,0.02086,spallation
+43,79,122,122Tc,10,9.64,0.01876,spallation
+44,79,123,123Ru,12,11.79,0.02741,spallation
+45,79,124,124Rh,14,13.99,0.04328,spallation
+46,79,125,125Pd,17,16.75,0.08656,fission in the stack
+47,79,126,126Ag,21,20.06,0.07502,fission in the stack
+48,79,127,127Cd,23,22.55,0.6925,fission in the stack
+49,79,128,128In,25,24.83,1.177,fission in the stack
+50,79,129,129Sn,29,28.26,193,fission in the stack
+51,79,130,130Sb,31,30.19,3419,fission in the stack
+52,79,131,131Te,33,32.50,2164,neutron capture
+53,79,132,132I,32,31.50,1.192e+04,fission in the stack
+54,79,133,133Xe,36,35.07,6.541e+05,neutron capture
+55,79,134,134Cs,39,38.48,9.402e+07,neutron capture
+56,79,135,135Ba,43,42.98,inf,stock
+57,79,136,136La,31,30.26,854.4,spallation
+58,79,137,137Ce,33,32.64,4.674e+04,neutron capture
+59,79,138,138Pr,30,29.61,125.5,decay of by-products
+60,79,139,139Nd,31,30.80,2571,decay of by-products
+61,79,140,140Pm,29,28.40,13.27,decay of by-products
+62,79,141,141Sm,31,30.02,882.9,spallation
+63,79,142,142Eu,28,27.43,3.405,spallation
+64,79,143,143Gd,29,28.19,56.27,spallation
+65,79,144,144Tb,27,26.02,1.443,spallation
+66,79,145,145Dy,27,26.30,13.71,spallation
+67,79,146,146Ho,25,24.83,4.79,spallation
+68,79,147,147Er,24,23.49,4.617,spallation
+69,79,148,148Tm,22,21.24,1.01,spallation
+70,79,149,149Yb,20,19.40,1.01,spallation
+71,79,150,150Lu,17,16.10,0.06492,spallation
+40,80,120,120Zr,03,2.05,0.01519,spallation
+41,80,121,121Nb,05,4.15,0.0124,spallation
+42,80,122,122Mo,07,6.71,0.0326,spallation
+43,80,123,123Tc,09,8.69,0.0256,spallation
+44,80,124,124Ru,11,10.67,0.02164,spallation
+45,80,125,125Rh,13,12.92,0.03823,spallation
+46,80,126,126Pd,16,15.18,0.07011,spallation
+47,80,127,127Ag,20,19.16,0.1284,fission in the stack
+48,80,128,128Cd,21,20.73,0.3549,fission in the stack
+49,80,129,129In,26,25.22,0.8223,fission in the stack
+50,80,130,130Sn,29,28.75,322,fission in the stack
+51,80,131,131Sb,31,30.33,1994,fission in the stack
+52,80,132,132Te,33,32.87,3.994e+05,fission in the stack
+53,80,133,133I,33,32.59,1.082e+05,fission in the stack
+54,80,134,134Xe,44,43.20,inf,stock
+55,80,135,135Cs,40,39.66,6.056e+13,decay of by-products
+56,80,136,136Ba,44,43.06,inf,stock
+57,80,137,137La,40,39.04,2.732e+12,decay of by-products
+58,80,138,138Ce,41,40.97,inf,stock
+59,80,139,139Pr,32,31.94,2.29e+04,decay of by-products
+60,80,140,140Nd,34,33.11,4.201e+05,decay of by-products
+61,80,141,141Pm,31,30.56,1809,decay of by-products
+62,80,142,142Sm,32,31.19,6275,decay of by-products
+63,80,143,143Eu,30,29.35,224.2,spallation
+64,80,144,144Gd,30,29.31,386.9,spallation
+65,80,145,145Tb,29,28.04,44.58,spallation
+66,80,146,146Dy,28,27.48,47.9,spallation
+67,80,147,147Ho,26,25.84,8.368,spallation
+68,80,148,148Er,25,24.60,6.636,spallation
+69,80,149,149Tm,23,22.49,1.298,spallation
+70,80,150,150Yb,21,20.74,1.01,spallation
+71,80,151,151Lu,18,17.87,0.1131,spallation
+41,81,122,122Nb,03,2.66,0.006495,spallation
+42,81,123,123Mo,06,5.21,0.01502,spallation
+43,81,124,124Tc,08,7.28,0.01224,spallation
+44,81,125,125Ru,10,9.54,0.01731,spallation
+45,81,126,126Rh,12,11.81,0.02741,spallation
+46,81,127,127Pd,15,14.13,0.05482,spallation
+47,81,128,128Ag,17,16.29,0.08656,spallation
+48,81,129,129Cd,21,20.28,0.2121,fission in the stack
+49,81,130,130In,25,24.81,0.3939,fission in the stack
+50,81,131,131Sn,29,28.06,80.79,fission in the stack
+51,81,132,132Sb,30,29.26,241.5,fission in the stack
+52,81,133,133Te,31,30.24,1082,fission in the stack
+53,81,134,134I,32,31.20,4544,fission in the stack
+54,81,135,135Xe,34,33.32,4.747e+04,neutron capture
+55,81,136,136Cs,34,33.69,1.622e+06,spallation
+56,81,137,137Ba,44,43.21,inf,stock
+57,81,138,138La,41,40.10,4.69e+18,stock
+58,81,139,139Ce,36,35.11,1.716e+07,decay of by-products
+59,81,140,140Pr,31,30.11,293.4,decay of by-products
+60,81,141,141Nd,32,31.64,1.293e+04,decay of by-products
+61,81,142,142Pm,30,29.27,58.43,decay of by-products
+62,81,143,143Sm,31,30.15,757.4,decay of by-products
+63,81,144,144Eu,29,28.30,14.72,spallation
+64,81,145,145Gd,31,30.33,1991,spallation
+65,81,146,146Tb,28,27.84,11.54,spallation
+66,81,147,147Dy,29,28.27,96.66,spallation
+67,81,148,148Ho,27,26.06,3.174,spallation
+68,81,149,149Er,26,25.36,5.771,spallation
+69,81,150,150Tm,25,24.02,4.328,spallation
+70,81,151,151Yb,23,22.28,2.308,spallation
+71,81,152,152Lu,21,20.17,0.9378,spallation
+72,81,153,153Hf,18,17.98,0.5771,spallation
+41,82,123,123Nb,02,1.59,0.009274,spallation
+42,82,124,124Mo,05,4.23,0.0228,spallation
+43,82,125,125Tc,07,6.35,0.01824,spallation
+44,82,126,126Ru,09,8.98,0.05091,spallation
+45,82,127,127Rh,12,11.02,0.0404,spallation
+46,82,128,128Pd,14,13.21,0.05049,spallation
+47,82,129,129Ag,16,15.44,0.07199,spallation
+48,82,130,130Cd,23,22.72,0.1829,fission in the stack
+49,82,131,131In,25,24.42,0.3773,fission in the stack
+50,82,132,132Sn,29,28.15,57.27,fission in the stack
+51,82,133,133Sb,30,29.33,202.6,fission in the stack
+52,82,134,134Te,32,31.01,3618,fission in the stack
+53,82,135,135I,32,32.00,3.417e+04,fission in the stack
+54,82,136,136Xe,44,43.13,9.926e+28,stock
+55,82,137,137Cs,38,37.72,1.368e+09,decay of by-products
+56,82,138,138Ba,45,44.02,inf,stock
+57,82,139,139La,44,43.16,inf,stock
+58,82,140,140Ce,44,43.52,inf,stock
+59,82,141,141Pr,43,42.73,inf,stock
+60,82,142,142Nd,43,42.86,inf,stock
+61,82,143,143Pm,36,35.17,3.303e+07,decay of by-products
+62,82,144,144Sm,42,41.41,inf,stock
+63,82,145,145Eu,34,33.25,7.392e+05,decay of by-products
+64,82,146,146Gd,35,34.13,6.017e+06,spallation
+65,82,147,147Tb,32,31.01,8518,spallation
+66,82,148,148Dy,30,29.25,285.7,spallation
+67,82,149,149Ho,28,27.67,30.44,spallation
+68,82,150,150Er,27,26.80,26.69,spallation
+69,82,151,151Tm,26,25.09,6.016,spallation
+70,82,152,152Yb,24,23.66,4.371,spallation
+71,82,153,153Lu,22,21.58,1.298,spallation
+72,82,154,154Hf,21,20.12,2.885,spallation
+73,82,155,155Ta,16,15.25,0.004617,spallation
+43,83,126,126Tc,02,1.70,0.009199,spallation
+44,83,127,127Ru,05,4.36,0.02222,spallation
+45,83,128,128Rh,07,6.31,0.01154,spallation
+46,83,129,129Pd,10,9.10,0.04472,spallation
+47,83,130,130Ag,19,18.55,0.05857,fission in the stack
+48,83,131,131Cd,22,21.94,0.1414,fission in the stack
+49,83,132,132In,25,24.01,0.2917,fission in the stack
+50,83,133,133Sn,27,26.14,1.976,fission in the stack
+51,83,134,134Sb,27,26.02,0.9724,fission in the stack
+52,83,135,135Te,29,28.64,27.41,fission in the stack
+53,83,136,136I,30,29.18,120.3,fission in the stack
+54,83,137,137Xe,32,31.07,330.5,neutron capture
+55,83,138,138Cs,31,30.90,2900,fission in the stack
+56,83,139,139Ba,34,33.29,7179,neutron capture
+57,83,140,140La,36,35.40,2.092e+05,neutron capture
+58,83,141,141Ce,36,35.86,4.052e+06,neutron capture
+59,83,142,142Pr,35,34.76,9.93e+04,neutron capture
+60,83,143,143Nd,43,42.41,inf,stock
+61,83,144,144Pm,35,34.43,4.525e+07,spallation
+62,83,145,145Sm,36,35.32,4.238e+07,decay of by-products
+63,83,146,146Eu,34,33.27,5.746e+05,decay of by-products
+64,83,147,147Gd,33,32.69,1.977e+05,decay of by-products
+65,83,148,148Tb,31,30.98,5194,spallation
+66,83,149,149Dy,30,29.59,363.6,spallation
+67,83,150,150Ho,29,28.62,110.8,spallation
+68,83,151,151Er,28,27.48,33.9,spallation
+69,83,152,152Tm,27,26.13,11.54,spallation
+70,83,153,153Yb,25,24.72,6.059,spallation
+71,83,154,154Lu,23,22.72,1.443,spallation
+72,83,155,155Hf,22,21.03,1.216,spallation
+73,83,156,156Ta,19,18.23,0.1529,spallation
+74,83,157,157W,17,16.52,0.3967,spallation
+43,84,127,127Tc,01,0.53,0.0134,spallation
+44,84,128,128Ru,04,3.22,0.0347,spallation
+45,84,129,129Rh,06,5.34,0.02715,spallation
+46,84,130,130Pd,08,7.68,0.03895,spallation
+47,84,131,131Ag,17,16.18,0.05049,fission in the stack
+48,84,132,132Cd,21,20.67,0.1212,fission in the stack
+49,84,133,133In,23,22.90,0.2352,fission in the stack
+50,84,134,134Sn,26,25.06,1.342,fission in the stack
+51,84,135,135Sb,27,26.34,2.406,fission in the stack
+52,84,136,136Te,29,28.34,25.43,fission in the stack
+53,84,137,137I,29,28.72,34.81,fission in the stack
+54,84,138,138Xe,31,30.51,1224,fission in the stack
+55,84,139,139Cs,31,30.32,802.4,fission in the stack
+56,84,140,140Ba,34,33.62,1.59e+06,fission in the stack
+57,84,141,141La,32,31.71,2.036e+04,fission in the stack
+58,84,142,142Ce,43,42.61,inf,stock
+59,84,143,143Pr,35,34.83,1.691e+06,decay of by-products
+60,84,144,144Nd,43,42.86,1.043e+23,stock
+61,84,145,145Pm,37,36.64,8.059e+08,decay of by-products
+62,84,146,146Sm,39,38.60,3.096e+15,decay of by-products
+63,84,147,147Eu,35,34.00,3.004e+06,decay of by-products
+64,84,148,148Gd,37,36.97,3.246e+09,decay of by-products
+65,84,149,149Tb,32,31.68,2.139e+04,spallation
+66,84,150,150Dy,30,29.93,620.6,spallation
+67,84,151,151Ho,29,28.51,50.78,spallation
+68,84,152,152Er,28,27.49,14.86,spallation
+69,84,153,153Tm,26,25.92,2.135,spallation
+70,84,154,154Yb,25,24.46,0.5901,spallation
+71,84,155,155Lu,23,22.49,0.0981,spallation
+72,84,156,156Hf,21,20.60,0.03318,spallation
+73,84,157,157Ta,19,18.52,0.01457,spallation
+74,84,158,158W,16,15.74,0.002063,spallation
+75,84,159,159Re,12,11.97,5.771e-05,spallation
+44,85,129,129Ru,02,1.57,0.01617,spallation
+45,85,130,130Rh,04,3.70,0.01313,spallation
+46,85,131,131Pd,07,6.68,0.02885,spallation
+47,85,132,132Ag,14,13.82,0.04328,fission in the stack
+48,85,133,133Cd,19,18.23,0.088,fission in the stack
+49,85,134,134In,22,21.41,0.1962,fission in the stack
+50,85,135,135Sn,24,23.70,0.743,fission in the stack
+51,85,136,136Sb,26,25.27,1.332,fission in the stack
+52,85,137,137Te,27,26.90,3.592,fission in the stack
+53,85,138,138I,28,27.77,9.031,fission in the stack
+54,85,139,139Xe,30,29.08,57.25,fission in the stack
+55,85,140,140Cs,30,29.36,91.9,fission in the stack
+56,85,141,141Ba,31,30.58,1581,fission in the stack
+57,85,142,142La,32,31.28,7886,fission in the stack
+58,85,143,143Ce,34,33.83,1.716e+05,neutron capture
+59,85,144,144Pr,31,30.58,1496,fission in the stack
+60,85,145,145Nd,43,42.34,inf,stock
+61,85,146,146Pm,36,35.02,2.518e+08,spallation
+62,85,147,147Sm,43,42.08,4.854e+18,stock
+63,85,148,148Eu,34,33.71,6.793e+06,spallation
+64,85,149,149Gd,34,33.51,1.157e+06,decay of by-products
+65,85,150,150Tb,32,31.56,1.807e+04,spallation
+66,85,151,151Dy,31,30.43,1549,spallation
+67,85,152,152Ho,30,29.31,233.4,spallation
+68,85,153,153Er,29,28.34,53.52,spallation
+69,85,154,154Tm,28,27.15,11.69,spallation
+70,85,155,155Yb,26,25.76,2.587,spallation
+71,85,156,156Lu,25,24.15,0.7127,spallation
+72,85,157,157Hf,23,22.30,0.1659,spallation
+73,85,158,158Ta,21,20.41,0.07069,spallation
+74,85,159,159W,18,17.86,0.01183,spallation
+75,85,160,160Re,15,14.68,0.0008815,spallation
+76,85,161,161Os,13,12.44,0.0009233,spallation
+44,86,130,130Ru,01,0.44,0.02456,spallation
+45,86,131,131Rh,03,2.80,0.01957,spallation
+46,86,132,132Pd,06,5.53,0.05369,spallation
+47,86,133,133Ag,12,11.49,0.04099,fission in the stack
+48,86,134,134Cd,16,15.96,0.09378,fission in the stack
+49,86,135,135In,20,19.70,0.1486,fission in the stack
+50,86,136,136Sn,23,22.34,0.5122,fission in the stack
+51,86,137,137Sb,25,24.11,0.717,fission in the stack
+52,86,138,138Te,27,26.02,2.106,fission in the stack
+53,86,139,139I,27,26.97,3.289,fission in the stack
+54,86,140,140Xe,29,28.51,19.62,fission in the stack
+55,86,141,141Cs,29,28.86,35.84,fission in the stack
+56,86,142,142Ba,31,30.34,917.6,fission in the stack
+57,86,143,143La,31,30.48,1229,fission in the stack
+58,86,144,144Ce,35,34.91,3.551e+07,fission in the stack
+59,86,145,145Pr,32,31.76,3.108e+04,fission in the stack
+60,86,146,146Nd,43,42.67,inf,stock
+61,86,147,147Pm,37,36.87,1.194e+08,decay of by-products
+62,86,148,148Sm,43,42.00,2.868e+23,stock
+63,86,149,149Eu,35,34.60,1.16e+07,decay of by-products
+64,86,150,150Gd,39,38.42,8.15e+13,decay of by-products
+65,86,151,151Tb,33,32.37,9.146e+04,decay of by-products
+66,86,152,152Dy,32,31.37,1.236e+04,spallation
+67,86,153,153Ho,30,29.35,174,spallation
+68,86,154,154Er,30,29.39,322.9,spallation
+69,86,155,155Tm,28,27.95,31.16,spallation
+70,86,156,156Yb,28,27.42,37.65,spallation
+71,86,157,157Lu,27,26.05,11.11,spallation
+72,86,158,158Hf,25,24.55,4.112,spallation
+73,86,159,159Ta,23,22.76,1.5,spallation
+74,86,160,160W,21,20.12,0.1298,spallation
+75,86,161,161Re,16,15.93,0.0006348,spallation
+76,86,162,162Os,15,14.52,0.00303,spallation
+45,87,132,132Rh,02,1.13,0.00996,spallation
+46,87,133,133Pd,04,3.94,0.02375,spallation
+47,87,134,134Ag,09,8.86,0.01892,fission in the stack
+48,87,135,135Cd,14,13.40,0.05067,fission in the stack
+49,87,136,136In,18,17.33,0.1241,fission in the stack
+50,87,137,137Sn,21,20.77,0.3592,fission in the stack
+51,87,138,138Sb,23,22.79,0.4804,fission in the stack
+52,87,139,139Te,25,24.80,1.045,fission in the stack
+53,87,140,140I,26,25.75,0.8483,fission in the stack
+54,87,141,141Xe,28,27.23,2.496,fission in the stack
+55,87,142,142Cs,28,27.48,2.434,fission in the stack
+56,87,143,143Ba,29,28.68,20.92,fission in the stack
+57,87,144,144La,30,29.15,63.48,fission in the stack
+58,87,145,145Ce,30,29.63,260.6,fission in the stack
+59,87,146,146Pr,31,30.44,2085,fission in the stack
+60,87,147,147Nd,35,34.93,1.369e+06,neutron capture
+61,87,148,148Pm,33,32.22,6.691e+05,spallation
+62,87,149,149Sm,39,38.20,inf,decay of by-products
+63,87,150,150Eu,37,36.01,1.68e+09,spallation
+64,87,151,151Gd,35,34.70,1.544e+07,decay of by-products
+65,87,152,152Tb,33,32.39,9.089e+04,decay of by-products
+66,87,153,153Dy,32,31.88,3.324e+04,decay of by-products
+67,87,154,154Ho,31,30.29,1018,spallation
+68,87,155,155Er,30,29.76,458.8,spallation
+69,87,156,156Tm,29,28.87,120.9,spallation
+70,87,157,157Yb,29,28.04,55.69,spallation
+71,87,158,158Lu,27,26.78,15.29,spallation
+72,87,159,159Hf,26,25.55,7.502,spallation
+73,87,160,160Ta,24,23.92,2.453,spallation
+74,87,161,161W,22,21.85,0.5901,spallation
+75,87,162,162Re,20,19.58,0.1544,spallation
+76,87,163,163Os,17,16.38,0.008223,spallation
+77,87,164,164Ir,14,13.44,0.001443,spallation
+78,87,165,165Pt,11,10.59,0.0005338,spallation
+45,88,133,133Rh,01,0.01,0.01452,spallation
+46,88,134,134Pd,03,2.73,0.03708,spallation
+47,88,135,135Ag,07,6.98,0.02891,fission in the stack
+48,88,136,136Cd,12,11.32,0.08473,fission in the stack
+49,88,137,137In,15,14.94,0.101,fission in the stack
+50,88,138,138Sn,19,18.24,0.2135,fission in the stack
+51,88,139,139Sb,22,21.33,0.2626,fission in the stack
+52,88,140,140Te,24,23.53,0.5064,fission in the stack
+53,88,141,141I,25,24.95,0.6059,fission in the stack
+54,88,142,142Xe,27,26.62,1.775,fission in the stack
+55,88,143,143Cs,28,27.27,2.6,fission in the stack
+56,88,144,144Ba,29,28.51,16.92,fission in the stack
+57,88,145,145La,29,28.75,35.78,fission in the stack
+58,88,146,146Ce,31,30.16,1168,fission in the stack
+59,88,147,147Pr,31,30.07,1159,fission in the stack
+60,88,148,148Nd,43,42.19,inf,stock
+61,88,149,149Pm,35,34.01,2.757e+05,decay of by-products
+62,88,150,150Sm,43,42.21,inf,neutron capture
+63,88,151,151Eu,40,39.86,2.094e+26,decay of by-products
+64,88,152,152Gd,41,40.09,4.917e+21,stock
+65,88,153,153Tb,33,32.94,2.917e+05,decay of by-products
+66,88,154,154Dy,39,38.42,1.366e+14,decay of by-products
+67,88,155,155Ho,31,30.99,4155,decay of by-products
+68,88,156,156Er,31,30.47,1688,spallation
+69,88,157,157Tm,30,29.51,314.2,spallation
+70,88,158,158Yb,29,28.75,129,spallation
+71,88,159,159Lu,28,27.31,17.46,spallation
+72,88,160,160Hf,27,26.59,19.62,spallation
+73,88,161,161Ta,25,24.92,4.328,spallation
+74,88,162,162W,24,23.27,1.717,spallation
+75,88,163,163Re,22,21.26,0.5627,spallation
+76,88,164,164Os,19,18.25,0.0303,spallation
+77,88,165,165Ir,11,10.61,7.213e-08,spallation
+78,88,166,166Pt,13,12.13,0.0004242,spallation
+46,89,135,135Pd,03,2.44,0.01746,spallation
+47,89,136,136Ag,05,4.89,0.01413,spallation
+48,89,137,137Cd,09,8.67,0.03532,fission in the stack
+49,89,138,138In,13,12.07,0.02758,fission in the stack
+50,89,139,139Sn,16,15.85,0.1731,fission in the stack
+51,89,140,140Sb,19,19.00,0.2453,fission in the stack
+52,89,141,141Te,23,22.09,0.2784,fission in the stack
+53,89,142,142I,24,23.71,0.339,fission in the stack
+54,89,143,143Xe,26,25.48,0.7372,fission in the stack
+55,89,144,144Cs,27,26.34,1.434,fission in the stack
+56,89,145,145Ba,28,27.76,6.218,fission in the stack
+57,89,146,146La,28,27.94,14.28,fission in the stack
+58,89,147,147Ce,29,28.88,81.37,fission in the stack
+59,89,148,148Pr,29,28.12,198.2,spallation
+60,89,149,149Nd,33,32.52,8975,neutron capture
+61,89,150,150Pm,31,30.32,1.401e+04,spallation
+62,89,151,151Sm,40,39.39,4.307e+09,neutron capture
+63,89,152,152Eu,38,37.42,6.154e+08,neutron capture
+64,89,153,153Gd,37,36.38,2.999e+07,neutron capture
+65,89,154,154Tb,32,31.50,5.191e+04,spallation
+66,89,155,155Dy,33,32.20,5.142e+04,decay of by-products
+67,89,156,156Ho,32,31.11,4847,decay of by-products
+68,89,157,157Er,31,30.55,1614,spallation
+69,89,158,158Tm,30,29.71,344.5,spallation
+70,89,159,159Yb,30,29.06,144.6,spallation
+71,89,160,160Lu,29,28.18,52.08,spallation
+72,89,161,161Hf,28,27.24,26.55,spallation
+73,89,162,162Ta,26,25.67,5.15,spallation
+74,89,163,163W,25,24.45,3.794,spallation
+75,89,164,164Re,23,22.54,1.037,spallation
+76,89,165,165Os,20,19.94,0.1024,spallation
+77,89,166,166Ir,18,17.26,0.01515,spallation
+78,89,167,167Pt,15,14.13,0.00132,spallation
+46,90,136,136Pd,02,1.10,0.02652,spallation
+47,90,137,137Ag,04,3.48,0.02105,spallation
+48,90,138,138Cd,07,6.78,0.05692,fission in the stack
+49,90,139,139In,10,9.99,0.04332,fission in the stack
+50,90,140,140Sn,14,13.17,0.07213,fission in the stack
+51,90,141,141Sb,17,16.48,0.1486,fission in the stack
+52,90,142,142Te,21,20.64,0.2121,fission in the stack
+53,90,143,143I,23,22.58,0.2626,fission in the stack
+54,90,144,144Xe,25,24.51,0.5598,fission in the stack
+55,90,145,145Cs,26,25.63,0.8396,fission in the stack
+56,90,146,146Ba,28,27.10,3.102,fission in the stack
+57,90,147,147La,28,27.48,5.808,fission in the stack
+58,90,148,148Ce,29,28.74,81.95,fission in the stack
+59,90,149,149Pr,29,28.97,195.6,fission in the stack
+60,90,150,150Nd,43,42.18,4.234e+26,stock
+61,90,151,151Pm,34,33.41,1.475e+05,decay of by-products
+62,90,152,152Sm,43,42.27,inf,stock
+63,90,153,153Eu,43,42.19,inf,stock
+64,90,154,154Gd,42,41.74,inf,decay of by-products
+65,90,155,155Tb,34,33.39,6.631e+05,decay of by-products
+66,90,156,156Dy,40,39.86,inf,stock
+67,90,157,157Ho,31,30.51,1091,decay of by-products
+68,90,158,158Er,32,31.48,1.189e+04,decay of by-products
+69,90,159,159Tm,31,30.19,790.3,spallation
+70,90,160,160Yb,30,29.71,415.5,spallation
+71,90,161,161Lu,29,28.80,111.1,spallation
+72,90,162,162Hf,29,28.00,56.84,spallation
+73,90,163,163Ta,27,26.78,15.29,spallation
+74,90,164,164W,26,25.55,9.089,spallation
+75,90,165,165Re,24,23.76,2.308,spallation
+76,90,166,166Os,22,21.47,0.3073,spallation
+77,90,167,167Ir,19,18.91,0.04227,spallation
+78,90,168,168Pt,16,15.84,0.002914,spallation
+79,90,169,169Au,13,12.51,0.0002164,spallation
+80,90,170,170Hg,11,10.36,0.0004472,spallation
+47,91,138,138Ag,02,1.73,0.0108,spallation
+48,91,139,139Cd,06,5.49,0.02546,spallation
+49,91,140,140In,08,7.55,0.02023,fission in the stack
+50,91,141,141Sn,11,10.77,0.05336,fission in the stack
+51,91,142,142Sb,15,14.07,0.1154,fission in the stack
+52,91,143,143Te,19,18.25,0.1731,fission in the stack
+53,91,144,144I,21,20.99,0.1356,fission in the stack
+54,91,145,145Xe,24,23.09,0.2712,fission in the stack
+55,91,146,146Cs,25,24.54,0.464,fission in the stack
+56,91,147,147Ba,27,26.02,1.288,fission in the stack
+57,91,148,148La,27,26.54,2.04,fission in the stack
+58,91,149,149Ce,28,27.41,7.127,fission in the stack
+59,91,150,150Pr,28,27.38,8.93,fission in the stack
+60,91,151,151Nd,32,31.27,1077,neutron capture
+61,91,152,152Pm,29,28.78,356.6,fission in the stack
+62,91,153,153Sm,36,35.94,2.404e+05,neutron capture
+63,91,154,154Eu,40,39.16,3.912e+08,neutron capture
+64,91,155,155Gd,39,38.76,inf,neutron capture
+65,91,156,156Tb,33,32.56,6.669e+05,spallation
+66,91,157,157Dy,33,32.38,4.228e+04,decay of by-products
+67,91,158,158Ho,31,30.49,978.1,decay of by-products
+68,91,159,159Er,31,30.95,3116,decay of by-products
+69,91,160,160Tm,31,30.28,813.7,decay of by-products
+70,91,161,161Yb,30,29.79,363.6,spallation
+71,91,162,162Lu,30,29.06,118.6,spallation
+72,91,163,163Hf,29,28.35,57.71,spallation
+73,91,164,164Ta,28,27.31,20.49,spallation
+74,91,165,165W,27,26.06,7.358,spallation
+75,91,166,166Re,25,24.66,3.246,spallation
+76,91,167,167Os,23,22.99,1.21,spallation
+77,91,168,168Ir,21,20.91,0.3318,spallation
+78,91,169,169Pt,18,17.62,0.01008,spallation
+79,91,170,170Au,15,14.19,0.0004184,spallation
+80,91,171,171Hg,12,11.26,0.000101,spallation
+47,92,139,139Ag,02,1.25,0.01575,spallation
+48,92,140,140Cd,05,4.12,0.03976,spallation
+49,92,141,141In,07,6.44,0.0309,spallation
+50,92,142,142Sn,09,8.96,0.0891,spallation
+51,92,143,143Sb,12,11.56,0.06601,fission in the stack
+52,92,144,144Te,16,15.84,0.1342,fission in the stack
+53,92,145,145I,19,18.67,0.1294,fission in the stack
+54,92,146,146Xe,22,21.86,0.2106,fission in the stack
+55,92,147,147Cs,24,23.45,0.3325,fission in the stack
+56,92,148,148Ba,26,25.12,0.8945,fission in the stack
+57,92,149,149La,26,25.92,1.545,fission in the stack
+58,92,150,150Ce,28,27.19,8.728,fission in the stack
+59,92,151,151Pr,28,27.61,27.27,fission in the stack
+60,92,152,152Nd,30,29.04,986.8,fission in the stack
+61,92,153,153Pm,29,28.72,454.4,fission in the stack
+62,92,154,154Sm,43,42.28,inf,stock
+63,92,155,155Eu,38,37.51,2.159e+08,decay of by-products
+64,92,156,156Gd,43,42.58,inf,stock
+65,92,157,157Tb,38,37.31,3.233e+09,decay of by-products
+66,92,158,158Dy,41,40.08,inf,stock
+67,92,159,159Ho,31,30.98,2861,decay of by-products
+68,92,160,160Er,33,32.66,1.484e+05,decay of by-products
+69,92,161,161Tm,31,30.84,2614,decay of by-products
+70,92,162,162Yb,31,30.54,1633,spallation
+71,92,163,163Lu,30,29.69,343.6,spallation
+72,92,164,164Hf,30,29.05,160.1,spallation
+73,92,165,165Ta,29,28.03,44.72,spallation
+74,92,166,166W,28,27.15,27.7,spallation
+75,92,167,167Re,26,25.51,4.905,spallation
+76,92,168,168Os,25,24.20,3.03,spallation
+77,92,169,169Ir,23,22.05,0.5093,spallation
+78,92,170,170Pt,20,19.04,0.0201,spallation
+79,92,171,171Au,15,14.34,3.217e-05,spallation
+80,92,172,172Hg,14,13.19,0.0003333,spallation
+48,93,141,141Cd,03,2.25,0.01889,spallation
+49,93,142,142In,05,4.67,0.01523,spallation
+50,93,143,143Sn,08,7.50,0.03763,spallation
+51,93,144,144Sb,10,9.28,0.0293,spallation
+52,93,145,145Te,14,13.45,0.1082,fission in the stack
+53,93,146,146I,17,16.39,0.1356,fission in the stack
+54,93,147,147Xe,21,20.14,0.127,fission in the stack
+55,93,148,148Cs,23,22.13,0.219,fission in the stack
+56,93,149,149Ba,24,23.87,0.5035,fission in the stack
+57,93,150,150La,25,24.84,0.7271,fission in the stack
+58,93,151,151Ce,27,26.11,2.539,fission in the stack
+59,93,152,152Pr,27,26.48,5.15,fission in the stack
+60,93,153,153Nd,28,27.46,45.59,fission in the stack
+61,93,154,154Pm,28,27.13,232,spallation
+62,93,155,155Sm,33,32.46,1920,neutron capture
+63,93,156,156Eu,33,32.62,1.893e+06,spallation
+64,93,157,157Gd,38,37.19,inf,neutron capture
+65,93,158,158Tb,37,36.63,8.196e+09,spallation
+66,93,159,159Dy,36,35.20,1.8e+07,neutron capture
+67,93,160,160Ho,31,30.90,2216,decay of by-products
+68,93,161,161Er,32,31.74,1.667e+04,decay of by-products
+69,93,162,162Tm,31,30.74,1878,decay of by-products
+70,93,163,163Yb,31,30.38,956.5,decay of by-products
+71,93,164,164Lu,30,29.71,271.8,spallation
+72,93,165,165Hf,30,29.09,109.6,spallation
+73,93,166,166Ta,29,28.38,49.63,spallation
+74,93,167,167W,28,27.57,28.71,spallation
+75,93,168,168Re,27,26.17,6.348,spallation
+76,93,169,169Os,26,25.12,4.992,spallation
+77,93,170,170Ir,24,23.32,1.313,spallation
+78,93,171,171Pt,21,20.54,0.06564,spallation
+79,93,172,172Au,19,18.58,0.0404,spallation
+80,93,173,173Hg,16,15.02,0.001154,spallation
+48,94,142,142Cd,01,0.96,0.02871,spallation
+49,94,143,143In,05,4.17,0.02271,spallation
+50,94,144,144Sn,07,6.67,0.06062,spallation
+51,94,145,145Sb,09,8.73,0.04601,spallation
+52,94,146,146Te,12,11.46,0.1428,fission in the stack
+53,94,147,147I,14,13.91,0.08656,fission in the stack
+54,94,148,148Xe,18,17.83,0.1226,fission in the stack
+55,94,149,149Cs,21,20.73,0.162,fission in the stack
+56,94,150,150Ba,23,22.73,0.3722,fission in the stack
+57,94,151,151La,25,24.02,0.6709,fission in the stack
+58,94,152,152Ce,26,25.40,2.049,fission in the stack
+59,94,153,153Pr,27,26.09,6.175,fission in the stack
+60,94,154,154Nd,28,27.06,37.37,fission in the stack
+61,94,155,155Pm,28,27.00,59.87,fission in the stack
+62,94,156,156Sm,31,30.13,4.882e+04,spallation
+63,94,157,157Eu,32,31.11,7.884e+04,spallation
+64,94,158,158Gd,43,42.64,inf,stock
+65,94,159,159Tb,43,42.29,inf,stock
+66,94,160,160Dy,42,41.51,inf,stock
+67,94,161,161Ho,32,31.68,1.288e+04,decay of by-products
+68,94,162,162Er,41,40.06,inf,stock
+69,94,163,163Tm,32,31.47,9401,decay of by-products
+70,94,164,164Yb,32,31.27,6561,decay of by-products
+71,94,165,165Lu,31,30.33,929.7,spallation
+72,94,166,166Hf,30,29.96,586,spallation
+73,94,167,167Ta,29,28.97,115.1,spallation
+74,94,168,168W,29,28.34,73.43,spallation
+75,94,169,169Re,27,26.91,11.69,spallation
+76,94,170,170Os,27,26.05,10.63,spallation
+77,94,171,171Ir,25,24.59,4.472,spallation
+78,94,172,172Pt,22,21.75,0.1408,spallation
+79,94,173,173Au,20,19.57,0.03679,spallation
+80,94,174,174Hg,17,16.58,0.002885,spallation
+49,95,144,144In,03,2.39,0.01172,spallation
+50,95,145,145Sn,06,5.37,0.02739,spallation
+51,95,146,146Sb,08,7.94,0.02169,spallation
+52,95,147,147Te,10,9.94,0.05648,spallation
+53,95,148,148I,12,11.57,0.04299,fission in the stack
+54,95,149,149Xe,16,15.30,0.07213,fission in the stack
+55,95,150,150Cs,20,19.03,0.1169,fission in the stack
+56,95,151,151Ba,22,21.23,0.2409,fission in the stack
+57,95,152,152La,23,22.81,0.4141,fission in the stack
+58,95,153,153Ce,25,24.31,1.248,fission in the stack
+59,95,154,154Pr,26,25.12,3.318,fission in the stack
+60,95,155,155Nd,27,26.12,12.84,fission in the stack
+61,95,156,156Pm,27,26.38,39.53,fission in the stack
+62,95,157,157Sm,29,28.07,695.1,spallation
+63,95,158,158Eu,30,29.43,3973,spallation
+64,95,159,159Gd,34,33.73,9.597e+04,neutron capture
+65,95,160,160Tb,37,36.58,9.012e+06,neutron capture
+66,95,161,161Dy,43,42.16,inf,stock
+67,95,162,162Ho,30,29.77,1298,spallation
+68,95,163,163Er,32,31.57,6492,decay of by-products
+69,95,164,164Tm,30,29.76,173.1,decay of by-products
+70,95,165,165Yb,31,30.42,857,decay of by-products
+71,95,166,166Lu,30,29.78,229.4,decay of by-products
+72,95,167,167Hf,30,29.55,177.5,spallation
+73,95,168,168Ta,30,29.33,173.1,spallation
+74,95,169,169W,29,28.71,106.8,spallation
+75,95,170,170Re,27,26.38,1.443,spallation
+76,95,171,171Os,27,26.61,11.97,spallation
+77,95,172,172Ir,26,25.38,6.348,spallation
+78,95,173,173Pt,24,23.13,0.5511,spallation
+79,95,174,174Au,22,21.22,0.2005,spallation
+80,95,175,175Hg,19,18.35,0.01472,spallation
+81,95,176,176Tl,17,16.07,0.008945,spallation
+49,96,145,145In,02,1.12,0.01712,spallation
+50,96,146,146Sn,05,5.00,0.04279,spallation
+51,96,147,147Sb,08,7.32,0.03314,spallation
+52,96,148,148Te,10,9.38,0.09424,spallation
+53,96,149,149I,11,10.78,0.06965,spallation
+54,96,150,150Xe,13,12.96,0.05771,fission in the stack
+55,96,151,151Cs,18,17.16,0.08512,fission in the stack
+56,96,152,152Ba,20,19.81,0.2005,fission in the stack
+57,96,153,153La,22,21.67,0.3535,fission in the stack
+58,96,154,154Ce,24,23.37,1.042,fission in the stack
+59,96,155,155Pr,25,24.28,2.121,fission in the stack
+60,96,156,156Nd,26,25.30,7.3,fission in the stack
+61,96,157,157Pm,26,25.53,15.23,fission in the stack
+62,96,158,158Sm,28,27.31,458.8,spallation
+63,96,159,159Eu,29,28.94,1567,spallation
+64,96,160,160Gd,43,42.37,inf,stock
+65,96,161,161Tb,35,34.18,8.661e+05,decay of by-products
+66,96,162,162Dy,43,42.56,inf,stock
+67,96,163,163Ho,39,38.67,2.081e+11,decay of by-products
+68,96,164,164Er,42,41.11,inf,stock
+69,96,165,165Tm,33,32.74,1.561e+05,decay of by-products
+70,96,166,166Yb,33,32.99,2.945e+05,decay of by-products
+71,96,167,167Lu,32,31.11,4458,decay of by-products
+72,96,168,168Hf,31,30.73,2246,decay of by-products
+73,96,169,169Ta,30,29.83,424.2,spallation
+74,96,170,170W,30,29.27,209.5,spallation
+75,96,171,171Re,28,27.83,21.93,spallation
+76,96,172,172Os,28,27.39,27.7,spallation
+77,96,173,173Ir,27,26.23,12.98,spallation
+78,96,174,174Pt,25,24.16,1.244,spallation
+79,96,175,175Au,23,22.19,0.2885,spallation
+80,96,176,176Hg,20,19.59,0.02929,spallation
+81,96,177,177Tl,18,17.61,0.02597,spallation
+82,96,178,178Pb,14,13.51,0.0003607,spallation
+49,97,146,146In,01,0.21,0.009205,spallation
+50,97,147,147Sn,04,3.08,0.02047,spallation
+51,97,148,148Sb,06,5.44,0.01645,spallation
+52,97,149,149Te,09,8.22,0.04024,spallation
+53,97,150,150I,10,9.66,0.03124,spallation
+54,97,151,151Xe,12,11.64,0.08631,spallation
+55,97,152,152Cs,15,14.32,0.02453,fission in the stack
+56,97,153,153Ba,19,18.04,0.163,fission in the stack
+57,97,154,154La,21,20.14,0.2323,fission in the stack
+58,97,155,155Ce,22,21.87,0.4516,fission in the stack
+59,97,156,156Pr,23,22.86,0.6406,fission in the stack
+60,97,157,157Nd,24,23.90,1.659,fission in the stack
+61,97,158,158Pm,25,24.49,6.925,fission in the stack
+62,97,159,159Sm,25,24.96,16.4,fission in the stack
+63,97,160,160Eu,26,25.97,61.46,spallation
+64,97,161,161Gd,31,30.73,315.6,neutron capture
+65,97,162,162Tb,30,29.08,657.9,spallation
+66,97,163,163Dy,43,42.53,inf,stock
+67,97,164,164Ho,31,30.03,2493,spallation
+68,97,165,165Er,34,33.03,5.381e+04,neutron capture
+69,97,166,166Tm,33,32.17,3.999e+04,decay of by-products
+70,97,167,167Yb,31,30.72,1515,decay of by-products
+71,97,168,168Lu,31,30.42,476.1,decay of by-products
+72,97,169,169Hf,30,29.87,280.5,decay of by-products
+73,97,170,170Ta,31,30.09,585.2,spallation
+74,97,171,171W,30,29.41,206,spallation
+75,97,172,172Re,29,28.68,79.35,spallation
+76,97,173,173Os,28,27.78,32.32,spallation
+77,97,174,174Ir,27,26.62,11.4,spallation
+78,97,175,175Pt,26,25.19,3.506,spallation
+79,97,176,176Au,24,23.62,1.515,spallation
+80,97,177,177Hg,22,21.20,0.1688,spallation
+81,97,178,178Tl,20,19.74,0.3679,spallation
+82,97,179,179Pb,16,15.65,0.003895,spallation
+50,98,148,148Sn,02,1.66,0.03115,spallation
+51,98,149,149Sb,05,4.04,0.02455,spallation
+52,98,150,150Te,07,6.87,0.06484,spallation
+53,98,151,151I,10,9.09,0.04906,spallation
+54,98,152,152Xe,12,11.09,0.15,spallation
+55,98,153,153Cs,13,12.84,0.1075,fission in the stack
+56,98,154,154Ba,16,15.42,0.07646,fission in the stack
+57,98,155,155La,19,18.40,0.1457,fission in the stack
+58,98,156,156Ce,21,20.50,0.3361,fission in the stack
+59,98,157,157Pr,22,21.79,0.4429,fission in the stack
+60,98,158,158Nd,23,22.98,1.169,fission in the stack
+61,98,159,159Pm,24,23.49,2.15,fission in the stack
+62,98,160,160Sm,25,24.32,13.85,fission in the stack
+63,98,161,161Eu,26,25.11,37.8,spallation
+64,98,162,162Gd,28,27.63,727.1,spallation
+65,98,163,163Tb,30,29.18,1688,spallation
+66,98,164,164Dy,42,41.61,inf,stock
+67,98,165,165Ho,43,42.54,inf,stock
+68,98,166,166Er,43,42.45,inf,stock
+69,98,167,167Tm,34,33.65,1.153e+06,decay of by-products
+70,98,168,168Yb,40,39.21,inf,stock
+71,98,169,169Lu,33,32.76,1.769e+05,decay of by-products
+72,98,170,170Hf,33,32.40,8.315e+04,decay of by-products
+73,98,171,171Ta,31,30.69,2017,decay of by-products
+74,98,172,172W,30,29.99,571.3,spallation
+75,98,173,173Re,30,29.20,173.1,spallation
+76,98,174,174Os,29,28.36,63.48,spallation
+77,98,175,175Ir,28,27.06,12.98,spallation
+78,98,176,176Pt,27,26.11,9.132,spallation
+79,98,177,177Au,25,24.41,2.165,spallation
+80,98,178,178Hg,23,22.31,0.3845,spallation
+81,98,179,179Tl,21,20.86,0.6305,spallation
+82,98,180,180Pb,17,16.84,0.005915,spallation
+51,99,150,150Sb,03,2.17,0.01275,spallation
+52,99,151,151Te,05,4.97,0.02953,spallation
+53,99,152,152I,08,7.23,0.02331,spallation
+54,99,153,153Xe,10,9.94,0.06005,spallation
+55,99,154,154Cs,12,11.31,0.0456,spallation
+56,99,155,155Ba,14,13.57,0.1347,fission in the stack
+57,99,156,156La,17,16.03,0.1212,fission in the stack
+58,99,157,157Ce,19,18.89,0.2525,fission in the stack
+59,99,158,158Pr,21,20.38,0.2611,fission in the stack
+60,99,159,159Nd,22,21.84,0.7213,fission in the stack
+61,99,160,160Pm,23,22.35,1.046,fission in the stack
+62,99,161,161Sm,24,23.30,6.925,fission in the stack
+63,99,162,162Eu,24,23.73,14.43,spallation
+64,99,163,163Gd,26,25.65,98.1,spallation
+65,99,164,164Tb,27,26.97,259.7,spallation
+66,99,165,165Dy,35,34.97,1.211e+04,neutron capture
+67,99,166,166Ho,36,35.36,1.393e+05,neutron capture
+68,99,167,167Er,43,42.03,inf,stock
+69,99,168,168Tm,34,33.63,1.16e+07,spallation
+70,99,169,169Yb,36,35.11,3.991e+06,neutron capture
+71,99,170,170Lu,33,32.95,2.508e+05,decay of by-products
+72,99,171,171Hf,33,32.31,6.284e+04,decay of by-products
+73,99,172,172Ta,31,30.95,3185,decay of by-products
+74,99,173,173W,31,30.14,657.9,spallation
+75,99,174,174Re,30,29.43,207.7,spallation
+76,99,175,175Os,29,28.85,121.2,spallation
+77,99,176,176Ir,28,27.34,12.55,spallation
+78,99,177,177Pt,27,26.73,14.43,spallation
+79,99,178,178Au,26,25.31,4.905,spallation
+80,99,179,179Hg,24,23.58,1.515,spallation
+81,99,180,180Tl,23,22.05,1.573,spallation
+82,99,181,181Pb,19,18.74,0.05627,spallation
+51,100,151,151Sb,01,0.76,0.01863,spallation
+52,100,152,152Te,04,3.60,0.04618,spallation
+53,100,153,153I,06,5.87,0.03565,spallation
+54,100,154,154Xe,09,8.64,0.1002,spallation
+55,100,155,155Cs,11,10.77,0.07385,spallation
+56,100,156,156Ba,13,12.73,0.2453,spallation
+57,100,157,157La,14,13.60,0.04328,spallation
+58,100,158,158Ce,17,16.37,0.1428,fission in the stack
+59,100,159,159Pr,19,18.95,0.1933,fission in the stack
+60,100,160,160Nd,21,20.69,0.6333,fission in the stack
+61,100,161,161Pm,22,21.68,1.515,fission in the stack
+62,100,162,162Sm,23,22.46,3.895,fission in the stack
+63,100,163,163Eu,24,23.10,11.11,spallation
+64,100,164,164Gd,25,24.82,64.92,spallation
+65,100,165,165Tb,27,26.59,182.6,spallation
+66,100,166,166Dy,31,30.79,4.238e+05,spallation
+67,100,167,167Ho,31,30.24,1.61e+04,spallation
+68,100,168,168Er,43,42.48,inf,stock
+69,100,169,169Tm,43,42.06,inf,stock
+70,100,170,170Yb,42,41.53,inf,stock
+71,100,171,171Lu,34,33.58,1.028e+06,decay of by-products
+72,100,172,172Hf,36,35.47,8.514e+07,decay of by-products
+73,100,173,173Ta,32,31.70,1.631e+04,decay of by-products
+74,100,174,174W,31,30.86,2874,decay of by-products
+75,100,175,175Re,30,29.93,509.8,spallation
+76,100,176,176Os,30,29.43,311.6,spallation
+77,100,177,177Ir,29,28.17,42.99,spallation
+78,100,178,178Pt,28,27.41,29.86,spallation
+79,100,179,179Au,27,26.10,10.24,spallation
+80,100,180,180Hg,25,24.57,3.737,spallation
+81,100,181,181Tl,24,23.19,4.184,spallation
+82,100,182,182Pb,20,19.73,0.07935,spallation
+52,101,153,153Te,02,1.73,0.02223,spallation
+53,101,154,154I,05,4.03,0.0178,spallation
+54,101,155,155Xe,07,6.76,0.04318,spallation
+55,101,156,156Cs,09,8.92,0.03342,spallation
+56,101,157,157Ba,12,11.58,0.09125,spallation
+57,101,158,158La,13,12.84,0.06759,spallation
+58,101,159,159Ce,15,14.79,0.2157,spallation
+59,101,160,160Pr,17,16.81,0.2453,fission in the stack
+60,101,161,161Nd,20,19.01,0.3102,fission in the stack
+61,101,162,162Pm,21,20.48,0.9089,fission in the stack
+62,101,163,163Sm,22,21.39,1.875,fission in the stack
+63,101,164,164Eu,23,22.21,6.002,fission in the stack
+64,101,165,165Gd,24,23.69,16.74,spallation
+65,101,166,166Tb,26,25.27,39.1,spallation
+66,101,167,167Dy,28,27.68,536.7,spallation
+67,101,168,168Ho,29,28.02,258.8,spallation
+68,101,169,169Er,35,34.82,1.171e+06,neutron capture
+69,101,170,170Tm,38,37.23,1.603e+07,neutron capture
+70,101,171,171Yb,43,42.04,inf,stock
+71,101,172,172Lu,34,33.51,8.351e+05,decay of by-products
+72,101,173,173Hf,33,32.65,1.226e+05,decay of by-products
+73,101,174,174Ta,32,31.30,5921,decay of by-products
+74,101,175,175W,31,30.94,3047,decay of by-products
+75,101,176,176Re,30,29.98,458.8,spallation
+76,101,177,177Os,30,29.51,259.7,spallation
+77,101,178,178Ir,28,27.98,17.31,spallation
+78,101,179,179Pt,28,27.72,30.59,spallation
+79,101,180,180Au,27,26.56,11.4,spallation
+80,101,181,181Hg,26,25.23,5.194,spallation
+81,101,182,182Tl,24,23.65,2.741,spallation
+82,101,183,183Pb,22,21.47,0.7718,spallation
+83,101,184,184Bi,18,17.20,0.009522,spallation
+52,102,154,154Te,01,0.36,0.03387,spallation
+53,102,155,155I,03,2.67,0.0266,spallation
+54,102,156,156Xe,06,5.45,0.06962,spallation
+55,102,157,157Cs,08,7.62,0.05251,spallation
+56,102,158,158Ba,11,10.33,0.1585,spallation
+57,102,159,159La,13,12.36,0.1134,spallation
+58,102,160,160Ce,15,14.27,0.4148,spallation
+59,102,161,161Pr,16,15.10,0.1298,spallation
+60,102,162,162Nd,18,17.11,0.4472,fission in the stack
+61,102,163,163Pm,20,19.04,0.3679,fission in the stack
+62,102,164,164Sm,21,20.66,2.063,fission in the stack
+63,102,165,165Eu,22,21.41,3.65,fission in the stack
+64,102,166,166Gd,23,22.64,7.358,spallation
+65,102,167,167Tb,25,24.59,27.27,spallation
+66,102,168,168Dy,28,27.23,753.1,spallation
+67,102,169,169Ho,29,28.13,408.6,spallation
+68,102,170,170Er,43,42.08,inf,stock
+69,102,171,171Tm,37,36.76,8.742e+07,decay of by-products
+70,102,172,172Yb,43,42.26,inf,stock
+71,102,173,173Lu,36,35.39,6.238e+07,decay of by-products
+72,102,174,174Hf,40,39.71,9.106e+22,stock
+73,102,175,175Ta,33,32.29,5.453e+04,decay of by-products
+74,102,176,176W,32,31.61,1.298e+04,decay of by-products
+75,102,177,177Re,31,30.48,1212,decay of by-products
+76,102,178,178Os,30,29.84,432.8,spallation
+77,102,179,179Ir,29,28.97,114,spallation
+78,102,180,180Pt,29,28.39,80.79,spallation
+79,102,181,181Au,28,27.14,19.76,spallation
+80,102,182,182Hg,27,26.17,15.62,spallation
+81,102,183,183Tl,25,24.78,9.955,spallation
+82,102,184,184Pb,23,22.12,0.7069,spallation
+83,102,185,185Bi,18,17.47,0.002885,spallation
+84,102,186,186Po,09,8.03,4.905e-05,spallation
+53,103,156,156I,01,0.85,0.01387,spallation
+54,103,157,157Xe,04,3.59,0.03193,spallation
+55,103,158,158Cs,06,5.80,0.02512,spallation
+56,103,159,159Ba,09,8.46,0.06412,spallation
+57,103,160,160La,11,10.53,0.04856,spallation
+58,103,161,161Ce,14,13.13,0.1416,spallation
+59,103,162,162Pr,15,14.29,0.102,spallation
+60,103,163,163Nd,16,15.60,0.1154,spallation
+61,103,164,164Pm,18,17.41,0.4328,spallation
+62,103,165,165Sm,20,19.53,1.414,fission in the stack
+63,103,166,166Eu,21,20.42,1.789,spallation
+64,103,167,167Gd,22,21.86,6.059,spallation
+65,103,168,168Tb,24,23.36,13.56,spallation
+66,103,169,169Dy,26,25.34,56.27,spallation
+67,103,170,170Ho,27,26.87,238.9,spallation
+68,103,171,171Er,34,33.41,3.904e+04,neutron capture
+69,103,172,172Tm,32,31.67,3.303e+05,spallation
+70,103,173,173Yb,43,42.11,inf,stock
+71,103,174,174Lu,35,34.64,1.507e+08,spallation
+72,103,175,175Hf,36,35.42,8.806e+06,neutron capture
+73,103,176,176Ta,33,32.20,4.202e+04,decay of by-products
+74,103,177,177W,32,31.60,1.146e+04,decay of by-products
+75,103,178,178Re,31,30.51,1143,decay of by-products
+76,103,179,179Os,31,30.05,562.7,spallation
+77,103,180,180Ir,30,29.17,129.8,spallation
+78,103,181,181Pt,29,28.57,75.02,spallation
+79,103,182,182Au,28,27.49,22.36,spallation
+80,103,183,183Hg,27,26.50,13.56,spallation
+81,103,184,184Tl,26,25.42,13.71,spallation
+82,103,185,185Pb,24,23.84,9.089,spallation
+83,103,186,186Bi,20,19.05,0.02135,spallation
+84,103,187,187Po,11,10.74,0.00202,spallation
+54,104,158,158Xe,03,2.27,0.04999,spallation
+55,104,159,159Cs,05,4.48,0.03845,spallation
+56,104,160,160Ba,08,7.20,0.107,spallation
+57,104,161,161La,10,9.27,0.07866,spallation
+58,104,162,162Ce,12,11.94,0.2576,spallation
+59,104,163,163Pr,14,13.87,0.1781,spallation
+60,104,164,164Nd,16,15.75,0.7304,spallation
+61,104,165,165Pm,17,16.69,0.3751,spallation
+62,104,166,166Sm,19,18.29,1.154,spallation
+63,104,167,167Eu,20,19.83,1.919,spallation
+64,104,168,168Gd,22,21.18,4.371,spallation
+65,104,169,169Tb,23,22.50,7.401,spallation
+66,104,170,170Dy,25,24.78,79.2,spallation
+67,104,171,171Ho,27,26.15,76.46,spallation
+68,104,172,172Er,31,30.50,2.56e+05,spallation
+69,104,173,173Tm,31,30.64,4.28e+04,spallation
+70,104,174,174Yb,43,42.39,inf,stock
+71,104,175,175Lu,43,42.11,inf,stock
+72,104,176,176Hf,42,41.41,inf,stock
+73,104,177,177Ta,34,33.07,2.927e+05,decay of by-products
+74,104,178,178W,35,34.00,2.692e+06,decay of by-products
+75,104,179,179Re,31,30.73,1688,decay of by-products
+76,104,180,180Os,31,30.65,1861,spallation
+77,104,181,181Ir,30,29.80,424.2,spallation
+78,104,182,182Pt,30,29.22,231.1,spallation
+79,104,183,183Au,29,28.18,61.75,spallation
+80,104,184,184Hg,28,27.36,44.54,spallation
+81,104,185,185Tl,27,26.18,28.13,spallation
+82,104,186,186Pb,25,24.27,6.954,spallation
+83,104,187,187Bi,21,20.09,0.05338,spallation
+84,104,188,188Po,12,11.00,0.0003895,spallation
+54,105,159,159Xe,01,0.44,0.02418,spallation
+55,105,160,160Cs,03,2.68,0.0193,spallation
+56,105,161,161Ba,06,5.35,0.04648,spallation
+57,105,162,162La,08,7.47,0.03587,spallation
+58,105,163,163Ce,11,10.08,0.09697,spallation
+59,105,164,164Pr,13,12.05,0.07165,spallation
+60,105,165,165Nd,15,14.60,0.2254,spallation
+61,105,166,166Pm,16,15.68,0.1572,spallation
+62,105,167,167Sm,18,17.12,0.2741,spallation
+63,105,168,168Eu,19,18.23,0.2885,spallation
+64,105,169,169Gd,21,20.05,1.082,spallation
+65,105,170,170Tb,22,21.22,1.385,spallation
+66,105,171,171Dy,24,23.01,5.872,spallation
+67,105,172,172Ho,26,25.09,36.07,spallation
+68,105,173,173Er,27,26.95,124.1,spallation
+69,105,174,174Tm,29,28.15,467.4,spallation
+70,105,175,175Yb,36,35.92,5.217e+05,neutron capture
+71,105,176,176Lu,41,40.17,1.685e+18,neutron capture
+72,105,177,177Hf,42,41.84,inf,stock
+73,105,178,178Ta,32,31.71,1.226e+04,decay of by-products
+74,105,179,179W,32,31.11,3207,decay of by-products
+75,105,180,180Re,30,29.88,212.9,decay of by-products
+76,105,181,181Os,32,31.40,9089,decay of by-products
+77,105,182,182Ir,31,30.16,1298,spallation
+78,105,183,183Pt,30,29.74,562.7,spallation
+79,105,184,184Au,29,28.07,29.72,spallation
+80,105,185,185Hg,28,27.85,70.84,spallation
+81,105,186,186Tl,26,25.82,5.049,spallation
+82,105,187,187Pb,26,25.27,21.93,spallation
+83,105,188,188Bi,21,20.88,0.08656,spallation
+84,105,189,189Po,14,13.07,0.005049,spallation
+55,106,161,161Cs,02,1.36,0.02888,spallation
+56,106,162,162Ba,05,4.08,0.07503,spallation
+57,106,163,163La,07,6.68,0.0564,spallation
+58,106,164,164Ce,09,8.96,0.1684,spallation
+59,106,165,165Pr,11,10.86,0.1202,spallation
+60,106,166,166Nd,14,13.47,0.4328,spallation
+61,106,167,167Pm,16,15.31,0.2874,spallation
+62,106,168,168Sm,17,16.75,0.4905,spallation
+63,106,169,169Eu,19,18.03,0.6059,spallation
+64,106,170,170Gd,20,19.10,0.6059,spallation
+65,106,171,171Tb,21,20.82,1.775,spallation
+66,106,172,172Dy,23,22.36,4.905,spallation
+67,106,173,173Ho,24,23.92,10.24,spallation
+68,106,174,174Er,27,26.63,277,spallation
+69,106,175,175Tm,29,28.52,1316,spallation
+70,106,176,176Yb,43,42.02,inf,stock
+71,106,177,177Lu,36,35.01,8.282e+05,neutron capture
+72,106,178,178Hf,43,42.18,inf,stock
+73,106,179,179Ta,36,35.57,8.287e+07,decay of by-products
+74,106,180,180W,40,39.74,7.24e+25,stock
+75,106,181,181Re,33,32.61,1.034e+05,decay of by-products
+76,106,182,182Os,33,32.45,1.134e+05,spallation
+77,106,183,183Ir,32,31.04,5021,spallation
+78,106,184,184Pt,31,30.28,1498,spallation
+79,106,185,185Au,30,29.33,367.9,spallation
+80,106,186,186Hg,29,28.33,119.5,spallation
+81,106,187,187Tl,28,27.34,73.58,spallation
+82,106,188,188Pb,26,25.93,36.21,spallation
+83,106,189,189Bi,23,22.45,0.9926,spallation
+84,106,190,190Po,14,13.71,0.003535,spallation
+85,106,191,191At,13,12.46,0.00303,spallation
+56,107,163,163Ba,05,4.35,0.0346,spallation
+57,107,164,164La,06,5.64,0.02714,spallation
+58,107,165,165Ce,08,7.50,0.06874,spallation
+59,107,166,166Pr,10,9.15,0.05191,spallation
+60,107,167,167Nd,12,11.62,0.1498,spallation
+61,107,168,168Pm,14,13.50,0.1077,spallation
+62,107,169,169Sm,17,16.03,0.3695,spallation
+63,107,170,170Eu,18,17.04,0.2484,spallation
+64,107,171,171Gd,19,18.44,0.4328,spallation
+65,107,172,172Tb,20,19.89,1.096,spallation
+66,107,173,173Dy,22,21.39,2.063,spallation
+67,107,174,174Ho,23,22.80,5.338,spallation
+68,107,175,175Er,26,25.11,103.9,spallation
+69,107,176,176Tm,27,26.31,160.1,spallation
+70,107,177,177Yb,33,32.44,9925,neutron capture
+71,107,178,178Lu,30,29.30,2458,spallation
+72,107,179,179Hf,42,41.88,inf,stock
+73,107,180,180Ta,32,31.17,4.235e+04,spallation
+74,107,181,181W,35,34.96,1.508e+07,decay of by-products
+75,107,182,182Re,34,33.07,3.334e+05,decay of by-products
+76,107,183,183Os,33,32.38,6.752e+04,decay of by-products
+77,107,184,184Ir,32,31.61,1.605e+04,spallation
+78,107,185,185Pt,31,30.99,6137,spallation
+79,107,186,186Au,30,29.87,926.2,spallation
+80,107,187,187Hg,29,28.68,164.5,spallation
+81,107,188,188Tl,28,27.79,102.4,spallation
+82,107,189,189Pb,27,26.52,56.27,spallation
+83,107,190,190Bi,24,23.88,9.089,spallation
+84,107,191,191Po,16,15.37,0.03174,spallation
+85,107,192,192At,15,14.02,0.01659,spallation
+86,107,193,193Rn,12,11.82,0.001659,spallation
+55,108,163,163Cs,03,2.12,0.02216,spallation
+56,108,164,164Ba,04,3.95,0.05426,spallation
+57,108,165,165La,06,5.23,0.04159,spallation
+58,108,166,166Ce,08,7.02,0.1149,spallation
+59,108,167,167Pr,09,8.37,0.08415,spallation
+60,108,168,168Nd,11,10.57,0.2724,spallation
+61,108,169,169Pm,13,12.38,0.1878,spallation
+62,108,170,170Sm,15,14.99,0.7568,spallation
+63,108,171,171Eu,17,16.75,0.4793,spallation
+64,108,172,172Gd,18,17.59,0.2308,spallation
+65,108,173,173Tb,20,19.12,0.5771,spallation
+66,108,174,174Dy,21,20.55,1.443,spallation
+67,108,175,175Ho,23,22.07,2.712,spallation
+68,108,176,176Er,24,23.87,17.31,spallation
+69,108,177,177Tm,26,25.82,137.1,spallation
+70,108,178,178Yb,29,28.49,6406,spallation
+71,108,179,179Lu,31,30.10,2.384e+04,spallation
+72,108,180,180Hf,43,42.25,inf,stock
+73,108,181,181Ta,42,41.83,inf,stock
+74,108,182,182W,43,42.06,inf,stock
+75,108,183,183Re,35,34.61,8.725e+06,decay of by-products
+76,108,184,184Os,39,38.64,5.1e+20,stock
+77,108,185,185Ir,33,32.34,7.479e+04,decay of by-products
+78,108,186,186Pt,32,31.31,1.08e+04,spallation
+79,108,187,187Au,30,29.87,718.5,spallation
+80,108,188,188Hg,30,29.10,281.3,spallation
+81,108,189,189Tl,29,28.34,199.1,spallation
+82,108,190,190Pb,28,27.14,102.4,spallation
+83,108,191,191Bi,25,24.58,17.89,spallation
+84,108,192,192Po,17,16.16,0.04645,spallation
+85,108,193,193At,16,15.22,0.04184,spallation
+86,108,194,194Rn,13,12.50,0.001125,spallation
+55,109,164,164Cs,01,0.17,0.01204,spallation
+56,109,165,165Ba,04,3.05,0.02635,spallation
+57,109,166,166La,05,4.35,0.02096,spallation
+58,109,167,167Ce,07,6.16,0.05018,spallation
+59,109,168,168Pr,08,7.36,0.03861,spallation
+60,109,169,169Nd,10,9.15,0.1035,spallation
+61,109,170,170Pm,11,10.70,0.07629,spallation
+62,109,171,171Sm,14,13.14,0.2372,spallation
+63,109,172,172Eu,15,14.96,0.1652,spallation
+64,109,173,173Gd,18,17.47,0.6278,spallation
+65,109,174,174Tb,19,18.33,0.3462,spallation
+66,109,175,175Dy,20,19.65,0.5627,spallation
+67,109,176,176Ho,22,21.09,1.443,spallation
+68,109,177,177Er,24,23.26,11.54,spallation
+69,109,178,178Tm,25,24.34,14.43,spallation
+70,109,179,179Yb,28,27.03,692.5,spallation
+71,109,180,180Lu,28,27.69,493.4,spallation
+72,109,181,181Hf,37,36.05,5.284e+06,neutron capture
+73,109,182,182Ta,37,36.26,1.43e+07,neutron capture
+74,109,183,183W,42,41.80,inf,stock
+75,109,184,184Re,34,33.64,4.413e+06,spallation
+76,109,185,185Os,36,35.18,1.159e+07,neutron capture
+77,109,186,186Ir,33,32.46,8.642e+04,decay of by-products
+78,109,187,187Pt,32,31.43,1.221e+04,spallation
+79,109,188,188Au,30,30.00,765.2,spallation
+80,109,189,189Hg,30,29.62,657.9,spallation
+81,109,190,190Tl,29,28.63,225.1,spallation
+82,109,191,191Pb,28,27.51,115.1,spallation
+83,109,192,192Bi,26,25.40,49.92,spallation
+84,109,193,193Po,18,17.80,0.5756,spallation
+85,109,194,194At,17,16.87,0.4126,spallation
+86,109,195,195Rn,15,14.21,0.0101,spallation
+56,110,166,166Ba,02,1.57,0.0403,spallation
+57,110,167,167La,05,4.04,0.03141,spallation
+58,110,168,168Ce,06,5.81,0.08114,spallation
+59,110,169,169Pr,07,6.99,0.06079,spallation
+60,110,170,170Nd,09,8.73,0.18,spallation
+61,110,171,171Pm,10,9.93,0.128,spallation
+62,110,172,172Sm,13,12.15,0.4552,spallation
+63,110,173,173Eu,14,13.89,0.3017,spallation
+64,110,174,174Gd,17,16.49,1.389,spallation
+65,110,175,175Tb,19,18.16,0.8312,spallation
+66,110,176,176Dy,20,19.14,0.6348,spallation
+67,110,177,177Ho,21,20.59,1.443,spallation
+68,110,178,178Er,23,22.24,5.771,spallation
+69,110,179,179Tm,25,24.21,25.97,spallation
+70,110,180,180Yb,27,26.09,207.7,spallation
+71,110,181,181Lu,28,27.27,303,spallation
+72,110,182,182Hf,37,36.53,4.052e+14,spallation
+73,110,183,183Ta,33,32.08,6.357e+05,spallation
+74,110,184,184W,43,42.12,inf,stock
+75,110,185,185Re,42,41.76,inf,stock
+76,110,186,186Os,42,41.58,9.106e+22,stock
+77,110,187,187Ir,33,32.31,5.453e+04,decay of by-products
+78,110,188,188Pt,34,33.51,1.266e+06,decay of by-products
+79,110,189,189Au,31,30.59,2484,spallation
+80,110,190,190Hg,31,30.18,1731,spallation
+81,110,191,191Tl,30,29.72,1731,spallation
+82,110,192,192Pb,29,28.22,303,spallation
+83,110,193,193Bi,26,25.99,91.76,spallation
+84,110,194,194Po,19,18.27,0.5655,spallation
+85,110,195,195At,18,17.46,0.4184,spallation
+86,110,196,196Rn,15,14.72,0.006781,spallation
+87,110,197,197Fr,14,13.32,0.003318,spallation
+56,111,167,167Ba,02,1.13,0.02047,spallation
+57,111,168,168La,03,2.59,0.01649,spallation
+58,111,169,169Ce,05,4.92,0.03757,spallation
+59,111,170,170Pr,07,6.13,0.02938,spallation
+60,111,171,171Nd,08,7.80,0.07395,spallation
+61,111,172,172Pm,09,8.91,0.05568,spallation
+62,111,173,173Sm,11,10.69,0.1592,spallation
+63,111,174,174Eu,13,12.20,0.1142,spallation
+64,111,175,175Gd,15,14.62,0.3869,spallation
+65,111,176,176Tb,17,16.35,0.2597,spallation
+66,111,177,177Dy,19,18.85,1.114,spallation
+67,111,178,178Ho,20,19.91,1.082,spallation
+68,111,179,179Er,22,21.61,4.328,spallation
+69,111,180,180Tm,23,22.68,4.328,spallation
+70,111,181,181Yb,26,25.36,86.56,spallation
+71,111,182,182Lu,27,26.62,173.1,spallation
+72,111,183,183Hf,30,29.09,5287,spallation
+73,111,184,184Ta,31,30.71,4.519e+04,spallation
+74,111,185,185W,36,35.31,9.361e+06,neutron capture
+75,111,186,186Re,36,35.44,4.635e+05,neutron capture
+76,111,187,187Os,42,41.54,inf,stock
+77,111,188,188Ir,33,32.95,2.155e+05,decay of by-products
+78,111,189,189Pt,33,32.22,5.646e+04,decay of by-products
+79,111,190,190Au,31,30.83,3705,spallation
+80,111,191,191Hg,31,30.68,4242,spallation
+81,111,192,192Tl,30,29.58,831,spallation
+82,111,193,193Pb,29,28.53,346.2,spallation
+83,111,194,194Bi,27,26.46,137.1,spallation
+84,111,195,195Po,20,19.78,6.694,spallation
+85,111,196,196At,19,18.10,0.5439,spallation
+86,111,197,197Rn,17,16.39,0.07791,spallation
+87,111,198,198Fr,15,14.86,0.02164,spallation
+88,111,199,199Ra,14,13.15,0.4955,spallation
+57,112,169,169La,03,2.06,0.02423,spallation
+58,112,170,170Ce,04,3.96,0.05905,spallation
+59,112,171,171Pr,06,5.77,0.0451,spallation
+60,112,172,172Nd,08,7.49,0.1238,spallation
+61,112,173,173Pm,09,8.58,0.09037,spallation
+62,112,174,174Sm,11,10.28,0.2898,spallation
+63,112,175,175Eu,12,11.42,0.1993,spallation
+64,112,176,176Gd,14,13.67,0.7913,spallation
+65,112,177,177Tb,16,15.34,0.5005,spallation
+66,112,178,178Dy,18,17.94,2.712,spallation
+67,112,179,179Ho,20,19.53,1.513,spallation
+68,112,180,180Er,21,20.86,2.885,spallation
+69,112,181,181Tm,23,22.53,10.1,spallation
+70,112,182,182Yb,25,24.29,43.28,spallation
+71,112,183,183Lu,26,25.98,83.68,spallation
+72,112,184,184Hf,30,29.32,2.14e+04,spallation
+73,112,185,185Ta,30,29.54,4276,spallation
+74,112,186,186W,43,42.08,inf,stock
+75,112,187,187Re,43,42.01,1.894e+18,stock
+76,112,188,188Os,43,42.49,inf,stock
+77,112,189,189Ir,34,33.88,1.645e+06,decay of by-products
+78,112,190,190Pt,40,39.69,2.199e+19,stock
+79,112,191,191Au,32,31.55,1.652e+04,decay of by-products
+80,112,192,192Hg,32,31.55,2.519e+04,spallation
+81,112,193,193Tl,31,30.09,1870,spallation
+82,112,194,194Pb,30,29.18,926.2,spallation
+83,112,195,195Bi,28,27.01,264,spallation
+84,112,196,196Po,21,20.23,8.122,spallation
+85,112,197,197At,19,18.57,0.5601,spallation
+86,112,198,198Rn,18,17.01,0.09291,spallation
+87,112,199,199Fr,16,15.15,0.009522,spallation
+88,112,200,200Ra,15,14.53,1.79,spallation
+57,113,170,170La,01,0.11,0.01319,spallation
+58,113,171,171Ce,03,2.97,0.02876,spallation
+59,113,172,172Pr,05,4.34,0.0228,spallation
+60,113,173,173Nd,07,6.60,0.05433,spallation
+61,113,174,174Pm,08,7.73,0.04167,spallation
+62,113,175,175Sm,10,9.34,0.111,spallation
+63,113,176,176Eu,11,10.37,0.08157,spallation
+64,113,177,177Gd,13,12.14,0.2511,spallation
+65,113,178,178Tb,14,13.62,0.1745,spallation
+66,113,179,179Dy,17,16.04,0.6537,spallation
+67,113,180,180Ho,18,17.70,0.4205,spallation
+68,113,181,181Er,21,20.21,2.085,spallation
+69,113,182,182Tm,22,21.02,1.197,spallation
+70,113,183,183Yb,24,23.73,43.28,spallation
+71,113,184,184Lu,25,24.72,28.85,spallation
+72,113,185,185Hf,28,27.15,303,spallation
+73,113,186,186Ta,29,28.47,908.9,spallation
+74,113,187,187W,35,34.72,1.237e+05,neutron capture
+75,113,188,188Re,35,34.80,8.832e+04,neutron capture
+76,113,189,189Os,43,42.54,inf,stock
+77,113,190,190Ir,34,33.41,1.468e+06,spallation
+78,113,191,191Pt,34,33.56,3.528e+05,neutron capture
+79,113,192,192Au,32,31.80,2.566e+04,decay of by-products
+80,113,193,193Hg,32,31.54,1.974e+04,spallation
+81,113,194,194Tl,31,30.41,2857,spallation
+82,113,195,195Pb,30,29.53,1298,spallation
+83,113,196,196Bi,28,27.46,444.1,spallation
+84,113,197,197Po,22,21.55,77.33,spallation
+85,113,198,198At,21,20.05,6.449,spallation
+86,113,199,199Rn,19,18.46,0.8512,spallation
+87,113,200,200Fr,17,16.59,0.06853,spallation
+88,113,201,201Ra,14,13.49,0.02885,spallation
+58,114,172,172Ce,02,1.48,0.04409,spallation
+59,114,173,173Pr,04,3.85,0.03424,spallation
+60,114,174,174Nd,06,5.69,0.08802,spallation
+61,114,175,175Pm,08,7.41,0.06572,spallation
+62,114,176,176Sm,10,9.08,0.1932,spallation
+63,114,177,177Eu,11,10.08,0.137,spallation
+64,114,178,178Gd,12,11.76,0.4821,spallation
+65,114,179,179Tb,13,12.85,0.3188,spallation
+66,114,180,180Dy,16,15.14,1.444,spallation
+67,114,181,181Ho,17,16.74,0.8632,spallation
+68,114,182,182Er,20,19.39,5.726,spallation
+69,114,183,183Tm,21,20.89,2.923,spallation
+70,114,184,184Yb,23,22.49,10.1,spallation
+71,114,185,185Lu,25,24.16,28.85,spallation
+72,114,186,186Hf,27,26.25,225.1,spallation
+73,114,187,187Ta,28,27.58,199.1,spallation
+74,114,188,188W,34,33.01,8.697e+06,spallation
+75,114,189,189Re,32,31.90,1.262e+05,spallation
+76,114,190,190Os,43,42.76,inf,stock
+77,114,191,191Ir,43,42.54,inf,stock
+78,114,192,192Pt,43,42.49,inf,decay of by-products
+79,114,193,193Au,33,32.43,9.167e+04,decay of by-products
+80,114,194,194Hg,38,37.62,2.035e+10,spallation
+81,114,195,195Tl,31,30.85,6025,spallation
+82,114,196,196Pb,31,30.09,3203,spallation
+83,114,197,197Bi,28,27.93,807.6,spallation
+84,114,198,198Po,23,22.08,152.3,spallation
+85,114,199,199At,21,20.61,10.13,spallation
+86,114,200,200Rn,20,19.15,1.573,spallation
+87,114,201,201Fr,18,17.24,0.0906,spallation
+88,114,202,202Ra,14,13.50,0.005915,spallation
+90,114,204,204Th,14,13.18,1.189,spallation
+59,115,174,174Pr,02,1.91,0.01802,spallation
+60,115,175,175Nd,05,4.71,0.0409,spallation
+61,115,176,176Pm,06,5.99,0.03187,spallation
+62,115,177,177Sm,09,8.20,0.07983,spallation
+63,115,178,178Eu,10,9.24,0.05992,spallation
+64,115,179,179Gd,11,10.81,0.1702,spallation
+65,115,180,180Tb,12,11.76,0.1217,spallation
+66,115,181,181Dy,14,13.54,0.4079,spallation
+67,115,182,182Ho,16,15.01,0.2733,spallation
+68,115,183,183Er,18,17.45,1.153,spallation
+69,115,184,184Tm,20,19.05,0.7048,spallation
+70,115,185,185Yb,22,21.83,7.213,spallation
+71,115,186,186Lu,23,22.99,8.656,spallation
+72,115,187,187Hf,25,24.63,20.2,spallation
+73,115,188,188Ta,26,25.97,28.28,spallation
+74,115,189,189W,29,28.85,1004,spallation
+75,115,190,190Re,29,28.95,259.7,spallation
+76,115,191,191Os,37,36.12,1.868e+06,neutron capture
+77,115,192,192Ir,39,38.45,9.202e+06,neutron capture
+78,115,193,193Pt,38,37.92,2.277e+09,neutron capture
+79,115,194,194Au,33,32.82,1.975e+05,decay of by-products
+80,115,195,195Hg,33,32.14,5.552e+04,spallation
+81,115,196,196Tl,32,31.15,9556,spallation
+82,115,197,197Pb,30,29.59,701.1,spallation
+83,115,198,198Bi,29,28.15,891.6,spallation
+84,115,199,199Po,23,22.79,473.5,spallation
+85,115,200,200At,22,21.72,62.32,spallation
+86,115,201,201Rn,21,20.34,10.1,spallation
+87,115,202,202Fr,19,18.49,0.5367,spallation
+88,115,203,203Ra,16,15.08,0.05194,spallation
+90,115,205,205Th,14,13.71,0.593,spallation
+59,116,175,175Pr,01,0.42,0.02652,spallation
+60,116,176,176Nd,04,3.26,0.06442,spallation
+61,116,177,177Pm,06,5.54,0.04902,spallation
+62,116,178,178Sm,08,7.33,0.1339,spallation
+63,116,179,179Eu,09,8.97,0.09741,spallation
+64,116,180,180Gd,11,10.60,0.3101,spallation
+65,116,181,181Tb,12,11.51,0.2126,spallation
+66,116,182,182Dy,14,13.18,0.8344,spallation
+67,116,183,183Ho,15,14.23,0.5266,spallation
+68,116,184,184Er,17,16.61,2.799,spallation
+69,116,185,185Tm,19,18.17,1.561,spallation
+70,116,186,186Yb,21,20.90,13.41,spallation
+71,116,187,187Lu,23,22.53,10.1,spallation
+72,116,188,188Hf,24,23.65,10.1,spallation
+73,116,189,189Ta,26,25.41,28.85,spallation
+74,116,190,190W,29,28.53,2597,spallation
+75,116,191,191Re,30,29.27,848.3,spallation
+76,116,192,192Os,43,42.96,inf,stock
+77,116,193,193Ir,44,43.09,inf,stock
+78,116,194,194Pt,44,43.19,inf,stock
+79,116,195,195Au,35,34.94,2.319e+07,decay of by-products
+80,116,196,196Hg,40,39.07,inf,stock
+81,116,197,197Tl,32,31.43,1.475e+04,spallation
+82,116,198,198Pb,31,30.97,1.246e+04,spallation
+83,116,199,199Bi,29,28.73,2337,spallation
+84,116,200,200Po,24,23.43,996.3,decay of by-products
+85,116,201,201At,23,22.31,122.9,spallation
+86,116,202,202Rn,21,20.82,13.99,spallation
+87,116,203,203Fr,20,19.09,0.7935,spallation
+88,116,204,204Ra,16,15.94,0.08656,spallation
+89,116,205,205Ac,16,15.02,0.1154,spallation
+90,116,206,206Th,16,15.04,2.196,spallation
+60,117,177,177Nd,02,1.30,0.03144,spallation
+61,117,178,178Pm,04,3.61,0.02485,spallation
+62,117,179,179Sm,07,6.35,0.05898,spallation
+63,117,180,180Eu,08,7.55,0.04509,spallation
+64,117,181,181Gd,10,9.71,0.1195,spallation
+65,117,182,182Tb,11,10.67,0.08753,spallation
+66,117,183,183Dy,13,12.20,0.2675,spallation
+67,117,184,184Ho,14,13.09,0.1854,spallation
+68,117,185,185Er,15,14.92,0.6864,spallation
+69,117,186,186Tm,17,16.39,0.4408,spallation
+70,117,187,187Yb,19,18.87,2.145,spallation
+71,117,188,188Lu,21,20.48,1.443,spallation
+72,117,189,189Hf,22,21.83,0.5771,spallation
+73,117,190,190Ta,25,24.02,7.646,spallation
+74,117,191,191W,26,25.67,20.2,spallation
+75,117,192,192Re,27,26.51,22.22,spallation
+76,117,193,193Os,35,34.42,1.549e+05,neutron capture
+77,117,194,194Ir,37,36.11,1.005e+05,neutron capture
+78,117,195,195Pt,44,43.16,inf,stock
+79,117,196,196Au,33,32.97,7.685e+05,spallation
+80,117,197,197Hg,35,34.07,3.372e+05,neutron capture
+81,117,198,198Tl,32,31.79,2.753e+04,spallation
+82,117,199,199Pb,31,30.88,7791,spallation
+83,117,200,200Bi,29,28.99,3151,spallation
+84,117,201,201Po,24,23.56,1350,spallation
+85,117,202,202At,23,22.88,265.5,decay of by-products
+86,117,203,203Rn,22,21.78,63.77,spallation
+87,117,204,204Fr,20,19.97,2.525,spallation
+88,117,205,205Ra,18,17.06,0.3174,spallation
+89,117,206,206Ac,16,15.14,0.03607,spallation
+90,117,207,207Th,16,15.42,1.006,spallation
+61,118,179,179Pm,03,2.16,0.03739,spallation
+62,118,180,180Sm,05,4.95,0.09579,spallation
+63,118,181,181Eu,08,7.14,0.07125,spallation
+64,118,182,182Gd,09,8.89,0.2084,spallation
+65,118,183,183Tb,11,10.44,0.1473,spallation
+66,118,184,184Dy,13,12.04,0.5141,spallation
+67,118,185,185Ho,13,12.87,0.339,spallation
+68,118,186,186Er,15,14.55,1.515,spallation
+69,118,187,187Tm,16,15.62,0.9042,spallation
+70,118,188,188Yb,19,18.13,5.863,spallation
+71,118,189,189Lu,20,19.63,2.996,spallation
+72,118,190,190Hf,21,20.86,0.8656,spallation
+73,118,191,191Ta,23,22.48,0.6636,spallation
+74,118,192,192W,26,25.50,57.71,spallation
+75,118,193,193Re,28,27.36,259.7,spallation
+76,118,194,194Os,35,34.12,2.732e+08,spallation
+77,118,195,195Ir,31,30.66,1.189e+04,spallation
+78,118,196,196Pt,44,43.06,inf,stock
+79,118,197,197Au,43,42.75,inf,stock
+80,118,198,198Hg,43,42.20,inf,stock
+81,118,199,199Tl,33,32.01,3.854e+04,spallation
+82,118,200,200Pb,33,32.14,1.117e+05,spallation
+83,118,201,201Bi,30,29.58,8916,spallation
+84,118,202,202Po,25,24.47,3861,decay of by-products
+85,118,203,203At,24,23.54,640.6,decay of by-products
+86,118,204,204Rn,23,22.27,107.5,spallation
+87,118,205,205Fr,21,20.66,5.627,spallation
+88,118,206,206Ra,18,17.60,0.3462,spallation
+89,118,207,207Ac,16,15.83,0.04472,spallation
+90,118,208,208Th,14,13.62,0.003462,spallation
+92,118,210,210U,14,13.17,1.434,spallation
+61,119,180,180Pm,01,0.25,0.0197,spallation
+62,119,181,181Sm,03,3.00,0.04461,spallation
+63,119,182,182Eu,06,5.23,0.03465,spallation
+64,119,183,183Gd,08,7.91,0.08645,spallation
+65,119,184,184Tb,10,9.03,0.06468,spallation
+66,119,185,185Dy,12,11.15,0.1827,spallation
+67,119,186,186Ho,13,12.02,0.1302,spallation
+68,119,187,187Er,14,13.53,0.433,spallation
+69,119,188,188Tm,15,14.38,0.2894,spallation
+70,119,189,189Yb,17,16.35,1.205,spallation
+71,119,190,190Lu,18,17.87,0.7357,spallation
+72,119,191,191Hf,21,20.42,4.265,spallation
+73,119,192,192Ta,23,22.05,3.174,spallation
+74,119,193,193W,25,24.89,43.28,spallation
+75,119,194,194Re,26,25.19,7.213,spallation
+76,119,195,195Os,29,28.24,562.7,spallation
+77,119,196,196Ir,28,27.93,75.02,spallation
+78,119,197,197Pt,34,33.89,1.033e+05,neutron capture
+79,119,198,198Au,37,36.24,3.359e+05,neutron capture
+80,119,199,199Hg,42,41.45,inf,stock
+81,119,200,200Tl,33,32.61,1.356e+05,spallation
+82,119,201,201Pb,32,31.87,4.846e+04,spallation
+83,119,202,202Bi,30,29.69,8933,spallation
+84,119,203,203Po,27,26.98,3177,evaporated protons and alphas
+85,119,204,204At,24,23.81,789.4,decay of by-products
+86,119,205,205Rn,23,22.87,245.3,spallation
+87,119,206,206Fr,22,21.58,23.08,spallation
+88,119,207,207Ra,19,18.84,1.991,spallation
+89,119,208,208Ac,17,16.87,0.1399,spallation
+90,119,209,209Th,16,15.64,0.08656,spallation
+92,119,211,211U,14,13.62,0.7007,spallation
+62,120,182,182Sm,02,1.58,0.07046,spallation
+63,120,183,183Eu,04,3.81,0.05341,spallation
+64,120,184,184Gd,07,6.55,0.1454,spallation
+65,120,185,185Tb,09,8.66,0.1054,spallation
+66,120,186,186Dy,11,10.37,0.3336,spallation
+67,120,187,187Ho,12,11.84,0.2279,spallation
+68,120,188,188Er,14,13.43,0.8867,spallation
+69,120,189,189Tm,15,14.20,0.5581,spallation
+70,120,190,190Yb,16,15.96,2.922,spallation
+71,120,191,191Lu,18,17.13,1.628,spallation
+72,120,192,192Hf,20,19.81,13.6,spallation
+73,120,193,193Ta,20,19.96,0.3174,spallation
+74,120,194,194W,24,23.65,28.85,spallation
+75,120,195,195Re,25,24.81,8.656,spallation
+76,120,196,196Os,29,28.39,3021,spallation
+77,120,197,197Ir,29,28.68,502.1,spallation
+78,120,198,198Pt,43,42.51,inf,stock
+79,120,199,199Au,35,34.64,3.913e+05,decay of by-products
+80,120,200,200Hg,43,42.60,inf,stock
+81,120,201,201Tl,34,33.11,3.792e+05,spallation
+82,120,202,202Pb,39,38.23,2.39e+12,spallation
+83,120,203,203Bi,31,30.75,6.108e+04,spallation
+84,120,204,204Po,29,28.26,1.828e+04,evaporated protons and alphas
+85,120,205,205At,25,24.54,2329,decay of by-products
+86,120,206,206Rn,24,23.41,490.8,spallation
+87,120,207,207Fr,22,21.83,21.35,spallation
+88,120,208,208Ra,20,19.18,1.601,spallation
+89,120,209,209Ac,18,17.36,0.1356,spallation
+90,120,210,210Th,16,15.65,0.02308,spallation
+91,120,211,211Pa,14,13.61,0.008656,spallation
+92,120,212,212U,15,14.91,2.654,spallation
+63,121,184,184Eu,02,1.92,0.02712,spallation
+64,121,185,185Gd,05,4.60,0.0642,spallation
+65,121,186,186Tb,07,6.75,0.04891,spallation
+66,121,187,187Dy,10,9.39,0.1291,spallation
+67,121,188,188Ho,11,10.43,0.09428,spallation
+68,121,189,189Er,13,12.54,0.2864,spallation
+69,121,190,190Tm,14,13.35,0.1979,spallation
+70,121,191,191Yb,15,14.86,0.7262,spallation
+71,121,192,192Lu,16,15.70,0.4653,spallation
+72,121,193,193Hf,18,17.85,2.231,spallation
+73,121,194,194Ta,20,19.71,2.885,spallation
+74,121,195,195W,23,22.66,43.28,spallation
+75,121,196,196Re,24,23.29,3.462,spallation
+76,121,197,197Os,27,26.54,134.2,spallation
+77,121,198,198Ir,27,26.40,12.55,spallation
+78,121,199,199Pt,33,32.47,2666,neutron capture
+79,121,200,200Au,31,30.32,4190,spallation
+80,121,201,201Hg,43,42.20,inf,stock
+81,121,202,202Tl,34,33.48,1.534e+06,spallation
+82,121,203,203Pb,33,32.76,2.697e+05,spallation
+83,121,204,204Bi,31,30.97,5.827e+04,evaporated protons and alphas
+84,121,205,205Po,29,28.87,9037,evaporated protons and alphas
+85,121,206,206At,25,24.69,2649,decay of by-products
+86,121,207,207Rn,24,23.81,800.7,spallation
+87,121,208,208Fr,23,22.68,85.26,spallation
+88,121,209,209Ra,21,20.23,6.795,spallation
+89,121,210,210Ac,19,18.40,0.5049,spallation
+90,121,211,211Th,17,16.69,0.06925,spallation
+91,121,212,212Pa,15,14.18,0.008368,spallation
+92,121,213,213U,16,15.22,1.189,spallation
+63,122,185,185Eu,01,0.50,0.0409,spallation
+64,122,186,186Gd,04,3.23,0.1046,spallation
+65,122,187,187Tb,06,5.38,0.07748,spallation
+66,122,188,188Dy,09,8.07,0.2258,spallation
+67,122,189,189Ho,11,10.10,0.159,spallation
+68,122,190,190Er,12,11.80,0.5517,spallation
+69,122,191,191Tm,14,13.23,0.3625,spallation
+70,122,192,192Yb,15,14.82,1.605,spallation
+71,122,193,193Lu,16,15.52,0.9551,spallation
+72,122,194,194Hf,18,17.41,6.085,spallation
+73,122,195,195Ta,19,18.67,3.108,spallation
+74,122,196,196W,22,21.50,36.07,spallation
+75,122,197,197Re,22,21.46,0.5771,spallation
+76,122,198,198Os,26,25.64,180.3,spallation
+77,122,199,199Ir,27,26.02,10.1,spallation
+78,122,200,200Pt,31,30.67,6.544e+04,spallation
+79,122,201,201Au,30,29.95,2251,spallation
+80,122,202,202Hg,43,42.52,inf,stock
+81,122,203,203Tl,43,42.25,inf,stock
+82,122,204,204Pb,43,42.16,inf,stock
+83,122,205,205Bi,33,32.85,1.859e+06,evaporated protons and alphas
+84,122,206,206Po,32,31.59,1.097e+06,evaporated protons and alphas
+85,122,207,207At,26,25.52,9401,decay of by-products
+86,122,208,208Rn,25,24.45,2108,spallation
+87,122,209,209Fr,23,22.84,72.86,spallation
+88,122,210,210Ra,21,20.54,5.771,spallation
+89,122,211,211Ac,19,18.62,0.3073,spallation
+90,122,212,212Th,18,17.02,0.04573,spallation
+91,122,213,213Pa,15,14.83,0.01068,spallation
+92,122,214,214U,17,16.49,5.283,spallation
+64,123,187,187Gd,02,1.31,0.04875,spallation
+65,123,188,188Tb,04,3.49,0.03774,spallation
+66,123,189,189Dy,07,6.13,0.09391,spallation
+67,123,190,190Ho,09,8.20,0.07002,spallation
+68,123,191,191Er,11,10.80,0.197,spallation
+69,123,192,192Tm,12,11.79,0.14,spallation
+70,123,193,193Yb,14,13.92,0.4625,spallation
+71,123,194,194Lu,15,14.66,0.3083,spallation
+72,123,195,195Hf,17,16.18,1.271,spallation
+73,123,196,196Ta,18,17.13,0.7742,spallation
+74,123,197,197W,20,19.04,1.443,spallation
+75,123,198,198Re,21,20.80,1.443,spallation
+76,123,199,199Os,24,23.30,8.656,spallation
+77,123,200,200Ir,26,25.81,62.04,spallation
+78,123,201,201Pt,28,27.92,216.4,spallation
+79,123,202,202Au,28,27.97,40.97,spallation
+80,123,203,203Hg,36,35.94,5.81e+06,neutron capture
+81,123,204,204Tl,38,37.51,1.722e+08,neutron capture
+82,123,205,205Pb,40,39.07,7.74e+14,neutron capture
+83,123,206,206Bi,33,32.67,7.782e+05,evaporated protons and alphas
+84,123,207,207Po,31,30.47,3.012e+04,evaporated protons and alphas
+85,123,208,208At,28,27.92,8466,evaporated protons and alphas
+86,123,209,209Rn,25,24.70,2493,spallation
+87,123,210,210Fr,24,23.63,275.3,spallation
+88,123,211,211Ra,22,21.41,18.18,spallation
+89,123,212,212Ac,20,19.65,1.291,spallation
+90,123,213,213Th,19,18.16,0.2077,spallation
+91,123,214,214Pa,16,15.69,0.02453,spallation
+92,123,215,215U,14,13.66,0.00202,spallation
+65,124,189,189Tb,03,2.11,0.05833,spallation
+66,124,190,190Dy,05,4.79,0.1584,spallation
+67,124,191,191Ho,07,6.86,0.1144,spallation
+68,124,192,192Er,10,9.53,0.3607,spallation
+69,124,193,193Tm,12,11.49,0.2455,spallation
+70,124,194,194Yb,14,13.20,0.9492,spallation
+71,124,195,195Lu,15,14.59,0.5953,spallation
+72,124,196,196Hf,17,16.19,3.083,spallation
+73,124,197,197Ta,17,16.86,1.713,spallation
+74,124,198,198W,20,19.06,14.02,spallation
+75,124,199,199Re,20,19.17,0.3607,spallation
+76,124,200,200Os,23,22.35,10.1,spallation
+77,124,201,201Ir,25,24.51,30.3,spallation
+78,124,202,202Pt,30,29.98,2.285e+05,spallation
+79,124,203,203Au,29,28.07,86.56,spallation
+80,124,204,204Hg,42,41.88,inf,stock
+81,124,205,205Tl,43,42.63,inf,stock
+82,124,206,206Pb,44,43.39,inf,stock
+83,124,207,207Bi,37,36.13,1.421e+09,evaporated protons and alphas
+84,124,208,208Po,35,34.58,1.32e+08,evaporated protons and alphas
+85,124,209,209At,29,28.97,2.815e+04,evaporated protons and alphas
+86,124,210,210Rn,26,25.61,1.246e+04,spallation
+87,124,211,211Fr,24,23.83,268.3,spallation
+88,124,212,212Ra,22,21.78,18.75,spallation
+89,124,213,213Ac,20,19.96,1.065,spallation
+90,124,214,214Th,19,18.40,0.1255,spallation
+91,124,215,215Pa,17,16.08,0.0202,spallation
+92,124,216,216U,15,14.90,0.009955,spallation
+65,125,190,190Tb,01,0.24,0.02964,spallation
+66,125,191,191Dy,03,2.88,0.07005,spallation
+67,125,192,192Ho,05,4.99,0.05318,spallation
+68,125,193,193Er,08,7.59,0.14,spallation
+69,125,194,194Tm,10,9.60,0.1019,spallation
+70,125,195,195Yb,13,12.19,0.3082,spallation
+71,125,196,196Lu,14,13.12,0.2123,spallation
+72,125,197,197Hf,16,15.24,0.7738,spallation
+73,125,198,198Ta,16,15.91,0.4944,spallation
+74,125,199,199W,18,17.51,2.344,spallation
+75,125,200,200Re,19,18.60,1.343,spallation
+76,125,201,201Os,21,20.82,4.328,spallation
+77,125,202,202Ir,24,23.11,15.87,spallation
+78,125,203,203Pt,26,25.06,31.74,spallation
+79,125,204,204Au,27,26.86,55.26,spallation
+80,125,205,205Hg,31,30.18,444.9,neutron capture
+81,125,206,206Tl,31,30.30,363.7,neutron capture
+82,125,207,207Pb,44,43.36,inf,stock
+83,125,208,208Bi,38,37.85,1.676e+13,evaporated protons and alphas
+84,125,209,209Po,37,36.43,5.646e+09,evaporated protons and alphas
+85,125,210,210At,30,29.62,4.207e+04,evaporated protons and alphas
+86,125,211,211Rn,27,26.64,7.583e+04,decay of by-products
+87,125,212,212Fr,25,24.84,1731,spallation
+88,125,213,213Ra,24,23.22,236.3,spallation
+89,125,214,214Ac,22,21.37,11.83,spallation
+90,125,215,215Th,21,20.03,1.948,spallation
+91,125,216,216Pa,18,17.39,0.1515,spallation
+92,125,217,217U,15,14.51,0.001226,spallation
+66,126,192,192Dy,02,1.55,0.1145,spallation
+67,126,193,193Ho,04,3.66,0.08447,spallation
+68,126,194,194Er,07,6.32,0.2457,spallation
+69,126,195,195Tm,09,8.33,0.1723,spallation
+70,126,196,196Yb,11,10.99,0.5956,spallation
+71,126,197,197Lu,13,12.87,0.3898,spallation
+72,126,198,198Hf,15,14.58,1.714,spallation
+73,126,199,199Ta,16,15.89,1.016,spallation
+74,126,200,200W,18,17.54,6.395,spallation
+75,126,201,201Re,19,18.22,3.26,spallation
+76,126,202,202Os,20,19.64,2.885,spallation
+77,126,203,203Ir,22,21.89,10.1,spallation
+78,126,204,204Pt,24,23.74,14.86,spallation
+79,126,205,205Au,26,25.82,46.17,spallation
+80,126,206,206Hg,29,28.49,720.2,spallation
+81,126,207,207Tl,30,29.58,412.9,spallation
+82,126,208,208Pb,44,43.73,inf,stock
+83,126,209,209Bi,43,42.67,9.152e+26,stock
+84,126,210,210Po,35,34.55,1.725e+07,decay of by-products
+85,126,211,211At,31,30.09,3.747e+04,evaporated protons and alphas
+86,126,212,212Rn,26,25.38,2069,decay of by-products
+87,126,213,213Fr,24,23.50,49.25,spallation
+88,126,214,214Ra,22,21.73,3.516,decay of by-products
+89,126,215,215Ac,21,20.04,0.2467,spallation
+90,126,216,216Th,19,18.73,0.03791,spallation
+91,126,217,217Pa,17,16.37,0.005482,spallation
+92,126,218,218U,15,14.62,0.0005107,spallation
+67,127,194,194Ho,02,1.82,0.04118,spallation
+68,127,195,195Er,05,4.43,0.1023,spallation
+69,127,196,196Tm,07,6.48,0.07602,spallation
+70,127,197,197Yb,10,9.05,0.2133,spallation
+71,127,198,198Lu,11,10.99,0.151,spallation
+72,127,199,199Hf,14,13.54,0.4969,spallation
+73,127,200,200Ta,15,14.40,0.3301,spallation
+74,127,201,201W,17,16.53,1.351,spallation
+75,127,202,202Re,18,17.12,0.8207,spallation
+76,127,203,203Os,18,17.61,0.4328,spallation
+77,127,204,204Ir,20,19.16,2.885,spallation
+78,127,205,205Pt,20,19.90,2.885,spallation
+79,127,206,206Au,22,21.93,67.81,spallation
+80,127,207,207Hg,24,23.13,251,spallation
+81,127,208,208Tl,28,27.19,264.3,decay of by-products
+82,127,209,209Pb,31,30.84,1.68e+04,neutron capture
+83,127,210,210Bi,33,32.97,6.247e+05,neutron capture
+84,127,211,211Po,27,26.47,0.7444,evaporated protons and alphas
+85,127,212,212At,26,25.17,0.453,evaporated protons and alphas
+86,127,213,213Rn,21,20.67,0.02813,decay of by-products
+87,127,214,214Fr,20,19.90,0.007949,spallation
+88,127,215,215Ra,19,18.88,0.002408,decay of by-products
+89,127,216,216Ac,18,17.78,0.0006348,spallation
+90,127,217,217Th,18,17.10,0.0003578,spallation
+91,127,218,218Pa,16,15.22,0.0001558,spallation
+92,127,219,219U,15,14.31,8.656e-05,spallation
+67,128,195,195Ho,01,0.49,0.06384,spallation
+68,128,196,196Er,04,3.15,0.1732,spallation
+69,128,197,197Tm,06,5.19,0.1245,spallation
+70,128,198,198Yb,08,7.83,0.392,spallation
+71,128,199,199Lu,10,9.75,0.2657,spallation
+72,128,200,200Hf,13,12.39,1.023,spallation
+73,128,201,201Ta,15,14.20,0.6391,spallation
+74,128,202,202W,16,15.92,3.285,spallation
+75,128,203,203Re,18,17.17,1.819,spallation
+76,128,204,204Os,19,18.86,14.67,spallation
+77,128,205,205Ir,19,18.60,1.443,spallation
+78,128,206,206Pt,20,19.01,0.7213,spallation
+79,128,207,207Au,21,20.51,4.328,spallation
+80,128,208,208Hg,23,22.81,194.8,spallation
+81,128,209,209Tl,27,26.83,187.1,decay of by-products
+82,128,210,210Pb,34,33.61,1.011e+09,decay of by-products
+83,128,211,211Bi,27,26.77,185.2,decay of by-products
+84,128,212,212Po,19,18.65,4.247e-07,decay of by-products
+85,128,213,213At,16,15.90,1.803e-07,decay of by-products
+86,128,214,214Rn,17,16.05,3.737e-07,decay of by-products
+87,128,215,215Fr,16,15.31,1.298e-07,spallation
+88,128,216,216Ra,16,15.21,2.481e-07,decay of by-products
+89,128,217,217Ac,15,14.29,9.955e-08,spallation
+90,128,218,218Th,15,14.17,1.76e-07,spallation
+91,128,219,219Pa,13,12.30,8.079e-08,spallation
+92,128,220,220U,12,11.75,8.656e-08,spallation
+68,129,197,197Er,02,1.29,0.07662,spallation
+69,129,198,198Tm,04,3.36,0.05796,spallation
+70,129,199,199Yb,06,5.93,0.1523,spallation
+71,129,200,200Lu,08,7.89,0.1105,spallation
+72,129,201,201Hf,11,10.44,0.3333,spallation
+73,129,202,202Ta,13,12.30,0.2288,spallation
+74,129,203,203W,15,14.84,0.83,spallation
+75,129,204,204Re,16,15.64,0.5285,spallation
+76,129,205,205Os,18,17.80,2.486,spallation
+77,129,206,206Ir,19,18.33,1.421,spallation
+78,129,207,207Pt,19,18.84,0.8656,spallation
+79,129,208,208Au,22,21.11,28.85,spallation
+80,129,209,209Hg,22,21.27,9.089,spallation
+81,129,210,210Tl,24,23.23,112.5,spallation
+82,129,211,211Pb,28,27.98,3130,decay of by-products
+83,129,212,212Bi,29,28.94,5241,decay of by-products
+84,129,213,213Po,21,20.96,5.345e-06,decay of by-products
+85,129,214,214At,17,16.75,8.05e-07,decay of by-products
+86,129,215,215Rn,18,17.26,3.318e-06,decay of by-products
+87,129,216,216Fr,17,16.41,1.01e-06,decay of by-products
+88,129,217,217Ra,17,16.56,2.813e-06,decay of by-products
+89,129,218,218Ac,16,15.75,1.443e-06,spallation
+90,129,219,219Th,16,15.45,1.476e-06,spallation
+91,129,220,220Pa,14,13.83,1.226e-06,spallation
+92,129,221,221U,14,13.21,9.522e-07,spallation
+68,130,198,198Er,01,0.00,0.1257,spallation
+69,130,199,199Tm,03,2.07,0.09235,spallation
+70,130,200,200Yb,05,4.69,0.2684,spallation
+71,130,201,201Lu,07,6.64,0.1874,spallation
+72,130,202,202Hf,10,9.26,0.6466,spallation
+73,130,203,203Ta,12,11.11,0.4213,spallation
+74,130,204,204W,14,13.75,1.845,spallation
+75,130,205,205Re,16,15.48,1.09,spallation
+76,130,206,206Os,18,17.25,6.799,spallation
+77,130,207,207Ir,19,18.45,3.454,spallation
+78,130,208,208Pt,19,18.16,0.3174,spallation
+79,130,209,209Au,20,19.53,1.443,spallation
+80,130,210,210Hg,23,22.06,92.33,spallation
+81,130,211,211Tl,23,22.81,116.9,spallation
+82,130,212,212Pb,30,29.96,5.519e+04,decay of by-products
+83,130,213,213Bi,30,29.83,3947,decay of by-products
+84,130,214,214Po,21,20.98,0.0002358,decay of by-products
+85,130,215,215At,19,18.79,5.338e-05,decay of by-products
+86,130,216,216Rn,19,18.63,4.184e-05,decay of by-products
+87,130,217,217Fr,19,18.12,3.174e-05,decay of by-products
+88,130,218,218Ra,18,17.98,3.738e-05,decay of by-products
+89,130,219,219Ac,18,17.01,1.356e-05,spallation
+90,130,220,220Th,17,16.79,1.472e-05,spallation
+91,130,221,221Pa,16,15.01,8.512e-06,spallation
+92,130,222,222U,15,14.46,6.781e-06,spallation
+69,131,200,200Tm,01,0.25,0.04503,spallation
+70,131,201,201Yb,03,2.81,0.1118,spallation
+71,131,202,202Lu,05,4.81,0.08276,spallation
+72,131,203,203Hf,08,7.34,0.2319,spallation
+73,131,204,204Ta,10,9.24,0.1636,spallation
+74,131,205,205W,12,11.76,0.5368,spallation
+75,131,206,206Re,14,13.56,0.3553,spallation
+76,131,207,207Os,17,16.11,1.447,spallation
+77,131,208,208Ir,17,16.86,0.8761,spallation
+78,131,209,209Pt,20,19.10,4.887,spallation
+79,131,210,210Au,21,20.30,14.43,spallation
+80,131,211,211Hg,22,21.42,38.09,spallation
+81,131,212,212Tl,23,22.21,44.72,spallation
+82,131,213,213Pb,25,24.97,882.9,decay of by-products
+83,131,214,214Bi,28,27.73,1723,decay of by-products
+84,131,215,215Po,22,21.89,0.002569,decay of by-products
+85,131,216,216At,20,19.37,0.0004328,decay of by-products
+86,131,217,217Rn,21,20.20,0.0008555,decay of by-products
+87,131,218,218Fr,21,20.13,0.00202,decay of by-products
+88,131,219,219Ra,21,20.80,0.01298,decay of by-products
+89,131,220,220Ac,21,20.73,0.03803,spallation
+90,131,221,221Th,20,19.35,0.002525,spallation
+91,131,222,222Pa,19,18.14,0.005482,spallation
+92,131,223,223U,16,15.98,9.378e-05,spallation
+70,132,202,202Yb,02,1.55,0.19,spallation
+71,132,203,203Lu,04,3.54,0.136,spallation
+72,132,204,204Hf,07,6.13,0.428,spallation
+73,132,205,205Ta,09,8.02,0.2888,spallation
+74,132,206,206W,11,10.63,1.11,spallation
+75,132,207,207Re,13,12.42,0.6902,spallation
+76,132,208,208Os,16,15.08,3.534,spallation
+77,132,209,209Ir,17,16.74,1.948,spallation
+78,132,210,210Pt,19,18.61,15.56,spallation
+79,132,211,211Au,20,19.77,7.063,spallation
+80,132,212,212Hg,22,21.28,43.28,spallation
+81,132,213,213Tl,22,21.91,34.34,spallation
+82,132,214,214Pb,28,27.86,2342,decay of by-products
+83,132,215,215Bi,25,24.80,659.6,decay of by-products
+84,132,216,216Po,25,24.53,0.2077,decay of by-products
+85,132,217,217At,25,24.91,0.04703,decay of by-products
+86,132,218,218Rn,23,22.66,0.04869,decay of by-products
+87,132,219,219Fr,22,21.56,0.03246,decay of by-products
+88,132,220,220Ra,22,21.39,0.02611,decay of by-products
+89,132,221,221Ac,22,21.30,0.07502,spallation
+90,132,222,222Th,20,19.78,0.003232,spallation
+91,132,223,223Pa,19,18.59,0.007646,spallation
+92,132,224,224U,18,17.13,0.0005713,spallation
+71,133,204,204Lu,02,1.72,0.06331,spallation
+72,133,205,205Hf,05,4.25,0.1663,spallation
+73,133,206,206Ta,07,6.18,0.1202,spallation
+74,133,207,207W,09,8.70,0.3621,spallation
+75,133,208,208Re,11,10.54,0.2475,spallation
+76,133,209,209Os,14,13.06,0.8961,spallation
+77,133,210,210Ir,15,14.80,0.5683,spallation
+78,133,211,211Pt,18,17.38,2.661,spallation
+79,133,212,212Au,19,18.10,1.515,spallation
+80,133,213,213Hg,21,20.77,21.64,spallation
+81,133,214,214Tl,22,21.36,15.87,spallation
+82,133,215,215Pb,24,23.31,204.9,decay of by-products
+83,133,216,216Bi,24,23.48,191.3,decay of by-products
+84,133,217,217Po,23,22.36,2.207,decay of by-products
+85,133,218,218At,23,22.05,1.847,spallation
+86,133,219,219Rn,26,25.24,5.713,decay of by-products
+87,133,220,220Fr,25,24.30,39.53,spallation
+88,133,221,221Ra,25,24.77,36.07,decay of by-products
+89,133,222,222Ac,24,23.53,7.213,spallation
+90,133,223,223Th,23,22.51,0.8656,spallation
+91,133,224,224Pa,22,21.08,1.218,spallation
+92,133,225,225U,20,19.67,0.08945,spallation
+71,134,205,205Lu,01,0.43,0.1012,spallation
+72,134,206,206Hf,04,3.02,0.2944,spallation
+73,134,207,207Ta,05,4.95,0.2046,spallation
+74,134,208,208W,08,7.53,0.7058,spallation
+75,134,209,209Re,10,9.37,0.4576,spallation
+76,134,210,210Os,12,11.99,2.001,spallation
+77,134,211,211Ir,14,13.71,1.176,spallation
+78,134,212,212Pt,17,16.43,7.31,spallation
+79,134,213,213Au,19,18.02,3.694,spallation
+80,134,214,214Hg,20,19.50,11.54,spallation
+81,134,215,215Tl,22,21.12,13.99,spallation
+82,134,216,216Pb,23,22.31,143.7,spallation
+83,134,217,217Bi,24,23.01,142.1,spallation
+84,134,218,218Po,27,26.92,268.1,decay of by-products
+85,134,219,219At,24,23.83,80.79,spallation
+86,134,220,220Rn,28,27.12,80.21,decay of by-products
+87,134,221,221Fr,29,28.86,415.6,decay of by-products
+88,134,222,222Ra,26,25.66,48.47,decay of by-products
+89,134,223,223Ac,26,25.19,181.8,spallation
+90,134,224,224Th,24,23.04,1.5,spallation
+91,134,225,225Pa,22,21.67,2.467,spallation
+92,134,226,226U,21,20.64,0.3881,spallation
+72,135,207,207Hf,02,1.16,0.1225,spallation
+73,135,208,208Ta,04,3.12,0.09034,spallation
+74,135,209,209W,06,5.64,0.2531,spallation
+75,135,210,210Re,08,7.52,0.1778,spallation
+76,135,211,211Os,11,10.03,0.583,spallation
+77,135,212,212Ir,12,11.82,0.3842,spallation
+78,135,213,213Pt,15,14.37,1.562,spallation
+79,135,214,214Au,17,16.06,0.9414,spallation
+80,135,215,215Hg,18,17.89,0.8656,spallation
+81,135,216,216Tl,20,19.89,8.512,spallation
+82,135,217,217Pb,22,21.56,28.71,spallation
+83,135,218,218Bi,23,22.46,47.61,spallation
+84,135,219,219Po,25,24.38,891.6,spallation
+85,135,220,220At,25,24.51,321.1,spallation
+86,135,221,221Rn,26,25.91,2225,spallation
+87,135,222,222Fr,26,25.90,1229,spallation
+88,135,223,223Ra,31,30.63,1.425e+06,decay of by-products
+89,135,224,224Ac,28,27.31,1.444e+04,spallation
+90,135,225,225Th,27,26.01,757.4,spallation
+91,135,226,226Pa,24,23.74,155.8,spallation
+92,135,227,227U,24,23.35,95.22,spallation
+73,136,209,209Ta,02,1.87,0.149,spallation
+74,136,210,210W,05,4.45,0.4694,spallation
+75,136,211,211Re,07,6.33,0.3152,spallation
+76,136,212,212Os,09,8.93,1.212,spallation
+77,136,213,213Ir,11,10.71,0.7496,spallation
+78,136,214,214Pt,14,13.37,3.835,spallation
+79,136,215,215Au,16,15.03,2.102,spallation
+80,136,216,216Hg,18,17.07,2.885,spallation
+81,136,217,217Tl,19,18.93,2.885,spallation
+82,136,218,218Pb,21,20.68,21.35,spallation
+83,136,219,219Bi,22,21.88,12.55,spallation
+84,136,220,220Po,23,22.55,14.43,spallation
+85,136,221,221At,25,24.38,199.1,spallation
+86,136,222,222Rn,31,30.17,4.763e+05,decay of by-products
+87,136,223,223Fr,27,26.51,1904,spallation
+88,136,224,224Ra,31,30.87,4.527e+05,decay of by-products
+89,136,225,225Ac,33,32.33,1.236e+06,decay of by-products
+90,136,226,226Th,28,27.34,2657,decay of by-products
+91,136,227,227Pa,26,25.33,3315,spallation
+92,136,228,228U,25,24.58,787.7,spallation
+73,137,210,210Ta,01,0.07,0.06931,spallation
+74,137,211,211W,03,2.58,0.1822,spallation
+75,137,212,212Re,05,4.50,0.1311,spallation
+76,137,213,213Os,08,7.02,0.3952,spallation
+77,137,214,214Ir,09,8.86,0.269,spallation
+78,137,215,215Pt,12,11.39,0.9733,spallation
+79,137,216,216Au,14,13.13,0.6144,spallation
+80,137,217,217Hg,16,15.72,2.871,spallation
+81,137,218,218Tl,18,17.30,1.443,spallation
+82,137,219,219Pb,20,19.61,4.328,spallation
+83,137,220,220Bi,22,21.09,13.71,spallation
+84,137,221,221Po,24,23.72,190.4,spallation
+85,137,222,222At,24,23.95,77.91,spallation
+86,137,223,223Rn,27,26.04,2103,spallation
+87,137,224,224Fr,26,25.68,288.2,spallation
+88,137,225,225Ra,33,32.50,1.847e+06,decay of by-products
+89,137,226,226Ac,29,28.81,1.525e+05,spallation
+90,137,227,227Th,31,30.81,2.33e+06,decay of by-products
+91,137,228,228Pa,28,27.13,1.143e+05,spallation
+92,137,229,229U,26,25.68,5003,spallation
+74,138,212,212W,02,1.38,0.3241,spallation
+75,138,213,213Re,04,3.30,0.2241,spallation
+76,138,214,214Os,06,5.89,0.7745,spallation
+77,138,215,215Ir,08,7.72,0.4995,spallation
+78,138,216,216Pt,11,10.36,2.187,spallation
+79,138,217,217Au,13,12.09,1.278,spallation
+80,138,218,218Hg,15,14.82,7.942,spallation
+81,138,219,219Tl,17,16.43,3.988,spallation
+82,138,220,220Pb,18,17.86,1.443,spallation
+83,138,221,221Bi,20,19.99,2.885,spallation
+84,138,222,222Po,24,23.36,787.7,spallation
+85,138,223,223At,24,23.98,72.13,spallation
+86,138,224,224Rn,27,26.67,9262,spallation
+87,138,225,225Fr,26,25.83,341.9,spallation
+88,138,226,226Ra,36,35.35,7.285e+10,uranium and thorium series
+89,138,227,227Ac,34,33.36,9.913e+08,decay of by-products
+90,138,228,228Th,34,33.14,8.708e+07,decay of by-products
+91,138,229,229Pa,30,29.21,1.932e+05,evaporated protons and alphas
+92,138,230,230U,30,29.73,2.522e+06,decay of by-products
+75,139,214,214Re,02,1.50,0.09887,spallation
+76,139,215,215Os,05,4.02,0.2773,spallation
+77,139,216,216Ir,06,5.91,0.194,spallation
+78,139,217,217Pt,09,8.44,0.6365,spallation
+79,139,218,218Au,11,10.25,0.4175,spallation
+80,139,219,219Hg,13,12.81,1.698,spallation
+81,139,220,220Tl,15,14.52,1.018,spallation
+82,139,221,221Pb,18,17.16,5.643,spallation
+83,139,222,222Bi,19,18.90,4.328,spallation
+84,139,223,223Po,21,20.65,8.656,spallation
+85,139,224,224At,24,23.37,216.4,spallation
+86,139,225,225Rn,26,25.25,403.4,spallation
+87,139,226,226Fr,26,25.01,69.97,spallation
+88,139,227,227Ra,28,27.27,3653,spallation
+89,139,228,228Ac,29,28.96,3.194e+04,uranium and thorium series
+90,139,229,229Th,38,37.79,3.604e+11,decay of by-products
+91,139,230,230Pa,31,30.73,2.169e+06,evaporated protons and alphas
+92,139,231,231U,30,29.17,5.235e+05,evaporated protons and alphas
+93,139,232,232Np,25,24.31,1272,evaporated protons and alphas
+75,140,215,215Re,01,0.28,0.1638,spallation
+76,140,216,216Os,03,2.87,0.5171,spallation
+77,140,217,217Ir,05,4.76,0.3454,spallation
+78,140,218,218Pt,08,7.38,1.332,spallation
+79,140,219,219Au,10,9.18,0.8186,spallation
+80,140,220,220Hg,12,11.88,4.198,spallation
+81,140,221,221Tl,14,13.56,2.286,spallation
+82,140,222,222Pb,17,16.38,18.22,spallation
+83,140,223,223Bi,18,17.15,1.443,spallation
+84,140,224,224Po,22,21.00,259.7,spallation
+85,140,225,225At,22,21.01,4.328,spallation
+86,140,226,226Rn,25,24.40,640.6,spallation
+87,140,227,227Fr,26,25.46,213.8,spallation
+88,140,228,228Ra,33,32.74,2.618e+08,uranium and thorium series
+89,140,229,229Ac,29,28.70,5427,evaporated protons and alphas
+90,140,230,230Th,38,37.02,3.433e+12,decay of by-products
+91,140,231,231Pa,37,36.21,1.487e+12,decay of by-products
+92,140,232,232U,35,34.58,3.137e+09,decay of by-products
+93,140,233,233Np,26,25.18,3134,evaporated protons and alphas
+94,140,234,234Pu,26,25.34,4.57e+04,evaporated protons and alphas
+76,141,217,217Os,02,1.04,0.2003,spallation
+77,141,218,218Ir,03,2.98,0.1435,spallation
+78,141,219,219Pt,06,5.52,0.4333,spallation
+79,141,220,220Au,08,7.39,0.2935,spallation
+80,141,221,221Hg,10,9.95,1.063,spallation
+81,141,222,222Tl,12,11.72,0.6679,spallation
+82,141,223,223Pb,15,14.33,3.124,spallation
+83,141,224,224Bi,16,15.89,1.443,spallation
+84,141,225,225Po,19,18.63,14.43,spallation
+85,141,226,226At,23,22.06,605.9,spallation
+86,141,227,227Rn,23,22.49,29.14,spallation
+87,141,228,228Fr,24,23.87,54.82,spallation
+88,141,229,229Ra,27,26.10,346.2,spallation
+89,141,230,230Ac,27,26.17,176,spallation
+90,141,231,231Th,31,30.13,1.325e+05,evaporated protons and alphas
+91,141,232,232Pa,31,30.27,1.645e+05,evaporated protons and alphas
+92,141,233,233U,40,39.74,7.248e+12,decay of by-products
+93,141,234,234Np,28,27.96,5.485e+05,evaporated protons and alphas
+94,141,235,235Pu,25,24.55,2190,evaporated protons and alphas
+95,141,236,236Am,19,18.64,311.6,stray fusion
+77,142,219,219Ir,02,1.83,0.2464,spallation
+78,142,220,220Pt,05,4.45,0.8543,spallation
+79,142,221,221Au,07,6.31,0.5478,spallation
+80,142,222,222Hg,09,8.98,2.407,spallation
+81,142,223,223Tl,11,10.74,1.397,spallation
+82,142,224,224Pb,14,13.49,8.717,spallation
+83,142,225,225Bi,16,15.11,4.343,spallation
+84,142,226,226Po,19,18.29,86.56,spallation
+85,142,227,227At,20,19.04,7.213,spallation
+86,142,228,228Rn,22,21.93,93.78,spallation
+87,142,229,229Fr,24,23.53,72.42,spallation
+88,142,230,230Ra,27,26.54,8050,spallation
+89,142,231,231Ac,27,26.74,649.2,spallation
+90,142,232,232Th,43,42.04,6.374e+17,stock
+91,142,233,233Pa,36,35.40,3.362e+06,decay of by-products
+92,142,234,234U,39,38.37,1.118e+13,decay of by-products
+93,142,235,235Np,32,31.07,4.937e+07,evaporated protons and alphas
+94,142,236,236Pu,30,29.90,1.301e+08,evaporated protons and alphas
+95,142,237,237Am,21,20.77,6371,stray fusion
+96,142,238,238Cm,19,18.90,1.143e+04,stray fusion
+78,143,221,221Pt,03,2.51,0.305,spallation
+79,143,222,222Au,05,4.43,0.2123,spallation
+80,143,223,223Hg,07,6.99,0.6984,spallation
+81,143,224,224Tl,09,8.81,0.4557,spallation
+82,143,225,225Pb,12,11.40,1.857,spallation
+83,143,226,226Bi,14,13.12,1.107,spallation
+84,143,227,227Po,16,15.44,2.885,spallation
+85,143,228,228At,19,18.78,86.56,spallation
+86,143,229,229Rn,20,19.89,17.17,spallation
+87,143,230,230Fr,22,21.84,27.56,spallation
+88,143,231,231Ra,25,24.27,150,spallation
+89,143,232,232Ac,25,24.82,171.4,spallation
+90,143,233,233Th,33,32.15,1890,neutron capture
+91,143,234,234Pa,27,26.45,157,uranium and thorium series
+92,143,235,235U,40,39.08,3.205e+16,stock
+93,143,236,236Np,35,34.81,6.966e+12,evaporated protons and alphas
+94,143,237,237Pu,30,29.67,5.689e+06,evaporated protons and alphas
+95,143,238,238Am,22,21.71,8483,stray fusion
+96,143,239,239Cm,20,19.83,1.298e+04,stray fusion
+97,143,240,240Bk,17,16.05,415.5,stray fusion
+78,144,222,222Pt,02,1.40,0.5723,spallation
+79,144,223,223Au,04,3.32,0.38,spallation
+80,144,224,224Hg,06,5.97,1.472,spallation
+81,144,225,225Tl,08,7.80,0.8989,spallation
+82,144,226,226Pb,11,10.51,4.634,spallation
+83,144,227,227Bi,13,12.21,2.504,spallation
+84,144,228,228Po,16,15.04,20.08,spallation
+85,144,229,229At,16,15.77,1.443,spallation
+86,144,230,230Rn,19,18.98,34.62,spallation
+87,144,231,231Fr,21,20.62,25.39,spallation
+88,144,232,232Ra,24,23.46,346.2,spallation
+89,144,233,233Ac,25,24.87,206.3,spallation
+90,144,234,234Th,31,30.66,3.005e+06,uranium and thorium series
+91,144,235,235Pa,28,27.72,2112,evaporated protons and alphas
+92,144,236,236U,39,38.21,1.066e+15,neutron capture
+93,144,237,237Np,38,37.26,9.762e+13,decay of by-products
+94,144,238,238Pu,36,35.29,3.993e+09,decay of by-products
+95,144,239,239Am,24,23.14,6.181e+04,stray fusion
+96,144,240,240Cm,23,22.97,3.789e+06,stray fusion
+97,144,241,241Bk,17,16.96,398.2,stray fusion
+79,145,224,224Au,02,1.58,0.1575,spallation
+80,145,225,225Hg,05,4.15,0.477,spallation
+81,145,226,226Tl,07,6.04,0.3214,spallation
+82,145,227,227Pb,09,8.62,1.169,spallation
+83,145,228,228Bi,11,10.40,0.7297,spallation
+84,145,229,229Po,14,13.02,3.426,spallation
+85,145,230,230At,15,14.67,1.917,spallation
+86,145,231,231Rn,17,16.70,2.885,spallation
+87,145,232,232Fr,19,18.93,7.935,spallation
+88,145,233,233Ra,22,21.39,43.28,spallation
+89,145,234,234Ac,24,23.22,64.92,spallation
+90,145,235,235Th,26,25.76,623.2,spallation
+91,145,236,236Pa,27,26.20,787.7,spallation
+92,145,237,237U,31,30.95,8.416e+05,decay of by-products
+93,145,238,238Np,31,30.93,2.616e+05,decay of by-products
+94,145,239,239Pu,39,38.64,1.098e+12,decay of by-products
+95,145,240,240Am,25,24.06,2.638e+05,stray fusion
+96,145,241,241Cm,24,23.48,4.088e+06,stray fusion
+97,145,242,242Bk,18,17.83,605.9,stray fusion
+98,145,243,243Cf,17,16.00,934.9,stray fusion
+79,146,225,225Au,01,0.47,0.2718,spallation
+80,146,226,226Hg,04,3.12,0.9473,spallation
+81,146,227,227Tl,06,5.00,0.6035,spallation
+82,146,228,228Pb,08,7.69,2.668,spallation
+83,146,229,229Bi,10,9.46,1.537,spallation
+84,146,230,230Po,13,12.23,9.664,spallation
+85,146,231,231At,14,13.84,4.769,spallation
+86,146,232,232Rn,17,16.76,53.37,spallation
+87,146,233,233Fr,17,16.96,1.298,spallation
+88,146,234,234Ra,21,20.23,43.28,spallation
+89,146,235,235Ac,23,22.21,89.45,spallation
+90,146,236,236Th,26,25.35,3229,spallation
+91,146,237,237Pa,27,26.18,753.1,spallation
+92,146,238,238U,42,41.46,2.032e+17,stock
+93,146,239,239Np,34,33.33,2.937e+05,decay of by-products
+94,146,240,240Pu,38,37.90,2.987e+11,decay of by-products
+95,146,241,241Am,37,36.59,1.97e+10,decay of by-products
+96,146,242,242Cm,33,32.55,2.029e+07,decay of by-products
+97,146,243,243Bk,20,19.93,2.389e+04,stray fusion
+98,146,244,244Cf,18,17.04,1688,stray fusion
+99,146,245,245Es,14,13.72,96.08,stray fusion
+92,147,239,239U,32,31.17,2030,neutron capture
+93,147,240,240Np,09,8.43,5358,decay of by-products
+94,147,241,241Pu,36,35.15,6.524e+08,decay of by-products
+95,147,242,242Am,31,30.25,8.32e+04,decay of by-products
+96,147,243,243Cm,29,28.85,1.325e+09,decay of by-products
+97,147,244,244Bk,21,20.27,2.607e+04,stray fusion
+98,147,245,245Cf,18,17.92,3895,stray fusion
+99,147,246,246Es,16,15.33,649.2,stray fusion
+100,147,247,247Fm,13,12.22,44.72,stray fusion
+92,148,240,240U,10,9.57,7.323e+04,decay of by-products
+94,148,242,242Pu,36,35.59,1.707e+13,decay of by-products
+95,148,243,243Am,34,33.73,3.347e+11,decay of by-products
+96,148,244,244Cm,31,30.50,8.246e+08,decay of by-products
+97,148,245,245Bk,22,21.73,6.17e+05,stray fusion
+98,148,246,246Cf,20,19.95,1.854e+05,stray fusion
+99,148,247,247Es,16,15.63,393.9,stray fusion
+100,148,248,248Fm,14,13.00,49.77,stray fusion
+101,148,249,249Md,11,10.96,36.93,stray fusion
+94,149,243,243Pu,28,27.24,2.574e+04,decay of by-products
+95,149,244,244Am,27,26.30,5.199e+04,decay of by-products
+96,149,245,245Cm,29,28.22,3.756e+11,decay of by-products
+97,149,246,246Bk,22,21.10,2.244e+05,stray fusion
+98,149,247,247Cf,20,19.00,1.615e+04,stray fusion
+99,149,248,248Es,17,16.70,2077,stray fusion
+100,149,249,249Fm,14,14.00,138.5,stray fusion
+101,149,250,250Md,13,12.06,77.91,stray fusion
+102,149,251,251No,09,8.23,1.154,stray fusion
+94,150,244,244Pu,21,20.27,3.702e+15,decay of by-products
+95,150,245,245Am,12,11.17,1.065e+04,decay of by-products
+96,150,246,246Cm,28,27.71,2.143e+11,decay of by-products
+97,150,247,247Bk,27,26.10,6.283e+10,stray fusion
+98,150,248,248Cf,23,22.29,4.157e+07,stray fusion
+99,150,249,249Es,18,17.47,8847,stray fusion
+100,150,250,250Fm,16,15.66,2683,stray fusion
+101,150,251,251Md,14,13.26,364.4,stray fusion
+102,150,252,252No,10,9.56,3.559,stray fusion
+103,150,253,253Lr,07,6.85,0.9118,stray fusion
+95,151,246,246Am,04,3.14,3376,decay of by-products
+96,151,247,247Cm,25,24.82,7.103e+14,decay of by-products
+97,151,248,248Bk,24,23.05,4.098e+08,stray fusion
+98,151,249,249Cf,25,24.51,1.598e+10,stray fusion
+99,151,250,250Es,19,18.07,4.467e+04,stray fusion
+100,151,251,251Fm,17,16.82,2.753e+04,stray fusion
+101,151,252,252Md,14,13.34,199.1,stray fusion
+102,151,253,253No,12,11.71,135.9,stray fusion
+103,151,254,254Lr,10,9.02,17.31,stray fusion
+104,151,255,255Rf,07,6.03,2.352,stray fusion
+94,152,246,246Pu,06,5.74,1.351e+06,decay of by-products
+96,152,248,248Cm,23,22.53,1.584e+13,decay of by-products
+97,152,249,249Bk,20,19.60,4.079e+07,decay of by-products
+98,152,250,250Cf,23,22.49,5.956e+08,decay of by-products
+99,152,251,251Es,19,18.35,1.714e+05,stray fusion
+100,152,252,252Fm,18,17.45,1.319e+05,stray fusion
+101,152,253,253Md,15,14.22,1039,stray fusion
+102,152,254,254No,12,11.82,73.87,stray fusion
+103,152,255,255Lr,11,10.05,44.87,stray fusion
+104,152,256,256Rf,05,4.58,0.009522,stray fusion
+96,153,249,249Cm,11,10.66,5553,decay of by-products
+98,153,251,251Cf,24,23.68,4.089e+10,decay of by-products
+99,153,252,252Es,20,20.00,5.88e+07,stray fusion
+100,153,253,253Fm,18,17.61,3.739e+05,stray fusion
+101,153,254,254Md,15,14.09,865.6,stray fusion
+102,153,255,255No,13,12.63,304.7,stray fusion
+103,153,256,256Lr,11,10.42,40.25,stray fusion
+104,153,257,257Rf,09,8.10,7.213,stray fusion
+105,153,258,258Db,06,5.86,3.131,stray fusion
+96,154,250,250Cm,12,11.19,3.779e+11,decay of by-products
+97,154,251,251Bk,11,10.39,4813,decay of by-products
+98,154,252,252Cf,20,19.65,1.204e+08,decay of by-products
+99,154,253,253Es,19,18.39,2.552e+06,decay of by-products
+100,154,254,254Fm,16,15.79,1.683e+04,stray fusion
+101,154,255,255Md,15,14.27,2337,stray fusion
+102,154,256,256No,11,10.76,4.198,stray fusion
+103,154,257,257Lr,10,9.99,8.656,stray fusion
+104,154,258,258Rf,06,5.94,0.01803,stray fusion
+105,154,259,259Db,06,5.97,0.7358,stray fusion
+106,154,260,260Sg,03,2.07,0.007141,stray fusion
+98,155,253,253Cf,16,15.77,2.22e+06,decay of by-products
+100,155,255,255Fm,17,16.00,1.042e+05,decay of by-products
+101,155,256,256Md,15,14.10,6726,stray fusion
+102,155,257,257No,12,11.41,35.35,stray fusion
+103,155,258,258Lr,10,9.84,5.655,stray fusion
+104,155,259,259Rf,09,8.53,3.794,stray fusion
+105,155,260,260Db,07,6.88,2.193,stray fusion
+106,155,261,261Sg,05,4.40,0.264,stray fusion
+107,155,262,262Bh,03,2.07,0.1212,stray fusion
+98,156,254,254Cf,10,9.65,7.541e+06,decay of by-products
+99,156,255,255Es,15,14.50,4.961e+06,decay of by-products
+100,156,256,256Fm,15,14.36,1.36e+04,decay of by-products
+101,156,257,257Md,14,13.95,2.867e+04,stray fusion
+102,156,258,258No,07,6.58,0.001775,stray fusion
+103,156,259,259Lr,10,9.82,8.945,stray fusion
+104,156,260,260Rf,07,6.50,0.0303,stray fusion
+105,156,261,261Db,08,7.65,6.781,stray fusion
+106,156,262,262Sg,04,3.61,0.01486,stray fusion
+107,156,263,263Bh,04,3.20,0.2885,stray fusion
+108,156,264,264Hs,02,1.76,1.01,stray fusion
+100,157,257,257Fm,17,16.52,1.253e+07,decay of by-products
+102,157,259,259No,13,12.11,5021,stray fusion
+103,157,260,260Lr,11,10.78,259.7,stray fusion
+104,157,261,261Rf,09,8.31,3.03,stray fusion
+105,157,262,262Db,09,8.59,49.05,stray fusion
+106,157,263,263Sg,06,5.86,1.356,stray fusion
+107,157,264,264Bh,05,4.45,1.544,stray fusion
+108,157,265,265Hs,01,0.01,0.002828,stray fusion
+101,158,259,259Md,12,11.73,8310,decay of by-products
+102,158,260,260No,07,6.85,0.1529,decay of by-products
+103,158,261,261Lr,12,11.01,3376,stray fusion
+104,158,262,262Rf,07,6.93,0.3607,stray fusion
+105,158,263,263Db,09,8.37,41.84,stray fusion
+106,158,264,264Sg,05,4.88,0.1125,stray fusion
+107,158,265,265Bh,05,4.85,1.717,stray fusion
+108,158,266,266Hs,01,0.76,0.004328,stray fusion
+102,159,261,261No,06,5.32,1.558e+04,decay of by-products
+103,159,262,262Lr,08,7.08,2.077e+04,decay of by-products
+104,159,263,263Rf,10,9.55,952.2,stray fusion
+105,159,264,264Db,09,8.74,259.7,stray fusion
+106,159,265,265Sg,07,6.84,13.27,stray fusion
+107,159,266,266Bh,06,5.95,15.29,stray fusion
+108,159,267,267Hs,03,2.41,0.07935,stray fusion
+109,159,268,268Mt,01,0.55,0.03318,stray fusion
+102,160,262,262No,01,0.63,0.007213,decay of by-products
+104,160,264,264Rf,06,5.63,5194,decay of by-products
+105,160,265,265Db,09,8.63,1298,stray fusion
+106,160,266,266Sg,06,5.08,0.5627,stray fusion
+107,160,267,267Bh,07,6.19,31.74,stray fusion
+108,160,268,268Hs,05,4.01,2.02,stray fusion
+109,160,269,269Mt,02,1.57,0.1443,stray fusion
+104,161,265,265Rf,04,3.27,138.5,decay of by-products
+105,161,266,266Db,07,6.60,6925,decay of by-products
+106,161,267,267Sg,07,6.73,155.8,stray fusion
+107,161,268,268Bh,07,6.80,274.1,stray fusion
+108,161,269,269Hs,06,5.01,21.64,stray fusion
+109,161,270,270Mt,03,2.67,1.154,stray fusion
+110,161,271,271Ds,01,0.63,0.2077,stray fusion
+104,162,266,266Rf,06,5.53,2.077e+04,decay of by-products
+106,162,268,268Sg,05,4.15,173.1,decay of by-products
+107,162,269,269Bh,06,5.69,86.56,stray fusion
+108,162,270,270Hs,05,4.51,12.98,stray fusion
+109,162,271,271Mt,03,2.36,0.5771,stray fusion
+110,162,272,272Ds,01,0.97,0.2885,stray fusion
+104,163,267,267Rf,04,3.41,1.298e+04,decay of by-products
+106,163,269,269Sg,04,3.76,432.8,decay of by-products
+107,163,270,270Bh,06,5.28,328.9,stray fusion
+108,163,271,271Hs,04,3.99,14.43,stray fusion
+109,163,272,272Mt,03,2.11,0.5771,stray fusion
+106,164,270,270Sg,04,3.62,259.7,decay of by-products
+108,164,272,272Hs,04,3.07,14.43,stray fusion
+109,164,273,273Mt,02,1.88,1.154,stray fusion
+106,165,271,271Sg,02,1.95,190.4,decay of by-products
+108,165,273,273Hs,02,1.31,1.529,decay of by-products
+109,165,274,274Mt,01,1.00,1.226,stray fusion
+108,166,274,274Hs,02,1.07,0.7213,decay of by-products
+110,168,278,278Ds,01,0.80,0.3895,decay of by-products
+110,169,279,279Ds,01,0.08,0.303,decay of by-products
+112,169,281,281Cn,01,0.47,0.2597,stray fusion
+112,171,283,283Cn,02,1.52,6.781,stray fusion

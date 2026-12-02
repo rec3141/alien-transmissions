@@ -1,0 +1,1149 @@
+Z,N,A,nuclide,cell,log10_atoms,mean_life_s,main_route
+1,0,1,1H,54,53.96,inf,stock
+1,1,2,2H,50,49.49,inf,stock
+2,1,3,3He,50,49.10,inf,stock
+1,2,3,3H,23,22.65,5.609e+08,spontaneous fission
+2,2,4,4He,53,52.95,inf,stock
+3,3,6,6Li,44,43.96,inf,stock
+3,4,7,7Li,46,45.25,inf,stock
+4,5,9,9Be,44,43.38,inf,stock
+5,5,10,10B,45,44.13,inf,stock
+5,6,11,11B,45,44.74,inf,stock
+6,6,12,12C,51,50.51,inf,stock
+6,7,13,13C,49,48.54,inf,stock
+7,7,14,14N,51,50.01,inf,stock
+7,8,15,15N,48,47.59,inf,stock
+8,8,16,16O,51,50.89,inf,stock
+8,9,17,17O,48,47.47,inf,stock
+8,10,18,18O,49,48.20,inf,stock
+9,10,19,19F,47,46.44,inf,stock
+10,10,20,20Ne,51,50.02,inf,stock
+10,11,21,21Ne,48,47.40,inf,stock
+10,12,22,22Ne,49,48.88,inf,stock
+11,12,23,23Na,49,48.27,inf,stock
+12,12,24,24Mg,50,49.44,inf,stock
+12,13,25,25Mg,49,48.54,inf,stock
+12,14,26,26Mg,49,48.59,inf,stock
+13,14,27,27Al,49,48.44,inf,stock
+14,14,28,28Si,50,49.48,inf,stock
+14,15,29,29Si,49,48.18,inf,stock
+14,16,30,30Si,49,48.00,inf,stock
+15,16,31,31P,48,47.53,inf,stock
+16,16,32,32S,50,49.20,inf,stock
+16,17,33,33S,48,47.11,inf,stock
+16,18,34,34S,48,47.87,inf,stock
+17,18,35,35Cl,48,47.11,inf,stock
+18,18,36,36Ar,49,48.44,inf,stock
+16,20,36,36S,46,45.42,inf,stock
+17,20,37,37Cl,47,46.62,inf,stock
+18,20,38,38Ar,48,47.72,inf,stock
+19,20,39,39K,48,47.06,inf,stock
+20,20,40,40Ca,49,48.29,inf,stock
+19,21,40,40K,44,43.16,5.682e+16,stock
+18,22,40,40Ar,45,44.92,inf,stock
+19,22,41,41K,46,45.92,inf,stock
+20,22,42,42Ca,47,46.11,inf,stock
+20,23,43,43Ca,46,45.43,inf,stock
+20,24,44,44Ca,47,46.62,inf,stock
+21,24,45,45Sc,46,45.05,inf,stock
+22,24,46,46Ti,46,45.81,inf,stock
+22,25,47,47Ti,46,45.77,inf,stock
+20,26,46,46Ca,44,43.90,inf,stock
+22,26,48,48Ti,47,46.76,inf,stock
+24,26,50,50Cr,47,46.28,inf,stock
+22,27,49,49Ti,46,45.63,inf,stock
+23,27,50,50V,44,43.38,1.234e+25,stock
+20,28,48,48Ca,46,45.57,2.55e+27,stock
+22,28,50,50Ti,46,45.61,inf,stock
+23,28,51,51V,46,45.98,inf,stock
+24,28,52,52Cr,48,47.57,inf,stock
+26,28,54,54Fe,49,48.23,inf,stock
+24,29,53,53Cr,47,46.62,inf,stock
+24,30,54,54Cr,47,46.02,inf,stock
+25,30,55,55Mn,48,47.49,inf,stock
+26,30,56,56Fe,50,49.43,inf,stock
+28,30,58,58Ni,49,48.04,inf,stock
+26,31,57,57Fe,48,47.79,inf,stock
+26,32,58,58Fe,47,46.92,inf,stock
+27,32,59,59Co,47,46.87,inf,stock
+28,32,60,60Ni,48,47.62,inf,stock
+28,33,61,61Ni,47,46.26,inf,stock
+27,34,61,61Co,11,10.27,8564,spontaneous fission
+28,34,62,62Ni,47,46.77,inf,stock
+29,34,63,63Cu,47,46.07,inf,stock
+30,34,64,64Zn,47,46.31,inf,stock
+26,35,61,61Fe,10,9.05,517.6,spontaneous fission
+27,35,62,62Co,10,9.05,133.3,spontaneous fission
+28,35,63,63Ni,18,17.15,4.608e+09,spontaneous fission
+25,36,61,61Mn,07,6.34,1.023,spontaneous fission
+26,36,62,62Fe,09,8.92,98.1,spontaneous fission
+27,36,63,63Co,10,9.07,38.81,spontaneous fission
+28,36,64,64Ni,47,46.17,inf,stock
+29,36,65,65Cu,46,45.72,inf,stock
+30,36,66,66Zn,47,46.06,inf,stock
+24,37,61,61Cr,06,5.59,0.3506,spontaneous fission
+25,37,62,62Mn,06,5.86,0.1327,spontaneous fission
+26,37,63,63Fe,09,8.43,8.8,spontaneous fission
+27,37,64,64Co,08,7.66,0.4328,spontaneous fission
+28,37,65,65Ni,13,12.66,1.308e+04,spontaneous fission
+29,37,66,66Cu,12,11.69,443.2,spontaneous fission
+30,37,67,67Zn,46,45.22,inf,stock
+24,38,62,62Cr,06,5.87,0.2972,spontaneous fission
+25,38,63,63Mn,07,6.93,0.3967,spontaneous fission
+26,38,64,64Fe,09,8.46,2.885,spontaneous fission
+27,38,65,65Co,09,8.76,1.674,spontaneous fission
+28,38,66,66Ni,15,14.49,2.836e+05,spontaneous fission
+29,38,67,67Cu,16,15.03,3.211e+05,spontaneous fission
+30,38,68,68Zn,46,45.88,inf,stock
+31,38,69,69Ga,45,44.87,inf,stock
+32,38,70,70Ge,45,44.90,inf,stock
+24,39,63,63Cr,06,5.70,0.1861,spontaneous fission
+25,39,64,64Mn,07,6.71,0.1281,spontaneous fission
+26,39,65,65Fe,09,8.53,1.161,spontaneous fission
+27,39,66,66Co,09,8.48,0.2799,spontaneous fission
+28,39,67,67Ni,12,11.00,30.3,spontaneous fission
+29,39,68,68Cu,12,11.65,44.58,spontaneous fission
+30,39,69,69Zn,15,14.12,4882,spontaneous fission
+24,40,64,64Cr,06,5.18,0.06204,spontaneous fission
+25,40,65,65Mn,07,6.95,0.1326,spontaneous fission
+26,40,66,66Fe,09,8.68,0.6737,spontaneous fission
+27,40,67,67Co,10,9.17,0.4746,spontaneous fission
+28,40,68,68Ni,12,11.62,41.84,spontaneous fission
+29,40,69,69Cu,13,12.82,246.7,spontaneous fission
+30,40,70,70Zn,45,44.40,inf,stock
+31,40,71,71Ga,45,44.69,inf,stock
+32,40,72,72Ge,46,45.03,inf,stock
+34,40,74,74Se,44,43.24,inf,stock
+24,41,65,65Cr,05,4.64,0.03967,spontaneous fission
+25,41,66,66Mn,07,6.71,0.09204,spontaneous fission
+26,41,67,67Fe,09,8.80,0.5684,spontaneous fission
+27,41,68,68Co,10,9.18,0.2885,spontaneous fission
+28,41,69,69Ni,12,11.52,16.45,spontaneous fission
+29,41,70,70Cu,12,11.53,64.2,spontaneous fission
+30,41,71,71Zn,14,13.59,207.7,spontaneous fission
+31,41,72,72Ga,17,16.53,7.284e+04,spontaneous fission
+32,41,73,73Ge,45,44.48,inf,stock
+24,42,66,66Cr,03,2.28,0.03434,spontaneous fission
+25,42,67,67Mn,07,6.43,0.06737,spontaneous fission
+26,42,68,68Fe,09,8.61,0.2712,spontaneous fission
+27,42,69,69Co,10,9.57,0.2597,spontaneous fission
+28,42,70,70Ni,12,11.76,8.656,spontaneous fission
+29,42,71,71Cu,13,12.72,27.99,spontaneous fission
+30,42,72,72Zn,18,17.05,2.415e+05,spontaneous fission
+31,42,73,73Ga,17,16.45,2.524e+04,spontaneous fission
+32,42,74,74Ge,46,45.15,inf,stock
+33,42,75,75As,45,44.33,inf,stock
+34,42,76,76Se,45,44.27,inf,stock
+36,42,78,78Kr,43,42.72,inf,stock
+25,43,68,68Mn,06,5.83,0.04862,spontaneous fission
+26,43,69,69Fe,09,8.36,0.2337,spontaneous fission
+27,43,70,70Co,10,9.77,0.7329,spontaneous fission
+28,43,71,71Ni,12,11.69,3.693,spontaneous fission
+29,43,72,72Cu,13,12.63,9.565,spontaneous fission
+30,43,73,73Zn,14,13.57,35.35,spontaneous fission
+31,43,74,74Ga,16,15.14,702.9,spontaneous fission
+32,43,75,75Ge,17,16.60,7166,spontaneous fission
+33,43,76,76As,13,12.77,1.363e+05,spontaneous fission
+34,43,77,77Se,45,44.19,inf,stock
+25,44,69,69Mn,06,5.06,0.03188,spontaneous fission
+26,44,70,70Fe,08,7.64,0.08858,spontaneous fission
+27,44,71,71Co,10,9.30,0.1154,spontaneous fission
+28,44,72,72Ni,12,11.70,2.265,spontaneous fission
+29,44,73,73Cu,13,12.75,6.059,spontaneous fission
+30,44,74,74Zn,15,14.55,137.9,spontaneous fission
+31,44,75,75Ga,16,15.00,181.8,spontaneous fission
+32,44,76,76Ge,45,44.48,8.56e+28,stock
+33,44,77,77As,19,18.68,2.015e+05,spontaneous fission
+34,44,78,78Se,45,44.68,inf,stock
+35,44,79,79Br,45,44.29,inf,stock
+36,44,80,80Kr,44,43.53,inf,stock
+25,45,70,70Mn,03,2.71,0.02871,spontaneous fission
+26,45,71,71Fe,07,6.82,0.04948,spontaneous fission
+27,45,72,72Co,09,8.82,0.0743,spontaneous fission
+28,45,73,73Ni,12,11.41,1.212,spontaneous fission
+29,45,74,74Cu,13,12.53,2.317,spontaneous fission
+30,45,75,75Zn,14,13.88,14.72,spontaneous fission
+31,45,76,76Ga,15,14.71,44.15,spontaneous fission
+32,45,77,77Ge,18,17.47,5.823e+04,spontaneous fission
+33,45,78,78As,18,17.67,7851,spontaneous fission
+34,45,79,79Se,28,27.32,1.489e+13,spontaneous fission
+35,45,80,80Br,11,10.37,1530,spontaneous fission
+25,46,71,71Mn,01,0.32,0.02308,spontaneous fission
+26,46,72,72Fe,06,5.82,0.02453,spontaneous fission
+27,46,73,73Co,09,8.34,0.06059,spontaneous fission
+28,46,74,74Ni,12,11.09,0.7325,spontaneous fission
+29,46,75,75Cu,13,12.53,1.766,spontaneous fission
+30,46,76,76Zn,14,13.89,8.223,spontaneous fission
+31,46,77,77Ga,15,14.65,19.04,spontaneous fission
+32,46,78,78Ge,18,17.66,7617,spontaneous fission
+33,46,79,79As,18,17.04,779.9,spontaneous fission
+34,46,80,80Se,46,45.00,inf,stock
+35,46,81,81Br,45,44.28,inf,stock
+36,46,82,82Kr,45,44.23,inf,stock
+38,46,84,84Sr,43,42.63,inf,stock
+26,47,73,73Fe,04,3.40,0.01861,spontaneous fission
+27,47,74,74Co,08,7.52,0.04516,spontaneous fission
+28,47,75,75Ni,11,10.50,0.4784,spontaneous fission
+29,47,76,76Cu,12,11.80,0.92,spontaneous fission
+30,47,77,77Zn,14,13.55,3.001,spontaneous fission
+31,47,78,78Ga,15,14.58,7.343,spontaneous fission
+32,47,79,79Ge,16,15.45,27.38,spontaneous fission
+33,47,80,80As,16,15.84,21.93,spontaneous fission
+34,47,81,81Se,19,18.00,1597,spontaneous fission
+35,47,82,82Br,17,16.10,1.832e+05,spontaneous fission
+36,47,83,83Kr,45,44.23,inf,stock
+37,47,84,84Rb,14,13.01,4.091e+06,spontaneous fission
+26,48,74,74Fe,01,0.69,0.007213,spontaneous fission
+27,48,75,75Co,07,6.63,0.03823,spontaneous fission
+28,48,76,76Ni,10,9.83,0.3385,spontaneous fission
+29,48,77,77Cu,12,11.77,0.6785,spontaneous fission
+30,48,78,78Zn,14,13.57,2.121,spontaneous fission
+31,48,79,79Ga,15,14.60,4.109,spontaneous fission
+32,48,80,80Ge,17,16.11,42.56,spontaneous fission
+33,48,81,81As,17,16.48,48.04,spontaneous fission
+34,48,82,82Se,45,44.25,3.989e+27,stock
+35,48,83,83Br,20,19.47,1.233e+04,spontaneous fission
+36,48,84,84Kr,45,44.92,inf,stock
+37,48,85,85Rb,45,44.22,inf,stock
+38,48,86,86Sr,44,43.88,inf,stock
+27,49,76,76Co,05,4.27,0.03318,spontaneous fission
+28,49,77,77Ni,09,8.85,0.2292,spontaneous fission
+29,49,78,78Cu,12,11.21,0.4771,spontaneous fission
+30,49,79,79Zn,14,13.10,1.076,spontaneous fission
+31,49,80,80Ga,15,14.48,2.741,spontaneous fission
+32,49,81,81Ge,16,15.70,12.98,spontaneous fission
+33,49,82,82As,17,16.37,27.56,spontaneous fission
+34,49,83,83Se,19,18.27,1926,spontaneous fission
+35,49,84,84Br,20,19.12,2749,spontaneous fission
+36,49,85,85Kr,24,23.84,4.885e+08,spontaneous fission
+37,49,86,86Rb,17,16.62,2.324e+06,spontaneous fission
+38,49,87,87Sr,44,43.73,inf,stock
+27,50,77,77Co,02,1.78,0.02164,spontaneous fission
+28,50,78,78Ni,08,7.90,0.1763,spontaneous fission
+29,50,79,79Cu,11,10.50,0.3481,spontaneous fission
+30,50,80,80Zn,13,12.68,0.8111,spontaneous fission
+31,50,81,81Ga,15,14.26,1.756,spontaneous fission
+32,50,82,82Ge,16,15.66,6.218,spontaneous fission
+33,50,83,83As,17,16.62,19.33,spontaneous fission
+34,50,84,84Se,19,18.13,282.2,spontaneous fission
+35,50,85,85Br,19,18.22,251,spontaneous fission
+36,50,86,86Kr,45,44.40,inf,stock
+37,50,87,87Rb,44,43.81,2.263e+18,stock
+38,50,88,88Sr,45,44.80,inf,stock
+39,50,89,89Y,45,44.18,inf,stock
+40,50,90,90Zr,45,44.28,inf,stock
+42,50,92,92Mo,44,43.09,inf,stock
+28,51,79,79Ni,06,5.16,0.06348,spontaneous fission
+29,51,80,80Cu,10,9.23,0.1635,spontaneous fission
+30,51,81,81Zn,12,11.79,0.4319,spontaneous fission
+31,51,82,82Ga,14,13.61,0.8656,spontaneous fission
+32,51,83,83Ge,16,15.22,2.669,spontaneous fission
+33,51,84,84As,16,15.81,4.559,spontaneous fission
+34,51,85,85Se,18,17.47,47.46,spontaneous fission
+35,51,86,86Br,18,17.84,79.49,spontaneous fission
+36,51,87,87Kr,20,19.94,6605,spontaneous fission
+37,51,88,88Rb,20,19.45,1539,spontaneous fission
+38,51,89,89Sr,24,23.17,6.303e+06,spontaneous fission
+39,51,90,90Y,22,21.91,3.327e+05,spontaneous fission
+40,51,91,91Zr,44,43.62,inf,stock
+28,52,80,80Ni,03,2.69,0.04328,spontaneous fission
+29,52,81,81Cu,07,6.74,0.1056,spontaneous fission
+30,52,82,82Zn,11,10.79,0.2567,spontaneous fission
+31,52,83,83Ga,13,12.86,0.4472,spontaneous fission
+32,52,84,84Ge,15,14.76,1.372,spontaneous fission
+33,52,85,85As,16,15.97,2.917,spontaneous fission
+34,52,86,86Se,18,17.17,20.63,spontaneous fission
+35,52,87,87Br,18,17.99,80.33,spontaneous fission
+36,52,88,88Kr,21,20.43,1.467e+04,spontaneous fission
+37,52,89,89Rb,20,19.50,1326,spontaneous fission
+38,52,90,90Sr,26,25.51,1.316e+09,spontaneous fission
+39,52,91,91Y,24,23.37,7.293e+06,spontaneous fission
+40,52,92,92Zr,44,43.80,inf,stock
+41,52,93,93Nb,44,43.36,inf,stock
+42,52,94,94Mo,43,42.88,inf,stock
+44,52,96,96Ru,43,42.53,inf,stock
+28,53,81,81Ni,01,0.39,0.04328,spontaneous fission
+29,53,82,82Cu,05,4.10,0.04905,spontaneous fission
+30,53,83,83Zn,10,9.43,0.1443,spontaneous fission
+31,53,84,84Ga,12,11.57,0.1408,spontaneous fission
+32,53,85,85Ge,14,13.97,0.7141,spontaneous fission
+33,53,86,86As,16,15.31,1.363,spontaneous fission
+34,53,87,87Se,17,16.75,7.935,spontaneous fission
+35,53,88,88Br,18,17.55,23.57,spontaneous fission
+36,53,89,89Kr,19,18.81,272.7,spontaneous fission
+37,53,90,90Rb,19,18.67,227.9,spontaneous fission
+38,53,91,91Sr,22,21.21,5.012e+04,spontaneous fission
+39,53,92,92Y,21,20.80,1.839e+04,spontaneous fission
+40,53,93,93Zr,31,30.49,7.331e+13,spontaneous fission
+41,53,94,94Nb,20,19.14,9.288e+11,spontaneous fission
+42,53,95,95Mo,44,43.12,inf,stock
+29,54,83,83Cu,02,1.59,0.0303,spontaneous fission
+30,54,84,84Zn,07,6.86,0.07791,spontaneous fission
+31,54,85,85Ga,11,10.61,0.1375,spontaneous fission
+32,54,86,86Ge,13,12.90,0.3197,spontaneous fission
+33,54,87,87As,15,14.63,0.7098,spontaneous fission
+34,54,88,88Se,17,16.09,2.207,spontaneous fission
+35,54,89,89Br,18,17.01,6.286,spontaneous fission
+36,54,90,90Kr,19,18.03,46.63,spontaneous fission
+37,54,91,91Rb,19,18.43,83.96,spontaneous fission
+38,54,92,92Sr,21,20.67,1.356e+04,spontaneous fission
+39,54,93,93Y,22,21.35,5.287e+04,spontaneous fission
+40,54,94,94Zr,44,43.81,inf,stock
+41,54,95,95Nb,24,23.25,4.362e+06,spontaneous fission
+42,54,96,96Mo,44,43.14,inf,stock
+44,54,98,98Ru,43,42.05,inf,stock
+30,55,85,85Zn,05,4.43,0.05771,spontaneous fission
+31,55,86,86Ga,09,8.95,0.07069,spontaneous fission
+32,55,87,87Ge,12,11.56,0.1486,spontaneous fission
+33,55,88,88As,14,13.67,0.3895,spontaneous fission
+34,55,89,89Se,16,15.15,0.6204,spontaneous fission
+35,55,90,90Br,17,16.41,2.756,spontaneous fission
+36,55,91,91Kr,18,17.51,12.36,spontaneous fission
+37,55,92,92Rb,18,17.33,6.463,spontaneous fission
+38,55,93,93Sr,20,19.43,643.2,spontaneous fission
+39,55,94,94Y,20,19.80,1619,spontaneous fission
+40,55,95,95Zr,24,23.51,7.982e+06,spontaneous fission
+41,55,96,96Nb,16,15.78,1.213e+05,spontaneous fission
+42,55,97,97Mo,43,42.90,inf,stock
+44,55,99,99Ru,43,42.89,inf,stock
+30,56,86,86Zn,02,1.78,0.02535,spontaneous fission
+31,56,87,87Ga,07,6.42,0.04184,spontaneous fission
+32,56,88,88Ge,11,10.20,0.088,spontaneous fission
+33,56,89,89As,13,12.77,0.3174,spontaneous fission
+34,56,90,90Se,15,14.24,0.303,spontaneous fission
+35,56,91,91Br,16,15.66,0.7834,spontaneous fission
+36,56,92,92Kr,17,16.73,2.655,spontaneous fission
+37,56,93,93Rb,18,17.48,8.425,spontaneous fission
+38,56,94,94Sr,19,18.62,108.6,spontaneous fission
+39,56,95,95Y,20,19.56,891.6,spontaneous fission
+40,56,96,96Zr,44,43.02,1.065e+27,stock
+41,56,97,97Nb,21,20.45,6241,spontaneous fission
+42,56,98,98Mo,44,43.31,inf,stock
+43,56,99,99Tc,30,29.67,9.612e+12,spontaneous fission
+44,56,100,100Ru,43,42.88,inf,stock
+46,56,102,102Pd,42,41.66,inf,stock
+31,57,88,88Ga,04,3.44,0.008607,spontaneous fission
+32,57,89,89Ge,09,8.72,0.08656,spontaneous fission
+33,57,90,90As,12,11.05,0.101,spontaneous fission
+34,57,91,91Se,14,13.56,0.3895,spontaneous fission
+35,57,92,92Br,15,14.82,0.453,spontaneous fission
+36,57,93,93Kr,17,16.29,1.857,spontaneous fission
+37,57,94,94Rb,18,17.01,3.898,spontaneous fission
+38,57,95,95Sr,19,18.13,34.48,spontaneous fission
+39,57,96,96Y,18,17.51,7.704,spontaneous fission
+40,57,97,97Zr,22,21.59,8.699e+04,spontaneous fission
+41,57,98,98Nb,18,17.27,4.126,spontaneous fission
+42,57,99,99Mo,23,22.22,3.424e+05,spontaneous fission
+43,57,100,100Tc,11,10.06,22.3,spontaneous fission
+44,57,101,101Ru,44,43.01,inf,stock
+31,58,89,89Ga,02,1.31,0.01295,spontaneous fission
+32,58,90,90Ge,07,6.12,0.04328,spontaneous fission
+33,58,91,91As,10,9.97,0.1443,spontaneous fission
+34,58,92,92Se,13,12.05,0.1298,spontaneous fission
+35,58,93,93Br,14,13.86,0.2193,spontaneous fission
+36,58,94,94Kr,16,15.14,0.3059,spontaneous fission
+37,58,95,95Rb,16,15.97,0.5449,spontaneous fission
+38,58,96,96Sr,17,16.78,1.528,spontaneous fission
+39,58,97,97Y,18,17.13,5.41,spontaneous fission
+40,58,98,98Zr,19,18.30,44.29,spontaneous fission
+41,58,99,99Nb,18,17.83,21.64,spontaneous fission
+42,58,100,100Mo,43,42.91,3.219e+26,stock
+43,58,101,101Tc,20,19.79,1231,spontaneous fission
+44,58,102,102Ru,44,43.28,inf,stock
+45,58,103,103Rh,44,43.05,inf,stock
+46,58,104,104Pd,43,42.70,inf,stock
+48,58,106,106Cd,42,41.82,inf,stock
+32,59,91,91Ge,04,3.40,0.01637,spontaneous fission
+33,59,92,92As,08,7.92,0.06492,spontaneous fission
+34,59,93,93Se,11,10.89,0.1875,spontaneous fission
+35,59,94,94Br,13,12.53,0.101,spontaneous fission
+36,59,95,95Kr,15,14.19,0.1645,spontaneous fission
+37,59,96,96Rb,16,15.22,0.2907,spontaneous fission
+38,59,97,97Sr,17,16.21,0.6232,spontaneous fission
+39,59,98,98Y,17,16.21,0.7906,spontaneous fission
+40,59,99,99Zr,18,17.16,3.03,spontaneous fission
+41,59,100,100Nb,18,17.03,2.164,spontaneous fission
+42,59,101,101Mo,20,19.80,1265,spontaneous fission
+43,59,102,102Tc,18,17.54,7.617,spontaneous fission
+44,59,103,103Ru,24,23.36,4.892e+06,spontaneous fission
+45,59,104,104Rh,09,8.02,61.03,spontaneous fission
+46,59,105,105Pd,44,43.01,inf,stock
+32,60,92,92Ge,02,1.30,0.02592,spontaneous fission
+33,60,93,93As,06,5.12,0.02076,spontaneous fission
+34,60,94,94Se,10,9.04,0.07213,spontaneous fission
+35,60,95,95Br,12,11.47,0.1154,spontaneous fission
+36,60,96,96Kr,14,13.30,0.1154,spontaneous fission
+37,60,97,97Rb,15,14.82,0.244,spontaneous fission
+38,60,98,98Sr,17,16.18,0.9421,spontaneous fission
+39,60,99,99Y,17,16.90,2.141,spontaneous fission
+40,60,100,100Zr,18,17.71,10.24,spontaneous fission
+41,60,101,101Nb,18,17.71,10.24,spontaneous fission
+42,60,102,102Mo,20,19.65,978.1,spontaneous fission
+43,60,103,103Tc,19,18.57,78.19,spontaneous fission
+44,60,104,104Ru,44,43.05,inf,stock
+45,60,105,105Rh,22,21.73,1.836e+05,spontaneous fission
+46,60,106,106Pd,44,43.09,inf,stock
+47,60,107,107Ag,43,42.91,inf,stock
+48,60,108,108Cd,42,41.67,inf,stock
+33,61,94,94As,03,2.46,0.009023,spontaneous fission
+34,61,95,95Se,07,6.89,0.101,spontaneous fission
+35,61,96,96Br,10,9.49,0.02885,spontaneous fission
+36,61,97,97Kr,13,12.13,0.08974,spontaneous fission
+37,61,98,98Rb,14,13.62,0.1659,spontaneous fission
+38,61,99,99Sr,16,15.39,0.3884,spontaneous fission
+39,61,100,100Y,17,16.21,1.356,spontaneous fission
+40,61,101,101Zr,18,17.16,3.304,spontaneous fission
+41,61,102,102Nb,18,17.38,6.204,spontaneous fission
+42,61,103,103Mo,19,18.66,97.38,spontaneous fission
+43,61,104,104Tc,20,19.79,1584,spontaneous fission
+44,61,105,105Ru,21,20.83,2.305e+04,spontaneous fission
+45,61,106,106Rh,18,17.93,43.38,spontaneous fission
+46,61,107,107Pd,31,30.61,2.96e+14,spontaneous fission
+33,62,95,95As,01,0.34,0.01354,spontaneous fission
+34,62,96,96Se,05,4.22,0.04344,spontaneous fission
+35,62,97,97Br,09,8.30,0.05771,spontaneous fission
+36,62,98,98Kr,11,10.81,0.06175,spontaneous fission
+37,62,99,99Rb,13,12.79,0.07791,spontaneous fission
+38,62,100,100Sr,15,14.76,0.2916,spontaneous fission
+39,62,101,101Y,16,15.86,0.6146,spontaneous fission
+40,62,102,102Zr,17,16.96,2.9,spontaneous fission
+41,62,103,103Nb,17,16.94,1.933,spontaneous fission
+42,62,104,104Mo,19,18.52,86.56,spontaneous fission
+43,62,105,105Tc,20,19.29,661.3,spontaneous fission
+44,62,106,106Ru,24,23.96,4.634e+07,spontaneous fission
+45,62,107,107Rh,20,19.42,1878,spontaneous fission
+46,62,108,108Pd,44,43.08,inf,stock
+47,62,109,109Ag,43,42.88,inf,stock
+48,62,110,110Cd,43,42.82,inf,stock
+50,62,112,112Sn,43,42.08,inf,stock
+34,63,97,97Se,02,1.52,0.01697,spontaneous fission
+35,63,98,98Br,06,5.57,0.02164,spontaneous fission
+36,63,99,99Kr,10,9.35,0.05771,spontaneous fission
+37,63,100,100Rb,12,11.64,0.07401,spontaneous fission
+38,63,101,101Sr,14,13.70,0.164,spontaneous fission
+39,63,102,102Y,15,14.96,0.5194,spontaneous fission
+40,63,103,103Zr,17,16.53,1.991,spontaneous fission
+41,63,104,104Nb,17,16.43,1.414,spontaneous fission
+42,63,105,105Mo,19,18.18,52.37,spontaneous fission
+43,63,106,106Tc,19,18.00,51.36,spontaneous fission
+44,63,107,107Ru,19,18.65,324.6,spontaneous fission
+45,63,108,108Rh,18,17.06,24.24,spontaneous fission
+46,63,109,109Pd,20,19.94,7.058e+04,spontaneous fission
+48,63,111,111Cd,43,42.83,inf,stock
+35,64,99,99Br,04,3.27,0.02133,spontaneous fission
+36,64,100,100Kr,08,7.26,0.01731,spontaneous fission
+37,64,101,101Rb,11,10.19,0.04588,spontaneous fission
+38,64,102,102Sr,13,12.54,0.09955,spontaneous fission
+39,64,103,103Y,15,14.50,0.3448,spontaneous fission
+40,64,104,104Zr,16,15.98,1.327,spontaneous fission
+41,64,105,105Nb,17,16.83,4.198,spontaneous fission
+42,64,106,106Mo,18,17.36,12.59,spontaneous fission
+43,64,107,107Tc,18,17.63,30.59,spontaneous fission
+44,64,108,108Ru,19,18.27,393.9,spontaneous fission
+45,64,109,109Rh,18,17.16,116.6,spontaneous fission
+46,64,110,110Pd,43,42.73,inf,stock
+47,64,111,111Ag,21,20.67,9.265e+05,spontaneous fission
+48,64,112,112Cd,44,43.10,inf,stock
+49,64,113,113In,42,41.41,inf,stock
+50,64,114,114Sn,42,41.91,inf,stock
+35,65,100,100Br,01,0.62,0.009512,spontaneous fission
+36,65,101,101Kr,05,4.84,0.01298,spontaneous fission
+37,65,102,102Rb,09,8.68,0.05338,spontaneous fission
+38,65,103,103Sr,12,11.21,0.07646,spontaneous fission
+39,65,104,104Y,14,13.46,0.2842,spontaneous fission
+40,65,105,105Zr,16,15.14,0.9666,spontaneous fission
+41,65,106,106Nb,16,15.81,1.298,spontaneous fission
+42,65,107,107Mo,17,16.80,5.049,spontaneous fission
+43,65,108,108Tc,17,16.55,7.459,spontaneous fission
+44,65,109,109Ru,17,16.79,49.63,spontaneous fission
+45,65,110,110Rh,11,10.46,4.833,spontaneous fission
+46,65,111,111Pd,19,18.01,2039,spontaneous fission
+47,65,112,112Ag,19,18.76,1.626e+04,spontaneous fission
+48,65,113,113Cd,43,42.81,3.661e+23,stock
+50,65,115,115Sn,42,41.63,inf,stock
+36,66,102,102Kr,04,3.07,0.04403,spontaneous fission
+37,66,103,103Rb,07,6.23,0.03751,spontaneous fission
+38,66,104,104Sr,10,9.80,0.073,spontaneous fission
+39,66,105,105Y,12,11.99,0.1371,spontaneous fission
+40,66,106,106Zr,14,13.66,0.2582,spontaneous fission
+41,66,107,107Nb,15,14.76,0.4126,spontaneous fission
+42,66,108,108Mo,16,15.83,1.594,spontaneous fission
+43,66,109,109Tc,16,15.21,1.306,spontaneous fission
+44,66,110,110Ru,17,16.13,17.37,spontaneous fission
+45,66,111,111Rh,16,15.90,15.87,spontaneous fission
+46,66,112,112Pd,20,19.59,1.093e+05,spontaneous fission
+47,66,113,113Ag,19,18.65,2.789e+04,spontaneous fission
+48,66,114,114Cd,44,43.18,inf,stock
+49,66,115,115In,43,42.76,2.008e+22,stock
+50,66,116,116Sn,44,43.26,inf,stock
+36,67,103,103Kr,01,0.37,0.01772,spontaneous fission
+37,67,104,104Rb,05,4.05,0.05049,spontaneous fission
+38,67,105,105Sr,08,7.88,0.05627,spontaneous fission
+39,67,106,106Y,11,10.30,0.1082,spontaneous fission
+40,67,107,107Zr,12,11.38,0.2102,spontaneous fission
+41,67,108,108Nb,15,14.11,0.29,spontaneous fission
+42,67,109,109Mo,15,14.98,1.01,spontaneous fission
+43,67,110,110Tc,15,14.97,1.298,spontaneous fission
+44,67,111,111Ru,16,15.18,3.059,spontaneous fission
+45,67,112,112Rh,16,15.23,4.905,spontaneous fission
+46,67,113,113Pd,17,16.52,134.2,spontaneous fission
+47,67,114,114Ag,16,15.25,6.636,spontaneous fission
+48,67,115,115Cd,20,19.90,2.777e+05,spontaneous fission
+50,67,117,117Sn,43,42.98,inf,stock
+37,68,105,105Rb,02,1.40,0.02211,spontaneous fission
+38,68,106,106Sr,06,5.31,0.0303,spontaneous fission
+39,68,107,107Y,06,5.12,0.04833,spontaneous fission
+40,68,108,108Zr,11,10.72,0.1133,spontaneous fission
+41,68,109,109Nb,14,13.39,0.1542,spontaneous fission
+42,68,110,110Mo,15,14.09,0.4213,spontaneous fission
+43,68,111,111Tc,15,14.27,0.5049,spontaneous fission
+44,68,112,112Ru,15,14.93,2.525,spontaneous fission
+45,68,113,113Rh,15,15.00,4.04,spontaneous fission
+46,68,114,114Pd,17,16.75,209.5,spontaneous fission
+47,68,115,115Ag,18,17.53,1731,spontaneous fission
+48,68,116,116Cd,43,42.60,1.225e+27,stock
+49,68,117,117In,18,17.70,3739,spontaneous fission
+50,68,118,118Sn,44,43.48,inf,stock
+52,68,120,120Te,42,41.15,inf,stock
+38,69,107,107Sr,04,3.09,0.03607,spontaneous fission
+39,69,108,108Y,05,4.58,0.04328,spontaneous fission
+40,69,109,109Zr,12,11.14,0.08079,spontaneous fission
+41,69,110,110Nb,13,12.07,0.1082,spontaneous fission
+42,69,111,111Mo,14,13.18,0.2793,spontaneous fission
+43,69,112,112Tc,14,13.81,0.466,spontaneous fission
+44,69,113,113Ru,15,14.23,1.154,spontaneous fission
+45,69,114,114Rh,15,14.71,2.669,spontaneous fission
+46,69,115,115Pd,16,15.93,36.07,spontaneous fission
+47,69,116,116Ag,17,16.91,331.5,spontaneous fission
+48,69,117,117Cd,19,18.35,1.3e+04,spontaneous fission
+49,69,118,118In,16,15.15,7.213,spontaneous fission
+50,69,119,119Sn,44,43.03,inf,stock
+38,70,108,108Sr,01,0.89,0.0451,spontaneous fission
+39,70,109,109Y,03,2.20,0.03607,spontaneous fission
+40,70,110,110Zr,10,9.16,0.0541,spontaneous fission
+41,70,111,111Nb,11,10.59,0.07791,spontaneous fission
+42,70,112,112Mo,13,12.01,0.1803,spontaneous fission
+43,70,113,113Tc,13,12.84,0.2193,spontaneous fission
+44,70,114,114Ru,14,13.99,0.7791,spontaneous fission
+45,70,115,115Rh,15,14.57,1.486,spontaneous fission
+46,70,116,116Pd,16,15.62,17.02,spontaneous fission
+47,70,117,117Ag,17,16.07,106.2,spontaneous fission
+48,70,118,118Cd,18,17.93,4354,spontaneous fission
+49,70,119,119In,17,16.06,207.7,spontaneous fission
+50,70,120,120Sn,44,43.61,inf,stock
+51,70,121,121Sb,43,42.76,inf,stock
+52,70,122,122Te,43,42.60,inf,stock
+54,70,124,124Xe,42,41.16,inf,stock
+40,71,111,111Zr,07,6.67,0.03462,spontaneous fission
+41,71,112,112Nb,09,8.75,0.05482,spontaneous fission
+42,71,113,113Mo,11,10.59,0.1154,spontaneous fission
+43,71,114,114Tc,13,12.08,0.1746,spontaneous fission
+44,71,115,115Ru,14,13.42,0.4588,spontaneous fission
+45,71,116,116Rh,14,13.70,0.9882,spontaneous fission
+46,71,117,117Pd,16,15.10,6.204,spontaneous fission
+47,71,118,118Ag,15,14.94,5.425,spontaneous fission
+48,71,119,119Cd,17,16.53,232.9,spontaneous fission
+49,71,120,120In,15,14.87,4.444,spontaneous fission
+50,71,121,121Sn,20,19.34,1.404e+05,spontaneous fission
+51,71,122,122Sb,13,12.41,3.395e+05,spontaneous fission
+52,71,123,123Te,43,42.14,inf,stock
+40,72,112,112Zr,05,4.62,0.06204,spontaneous fission
+41,72,113,113Nb,07,6.86,0.04617,spontaneous fission
+42,72,114,114Mo,10,9.21,0.08368,spontaneous fission
+43,72,115,115Tc,12,11.04,0.1125,spontaneous fission
+44,72,116,116Ru,13,12.63,0.2943,spontaneous fission
+45,72,117,117Rh,14,13.64,0.6074,spontaneous fission
+46,72,118,118Pd,15,14.63,2.741,spontaneous fission
+47,72,119,119Ag,15,15.00,8.656,spontaneous fission
+48,72,120,120Cd,17,16.08,73.29,spontaneous fission
+49,72,121,121In,16,15.46,33.33,spontaneous fission
+50,72,122,122Sn,43,42.76,inf,stock
+51,72,123,123Sb,43,42.63,inf,stock
+52,72,124,124Te,43,42.87,inf,stock
+54,72,126,126Xe,42,41.13,inf,stock
+40,73,113,113Zr,02,1.87,0.02164,spontaneous fission
+41,73,114,114Nb,05,4.28,0.02453,spontaneous fission
+42,73,115,115Mo,08,7.68,0.06564,spontaneous fission
+43,73,116,116Tc,10,9.80,0.08223,spontaneous fission
+44,73,117,117Ru,12,11.72,0.2178,spontaneous fission
+45,73,118,118Rh,14,13.07,0.4068,spontaneous fission
+46,73,119,119Pd,15,14.14,1.327,spontaneous fission
+47,73,120,120Ag,15,14.30,2.193,spontaneous fission
+48,73,121,121Cd,16,15.32,19.48,spontaneous fission
+49,73,122,122In,15,14.49,2.164,spontaneous fission
+50,73,123,123Sn,21,20.16,1.61e+07,spontaneous fission
+51,73,124,124Sb,17,16.60,7.504e+06,spontaneous fission
+52,73,125,125Te,44,43.04,inf,stock
+41,74,115,115Nb,03,2.11,0.03318,spontaneous fission
+42,74,116,116Mo,06,5.23,0.04617,spontaneous fission
+43,74,117,117Tc,09,8.38,0.0642,spontaneous fission
+44,74,118,118Ru,11,10.73,0.1428,spontaneous fission
+45,74,119,119Rh,13,12.39,0.2741,spontaneous fission
+46,74,120,120Pd,14,13.45,0.7098,spontaneous fission
+47,74,121,121Ag,15,14.07,1.121,spontaneous fission
+48,74,122,122Cd,16,15.03,7.56,spontaneous fission
+49,74,123,123In,16,15.00,8.901,spontaneous fission
+50,74,124,124Sn,43,42.86,inf,stock
+51,74,125,125Sb,23,22.31,1.256e+08,spontaneous fission
+52,74,126,126Te,44,43.47,inf,stock
+53,74,127,127I,44,43.47,inf,stock
+54,74,128,128Xe,43,42.47,inf,stock
+56,74,130,130Ba,42,41.21,inf,stock
+42,75,117,117Mo,03,2.76,0.03174,spontaneous fission
+43,75,118,118Tc,07,6.95,0.04328,spontaneous fission
+44,75,119,119Ru,10,9.63,0.1003,spontaneous fission
+45,75,120,120Rh,12,11.22,0.187,spontaneous fission
+46,75,121,121Pd,13,12.70,0.4184,spontaneous fission
+47,75,122,122Ag,14,13.36,0.7632,spontaneous fission
+48,75,123,123Cd,15,14.16,3.03,spontaneous fission
+49,75,124,124In,15,14.75,4.501,spontaneous fission
+50,75,125,125Sn,20,19.59,1.201e+06,spontaneous fission
+51,75,126,126Sb,19,18.60,1.539e+06,spontaneous fission
+52,75,127,127Te,20,19.74,4.856e+04,spontaneous fission
+54,75,129,129Xe,44,43.61,inf,stock
+42,76,118,118Mo,01,0.44,0.0303,spontaneous fission
+43,76,119,119Tc,05,4.51,0.03174,spontaneous fission
+44,76,120,120Ru,08,7.76,0.06492,spontaneous fission
+45,76,121,121Rh,10,9.94,0.1068,spontaneous fission
+46,76,122,122Pd,12,11.87,0.2784,spontaneous fission
+47,76,123,123Ag,14,13.06,0.4242,spontaneous fission
+48,76,124,124Cd,15,14.23,1.803,spontaneous fission
+49,76,125,125In,15,14.63,3.405,spontaneous fission
+50,76,126,126Sn,28,27.88,1.047e+13,spontaneous fission
+51,76,127,127Sb,21,20.74,4.799e+05,spontaneous fission
+52,76,128,128Te,44,43.70,1.024e+32,stock
+53,76,129,129I,31,30.55,7.349e+14,spontaneous fission
+54,76,130,130Xe,43,42.80,inf,stock
+56,76,132,132Ba,42,41.17,inf,stock
+43,77,120,120Tc,03,2.19,0.0303,spontaneous fission
+44,77,121,121Ru,06,5.27,0.04184,spontaneous fission
+45,77,122,122Rh,09,8.62,0.07358,spontaneous fission
+46,77,123,123Pd,11,10.81,0.1558,spontaneous fission
+47,77,124,124Ag,13,12.19,0.2567,spontaneous fission
+48,77,125,125Cd,14,13.11,0.981,spontaneous fission
+49,77,126,126In,15,14.80,2.207,spontaneous fission
+50,77,127,127Sn,19,18.81,1.091e+04,spontaneous fission
+51,77,128,128Sb,21,20.01,4.7e+04,spontaneous fission
+52,77,129,129Te,20,19.40,6025,spontaneous fission
+53,77,130,130I,12,11.18,6.419e+04,spontaneous fission
+54,77,131,131Xe,44,43.51,inf,stock
+44,78,122,122Ru,03,2.91,0.03607,spontaneous fission
+45,78,123,123Rh,07,6.24,0.06059,spontaneous fission
+46,78,124,124Pd,10,9.69,0.127,spontaneous fission
+47,78,125,125Ag,12,11.51,0.2308,spontaneous fission
+48,78,126,126Cd,14,13.72,0.7387,spontaneous fission
+49,78,127,127In,15,14.77,1.567,spontaneous fission
+50,78,128,128Sn,20,19.03,5113,spontaneous fission
+51,78,129,129Sb,20,19.89,2.268e+04,spontaneous fission
+52,78,130,130Te,44,43.73,3.602e+28,stock
+53,78,131,131I,23,22.41,1e+06,spontaneous fission
+54,78,132,132Xe,44,43.62,inf,stock
+55,78,133,133Cs,44,43.08,inf,stock
+56,78,134,134Ba,43,42.55,inf,stock
+58,78,136,136Ce,41,40.84,inf,stock
+44,79,123,123Ru,01,0.49,0.02741,spontaneous fission
+45,79,124,124Rh,04,3.79,0.04328,spontaneous fission
+46,79,125,125Pd,08,7.22,0.08656,spontaneous fission
+47,79,126,126Ag,11,10.66,0.07502,spontaneous fission
+48,79,127,127Cd,14,13.16,0.6925,spontaneous fission
+49,79,128,128In,15,14.15,1.177,spontaneous fission
+50,79,129,129Sn,18,17.46,193,spontaneous fission
+51,79,130,130Sb,20,19.45,3419,spontaneous fission
+52,79,131,131Te,20,19.72,2164,spontaneous fission
+53,79,132,132I,21,20.65,1.192e+04,spontaneous fission
+54,79,133,133Xe,23,22.54,6.541e+05,spontaneous fission
+55,79,134,134Cs,17,16.92,9.402e+07,spontaneous fission
+56,79,135,135Ba,43,42.98,inf,stock
+45,80,125,125Rh,02,1.44,0.03823,spontaneous fission
+46,80,126,126Pd,05,4.83,0.07011,spontaneous fission
+47,80,127,127Ag,10,9.77,0.1284,spontaneous fission
+48,80,128,128Cd,11,10.86,0.3549,spontaneous fission
+49,80,129,129In,15,14.56,0.8223,spontaneous fission
+50,80,130,130Sn,19,18.07,322,spontaneous fission
+51,80,131,131Sb,20,19.71,1994,spontaneous fission
+52,80,132,132Te,23,22.17,3.994e+05,spontaneous fission
+53,80,133,133I,22,21.75,1.082e+05,spontaneous fission
+54,80,134,134Xe,44,43.20,inf,stock
+55,80,135,135Cs,31,30.48,6.056e+13,spontaneous fission
+56,80,136,136Ba,44,43.06,inf,stock
+58,80,138,138Ce,41,40.97,inf,stock
+46,81,127,127Pd,03,2.43,0.05482,spontaneous fission
+48,81,129,129Cd,11,10.38,0.2121,spontaneous fission
+49,81,130,130In,15,14.12,0.3939,spontaneous fission
+50,81,131,131Sn,18,17.65,80.79,spontaneous fission
+51,81,132,132Sb,19,18.78,241.5,spontaneous fission
+52,81,133,133Te,20,19.63,1082,spontaneous fission
+53,81,134,134I,21,20.38,4544,spontaneous fission
+54,81,135,135Xe,22,21.38,4.747e+04,spontaneous fission
+55,81,136,136Cs,19,18.41,1.622e+06,spontaneous fission
+56,81,137,137Ba,44,43.22,inf,stock
+57,81,138,138La,41,40.11,4.69e+18,stock
+46,82,128,128Pd,01,0.09,0.05049,spontaneous fission
+47,82,129,129Ag,05,4.86,0.07199,spontaneous fission
+48,82,130,130Cd,12,11.34,0.1829,spontaneous fission
+49,82,131,131In,15,14.52,0.3773,spontaneous fission
+50,82,132,132Sn,18,17.90,57.27,spontaneous fission
+51,82,133,133Sb,19,18.91,202.6,spontaneous fission
+52,82,134,134Te,21,20.27,3618,spontaneous fission
+53,82,135,135I,22,21.23,3.417e+04,spontaneous fission
+54,82,136,136Xe,44,43.13,9.926e+28,stock
+55,82,137,137Cs,26,25.81,1.368e+09,spontaneous fission
+56,82,138,138Ba,45,44.02,inf,stock
+57,82,139,139La,44,43.16,inf,stock
+58,82,140,140Ce,44,43.52,inf,stock
+59,82,141,141Pr,43,42.74,inf,stock
+60,82,142,142Nd,43,42.87,inf,stock
+62,82,144,144Sm,42,41.41,inf,stock
+47,83,130,130Ag,06,5.21,0.05857,spontaneous fission
+48,83,131,131Cd,13,12.39,0.1414,spontaneous fission
+49,83,132,132In,15,14.29,0.2917,spontaneous fission
+50,83,133,133Sn,17,16.12,1.976,spontaneous fission
+51,83,134,134Sb,16,15.77,0.9724,spontaneous fission
+52,83,135,135Te,19,18.06,27.41,spontaneous fission
+53,83,136,136I,19,18.66,120.3,spontaneous fission
+54,83,137,137Xe,20,19.19,330.5,spontaneous fission
+55,83,138,138Cs,21,20.14,2900,spontaneous fission
+56,83,139,139Ba,21,20.52,7179,spontaneous fission
+57,83,140,140La,22,21.99,2.092e+05,spontaneous fission
+58,83,141,141Ce,24,23.27,4.052e+06,spontaneous fission
+60,83,143,143Nd,43,42.52,inf,stock
+47,84,131,131Ag,03,2.85,0.05049,spontaneous fission
+48,84,132,132Cd,12,11.21,0.1212,spontaneous fission
+49,84,133,133In,14,13.32,0.2352,spontaneous fission
+50,84,134,134Sn,16,15.27,1.342,spontaneous fission
+51,84,135,135Sb,17,16.34,2.406,spontaneous fission
+52,84,136,136Te,18,17.91,25.43,spontaneous fission
+53,84,137,137I,19,18.18,34.81,spontaneous fission
+54,84,138,138Xe,20,19.76,1224,spontaneous fission
+55,84,139,139Cs,20,19.56,802.4,spontaneous fission
+56,84,140,140Ba,23,22.87,1.59e+06,spontaneous fission
+57,84,141,141La,21,20.97,2.036e+04,spontaneous fission
+58,84,142,142Ce,43,42.61,inf,stock
+59,84,143,143Pr,23,22.79,1.691e+06,spontaneous fission
+60,84,144,144Nd,43,42.81,1.043e+23,stock
+47,85,132,132Ag,01,0.48,0.04328,spontaneous fission
+48,85,133,133Cd,09,8.77,0.088,spontaneous fission
+49,85,134,134In,12,11.93,0.1962,spontaneous fission
+50,85,135,135Sn,15,14.10,0.743,spontaneous fission
+51,85,136,136Sb,16,15.52,1.332,spontaneous fission
+52,85,137,137Te,17,16.67,3.592,spontaneous fission
+53,85,138,138I,18,17.45,9.031,spontaneous fission
+54,85,139,139Xe,19,18.40,57.25,spontaneous fission
+55,85,140,140Cs,19,18.63,91.9,spontaneous fission
+56,85,141,141Ba,20,19.87,1581,spontaneous fission
+57,85,142,142La,21,20.48,7886,spontaneous fission
+58,85,143,143Ce,22,21.80,1.716e+05,spontaneous fission
+59,85,144,144Pr,20,19.74,1496,spontaneous fission
+60,85,145,145Nd,43,42.35,inf,stock
+62,85,147,147Sm,43,42.10,4.854e+18,stock
+48,86,134,134Cd,07,6.49,0.09378,spontaneous fission
+49,86,135,135In,11,10.28,0.1486,spontaneous fission
+50,86,136,136Sn,13,12.85,0.5122,spontaneous fission
+51,86,137,137Sb,15,14.49,0.717,spontaneous fission
+52,86,138,138Te,17,16.05,2.106,spontaneous fission
+53,86,139,139I,17,16.82,3.289,spontaneous fission
+54,86,140,140Xe,18,17.89,19.62,spontaneous fission
+55,86,141,141Cs,19,18.21,35.84,spontaneous fission
+56,86,142,142Ba,20,19.55,917.6,spontaneous fission
+57,86,143,143La,20,19.65,1229,spontaneous fission
+58,86,144,144Ce,25,24.11,3.551e+07,spontaneous fission
+59,86,145,145Pr,21,20.97,3.108e+04,spontaneous fission
+60,86,146,146Nd,43,42.67,inf,stock
+61,86,147,147Pm,25,24.40,1.194e+08,spontaneous fission
+62,86,148,148Sm,42,41.98,2.868e+23,stock
+48,87,135,135Cd,04,3.93,0.05067,spontaneous fission
+49,87,136,136In,08,7.90,0.1241,spontaneous fission
+50,87,137,137Sn,12,11.33,0.3592,spontaneous fission
+51,87,138,138Sb,14,13.30,0.4804,spontaneous fission
+52,87,139,139Te,16,15.05,1.045,spontaneous fission
+53,87,140,140I,16,15.81,0.8483,spontaneous fission
+54,87,141,141Xe,17,16.82,2.496,spontaneous fission
+55,87,142,142Cs,17,16.92,2.434,spontaneous fission
+56,87,143,143Ba,18,17.88,20.92,spontaneous fission
+57,87,144,144La,19,18.36,63.48,spontaneous fission
+58,87,145,145Ce,19,18.90,260.6,spontaneous fission
+59,87,146,146Pr,20,19.77,2085,spontaneous fission
+60,87,147,147Nd,23,22.46,1.369e+06,spontaneous fission
+61,87,148,148Pm,12,11.77,6.691e+05,spontaneous fission
+62,87,149,149Sm,43,42.07,inf,stock
+48,88,136,136Cd,02,1.85,0.08473,spontaneous fission
+49,88,137,137In,06,5.51,0.101,spontaneous fission
+50,88,138,138Sn,09,8.80,0.2135,spontaneous fission
+51,88,139,139Sb,12,11.89,0.2626,spontaneous fission
+52,88,140,140Te,14,13.93,0.5064,spontaneous fission
+53,88,141,141I,16,15.22,0.6059,spontaneous fission
+54,88,142,142Xe,17,16.37,1.775,spontaneous fission
+55,88,143,143Cs,17,16.85,2.6,spontaneous fission
+56,88,144,144Ba,18,17.78,16.92,spontaneous fission
+57,88,145,145La,19,18.03,35.78,spontaneous fission
+58,88,146,146Ce,20,19.51,1168,spontaneous fission
+59,88,147,147Pr,20,19.38,1159,spontaneous fission
+60,88,148,148Nd,43,42.19,inf,stock
+61,88,149,149Pm,22,21.56,2.757e+05,spontaneous fission
+62,88,150,150Sm,42,41.79,inf,stock
+63,88,151,151Eu,43,42.18,2.094e+26,stock
+64,88,152,152Gd,41,40.33,4.917e+21,stock
+49,89,138,138In,03,2.65,0.02758,spontaneous fission
+50,89,139,139Sn,07,6.41,0.1731,spontaneous fission
+51,89,140,140Sb,10,9.56,0.2453,spontaneous fission
+52,89,141,141Te,13,12.61,0.2784,spontaneous fission
+53,89,142,142I,15,14.11,0.339,spontaneous fission
+54,89,143,143Xe,16,15.50,0.7372,spontaneous fission
+55,89,144,144Cs,17,16.21,1.434,spontaneous fission
+56,89,145,145Ba,18,17.20,6.218,spontaneous fission
+57,89,146,146La,18,17.49,14.28,spontaneous fission
+58,89,147,147Ce,19,18.23,81.37,spontaneous fission
+59,89,148,148Pr,17,16.13,198.2,spontaneous fission
+60,89,149,149Nd,21,20.07,8975,spontaneous fission
+61,89,150,150Pm,14,13.96,1.401e+04,spontaneous fission
+62,89,151,151Sm,26,25.44,4.307e+09,spontaneous fission
+49,90,139,139In,01,0.54,0.04332,spontaneous fission
+50,90,140,140Sn,04,3.73,0.07213,spontaneous fission
+51,90,141,141Sb,08,7.04,0.1486,spontaneous fission
+52,90,142,142Te,12,11.20,0.2121,spontaneous fission
+53,90,143,143I,14,13.09,0.2626,spontaneous fission
+54,90,144,144Xe,15,14.79,0.5598,spontaneous fission
+55,90,145,145Cs,16,15.74,0.8396,spontaneous fission
+56,90,146,146Ba,17,16.76,3.102,spontaneous fission
+57,90,147,147La,18,17.05,5.808,spontaneous fission
+58,90,148,148Ce,19,18.17,81.95,spontaneous fission
+59,90,149,149Pr,19,18.41,195.6,spontaneous fission
+60,90,150,150Nd,43,42.18,4.234e+26,stock
+61,90,151,151Pm,21,20.97,1.475e+05,spontaneous fission
+62,90,152,152Sm,43,42.35,inf,stock
+63,90,153,153Eu,43,42.22,inf,stock
+64,90,154,154Gd,42,41.37,inf,stock
+66,90,156,156Dy,40,39.86,inf,stock
+50,91,141,141Sn,02,1.30,0.05336,spontaneous fission
+51,91,142,142Sb,05,4.63,0.1154,spontaneous fission
+52,91,143,143Te,09,8.81,0.1731,spontaneous fission
+53,91,144,144I,12,11.57,0.1356,spontaneous fission
+54,91,145,145Xe,14,13.54,0.2712,spontaneous fission
+55,91,146,146Cs,15,14.88,0.464,spontaneous fission
+56,91,147,147Ba,16,15.95,1.288,spontaneous fission
+57,91,148,148La,17,16.43,2.04,spontaneous fission
+58,91,149,149Ce,17,16.96,7.127,spontaneous fission
+59,91,150,150Pr,17,16.96,8.93,spontaneous fission
+60,91,151,151Nd,19,18.83,1077,spontaneous fission
+61,91,152,152Pm,19,18.19,356.6,spontaneous fission
+62,91,153,153Sm,21,20.84,2.404e+05,spontaneous fission
+63,91,154,154Eu,16,15.76,3.912e+08,spontaneous fission
+64,91,155,155Gd,43,42.20,inf,stock
+51,92,143,143Sb,03,2.09,0.06601,spontaneous fission
+52,92,144,144Te,07,6.40,0.1342,spontaneous fission
+53,92,145,145I,10,9.25,0.1294,spontaneous fission
+54,92,146,146Xe,13,12.41,0.2106,spontaneous fission
+55,92,147,147Cs,14,13.93,0.3325,spontaneous fission
+56,92,148,148Ba,16,15.36,0.8945,spontaneous fission
+57,92,149,149La,17,16.02,1.545,spontaneous fission
+58,92,150,150Ce,17,16.90,8.728,spontaneous fission
+59,92,151,151Pr,18,17.23,27.27,spontaneous fission
+60,92,152,152Nd,19,18.63,986.8,spontaneous fission
+61,92,153,153Pm,19,18.11,454.4,spontaneous fission
+62,92,154,154Sm,43,42.28,inf,stock
+63,92,155,155Eu,24,23.33,2.159e+08,spontaneous fission
+64,92,156,156Gd,43,42.34,inf,stock
+66,92,158,158Dy,41,40.09,inf,stock
+52,93,145,145Te,05,4.00,0.1082,spontaneous fission
+53,93,146,146I,07,6.97,0.1356,spontaneous fission
+54,93,147,147Xe,11,10.73,0.127,spontaneous fission
+55,93,148,148Cs,13,12.70,0.219,spontaneous fission
+56,93,149,149Ba,15,14.30,0.5035,spontaneous fission
+57,93,150,150La,16,15.17,0.7271,spontaneous fission
+58,93,151,151Ce,17,16.04,2.539,spontaneous fission
+59,93,152,152Pr,17,16.32,5.15,spontaneous fission
+60,93,153,153Nd,18,17.11,45.59,spontaneous fission
+61,93,154,154Pm,16,15.72,232,spontaneous fission
+62,93,155,155Sm,19,18.28,1920,spontaneous fission
+63,93,156,156Eu,21,20.99,1.893e+06,spontaneous fission
+64,93,157,157Gd,43,42.23,inf,stock
+52,94,146,146Te,02,1.83,0.1428,spontaneous fission
+53,94,147,147I,05,4.47,0.08656,spontaneous fission
+54,94,148,148Xe,09,8.42,0.1226,spontaneous fission
+55,94,149,149Cs,12,11.33,0.162,spontaneous fission
+56,94,150,150Ba,14,13.27,0.3722,spontaneous fission
+57,94,151,151La,15,14.48,0.6709,spontaneous fission
+58,94,152,152Ce,16,15.60,2.049,spontaneous fission
+59,94,153,153Pr,17,16.15,6.175,spontaneous fission
+60,94,154,154Nd,17,16.83,37.37,spontaneous fission
+61,94,155,155Pm,17,16.77,59.87,spontaneous fission
+62,94,156,156Sm,20,19.40,4.882e+04,spontaneous fission
+63,94,157,157Eu,20,19.32,7.884e+04,spontaneous fission
+64,94,158,158Gd,43,42.43,inf,stock
+65,94,159,159Tb,43,42.29,inf,stock
+66,94,160,160Dy,42,41.48,inf,stock
+68,94,162,162Er,41,40.06,inf,stock
+53,95,148,148I,02,1.87,0.04299,spontaneous fission
+54,95,149,149Xe,06,5.89,0.07213,spontaneous fission
+55,95,150,150Cs,10,9.64,0.1169,spontaneous fission
+56,95,151,151Ba,12,11.81,0.2409,spontaneous fission
+57,95,152,152La,14,13.37,0.4141,spontaneous fission
+58,95,153,153Ce,15,14.73,1.248,spontaneous fission
+59,95,154,154Pr,16,15.48,3.318,spontaneous fission
+60,95,155,155Nd,17,16.05,12.84,spontaneous fission
+61,95,156,156Pm,17,16.30,39.53,spontaneous fission
+62,95,157,157Sm,18,17.27,695.1,spontaneous fission
+63,95,158,158Eu,18,17.73,3973,spontaneous fission
+64,95,159,159Gd,19,18.80,9.597e+04,spontaneous fission
+65,95,160,160Tb,14,13.48,9.012e+06,spontaneous fission
+66,95,161,161Dy,43,42.39,inf,stock
+54,96,150,150Xe,04,3.49,0.05771,spontaneous fission
+55,96,151,151Cs,08,7.77,0.08512,spontaneous fission
+56,96,152,152Ba,11,10.41,0.2005,spontaneous fission
+57,96,153,153La,13,12.27,0.3535,spontaneous fission
+58,96,154,154Ce,14,13.92,1.042,spontaneous fission
+59,96,155,155Pr,15,14.75,2.121,spontaneous fission
+60,96,156,156Nd,16,15.44,7.3,spontaneous fission
+61,96,157,157Pm,16,15.59,15.23,spontaneous fission
+62,96,158,158Sm,17,16.79,458.8,spontaneous fission
+63,96,159,159Eu,18,17.01,1567,spontaneous fission
+64,96,160,160Gd,43,42.37,inf,stock
+65,96,161,161Tb,19,18.91,8.661e+05,spontaneous fission
+66,96,162,162Dy,43,42.52,inf,stock
+68,96,164,164Er,42,41.12,inf,stock
+54,97,151,151Xe,02,1.36,0.08631,spontaneous fission
+55,97,152,152Cs,05,4.93,0.02453,spontaneous fission
+56,97,153,153Ba,09,8.65,0.163,spontaneous fission
+57,97,154,154La,11,10.75,0.2323,spontaneous fission
+58,97,155,155Ce,13,12.45,0.4516,spontaneous fission
+59,97,156,156Pr,14,13.41,0.6406,spontaneous fission
+60,97,157,157Nd,15,14.27,1.659,spontaneous fission
+61,97,158,158Pm,15,14.88,6.925,spontaneous fission
+62,97,159,159Sm,16,15.02,16.4,spontaneous fission
+63,97,160,160Eu,16,15.20,61.46,spontaneous fission
+64,97,161,161Gd,16,15.47,315.6,spontaneous fission
+65,97,162,162Tb,16,15.45,657.9,spontaneous fission
+66,97,163,163Dy,43,42.51,inf,stock
+55,98,153,153Cs,04,3.27,0.1075,spontaneous fission
+56,98,154,154Ba,07,6.02,0.07646,spontaneous fission
+57,98,155,155La,10,9.02,0.1457,spontaneous fission
+58,98,156,156Ce,12,11.11,0.3361,spontaneous fission
+59,98,157,157Pr,13,12.38,0.4429,spontaneous fission
+60,98,158,158Nd,14,13.52,1.169,spontaneous fission
+61,98,159,159Pm,14,13.93,2.15,spontaneous fission
+62,98,160,160Sm,15,14.52,13.85,spontaneous fission
+63,98,161,161Eu,15,14.54,37.8,spontaneous fission
+64,98,162,162Gd,16,15.49,727.1,spontaneous fission
+65,98,163,163Tb,16,15.50,1688,spontaneous fission
+66,98,164,164Dy,43,42.56,inf,stock
+67,98,165,165Ho,43,42.46,inf,stock
+68,98,166,166Er,43,42.44,inf,stock
+70,98,168,168Yb,40,40.00,inf,stock
+55,99,154,154Cs,01,0.60,0.0456,spontaneous fission
+56,99,155,155Ba,04,3.97,0.1347,spontaneous fission
+57,99,156,156La,07,6.64,0.1212,spontaneous fission
+58,99,157,157Ce,10,9.51,0.2525,spontaneous fission
+59,99,158,158Pr,11,10.99,0.2611,spontaneous fission
+60,99,159,159Nd,13,12.42,0.7213,spontaneous fission
+61,99,160,160Pm,13,12.90,1.046,spontaneous fission
+62,99,161,161Sm,14,13.69,6.925,spontaneous fission
+63,99,162,162Eu,14,13.78,14.43,spontaneous fission
+64,99,163,163Gd,15,14.27,98.1,spontaneous fission
+65,99,164,164Tb,15,14.32,259.7,spontaneous fission
+66,99,165,165Dy,16,15.60,1.211e+04,spontaneous fission
+67,99,166,166Ho,17,16.25,1.393e+05,spontaneous fission
+68,99,167,167Er,43,42.27,inf,stock
+56,100,156,156Ba,02,1.93,0.2453,spontaneous fission
+57,100,157,157La,04,3.89,0.04328,spontaneous fission
+58,100,158,158Ce,07,6.96,0.1428,spontaneous fission
+59,100,159,159Pr,10,9.57,0.1933,spontaneous fission
+60,100,160,160Nd,12,11.30,0.6333,spontaneous fission
+61,100,161,161Pm,13,12.27,1.515,spontaneous fission
+62,100,162,162Sm,13,12.97,3.895,spontaneous fission
+63,100,163,163Eu,14,13.27,11.11,spontaneous fission
+64,100,164,164Gd,14,13.71,64.92,spontaneous fission
+65,100,165,165Tb,14,13.78,182.6,spontaneous fission
+66,100,166,166Dy,17,16.73,4.238e+05,spontaneous fission
+67,100,167,167Ho,15,14.89,1.61e+04,spontaneous fission
+68,100,168,168Er,43,42.34,inf,stock
+69,100,169,169Tm,43,42.09,inf,stock
+70,100,170,170Yb,42,41.38,inf,stock
+57,101,158,158La,02,1.78,0.06759,spontaneous fission
+58,101,159,159Ce,05,4.84,0.2157,spontaneous fission
+59,101,160,160Pr,08,7.37,0.2453,spontaneous fission
+60,101,161,161Nd,10,9.62,0.3102,spontaneous fission
+61,101,162,162Pm,12,11.07,0.9089,spontaneous fission
+62,101,163,163Sm,12,11.95,1.875,spontaneous fission
+63,101,164,164Eu,13,12.49,6.002,spontaneous fission
+64,101,165,165Gd,13,12.72,16.74,spontaneous fission
+65,101,166,166Tb,13,12.70,39.1,spontaneous fission
+66,101,167,167Dy,14,13.41,536.7,spontaneous fission
+67,101,168,168Ho,13,12.65,258.8,spontaneous fission
+68,101,169,169Er,16,15.85,1.171e+06,spontaneous fission
+70,101,171,171Yb,43,42.06,inf,stock
+58,102,160,160Ce,03,2.82,0.4148,spontaneous fission
+59,102,161,161Pr,05,4.79,0.1298,spontaneous fission
+60,102,162,162Nd,08,7.48,0.4472,spontaneous fission
+61,102,163,163Pm,10,9.62,0.3679,spontaneous fission
+62,102,164,164Sm,12,11.21,2.063,spontaneous fission
+63,102,165,165Eu,12,11.70,3.65,spontaneous fission
+64,102,166,166Gd,12,11.90,7.358,spontaneous fission
+65,102,167,167Tb,13,12.11,27.27,spontaneous fission
+66,102,168,168Dy,14,13.11,753.1,spontaneous fission
+67,102,169,169Ho,13,12.39,408.6,spontaneous fission
+68,102,170,170Er,43,42.09,inf,stock
+69,102,171,171Tm,17,16.75,8.742e+07,spontaneous fission
+70,102,172,172Yb,43,42.24,inf,stock
+72,102,174,174Hf,40,39.91,9.106e+22,stock
+58,103,161,161Ce,01,0.06,0.1416,spontaneous fission
+59,103,162,162Pr,03,2.39,0.102,spontaneous fission
+60,103,163,163Nd,05,4.59,0.1154,spontaneous fission
+61,103,164,164Pm,08,7.39,0.4328,spontaneous fission
+62,103,165,165Sm,10,9.96,1.414,spontaneous fission
+63,103,166,166Eu,11,10.56,1.789,spontaneous fission
+64,103,167,167Gd,12,11.24,6.059,spontaneous fission
+65,103,168,168Tb,12,11.33,13.56,spontaneous fission
+66,103,169,169Dy,12,11.53,56.27,spontaneous fission
+67,103,170,170Ho,10,9.97,238.9,spontaneous fission
+68,103,171,171Er,14,13.40,3.904e+04,spontaneous fission
+69,103,172,172Tm,14,13.78,3.303e+05,spontaneous fission
+70,103,173,173Yb,43,42.11,inf,stock
+59,104,163,163Pr,01,0.33,0.1781,spontaneous fission
+60,104,164,164Nd,04,3.09,0.7304,spontaneous fission
+61,104,165,165Pm,06,5.03,0.3751,spontaneous fission
+62,104,166,166Sm,08,7.57,1.154,spontaneous fission
+63,104,167,167Eu,10,9.72,1.919,spontaneous fission
+64,104,168,168Gd,11,10.44,4.371,spontaneous fission
+65,104,169,169Tb,11,10.54,7.401,spontaneous fission
+66,104,170,170Dy,12,11.17,79.2,spontaneous fission
+67,104,171,171Ho,11,10.69,76.46,spontaneous fission
+68,104,172,172Er,14,13.67,2.56e+05,spontaneous fission
+69,104,173,173Tm,13,12.39,4.28e+04,spontaneous fission
+70,104,174,174Yb,43,42.41,inf,stock
+71,104,175,175Lu,43,42.07,inf,stock
+72,104,176,176Hf,42,41.42,inf,stock
+60,105,165,165Nd,01,0.28,0.2254,spontaneous fission
+61,105,166,166Pm,03,2.35,0.1572,spontaneous fission
+62,105,167,167Sm,05,4.65,0.2741,spontaneous fission
+63,105,168,168Eu,07,6.59,0.2885,spontaneous fission
+64,105,169,169Gd,09,8.92,1.082,spontaneous fission
+65,105,170,170Tb,10,9.08,1.385,spontaneous fission
+66,105,171,171Dy,10,9.52,5.872,spontaneous fission
+67,105,172,172Ho,10,9.82,36.07,spontaneous fission
+68,105,173,173Er,10,9.86,124.1,spontaneous fission
+69,105,174,174Tm,10,9.79,467.4,spontaneous fission
+70,105,175,175Yb,13,12.35,5.217e+05,spontaneous fission
+71,105,176,176Lu,41,40.49,1.685e+18,stock
+72,105,177,177Hf,42,41.97,inf,stock
+61,106,167,167Pm,01,0.31,0.2874,spontaneous fission
+62,106,168,168Sm,03,2.60,0.4905,spontaneous fission
+63,106,169,169Eu,05,4.62,0.6059,spontaneous fission
+64,106,170,170Gd,07,6.37,0.6059,spontaneous fission
+65,106,171,171Tb,09,8.46,1.775,spontaneous fission
+66,106,172,172Dy,09,8.80,4.905,spontaneous fission
+67,106,173,173Ho,09,8.75,10.24,spontaneous fission
+68,106,174,174Er,10,9.56,277,spontaneous fission
+69,106,175,175Tm,10,9.75,1316,spontaneous fission
+70,106,176,176Yb,43,42.02,inf,stock
+72,106,178,178Hf,43,42.14,inf,stock
+74,106,180,180W,40,39.72,7.24e+25,stock
+62,107,169,169Sm,01,0.18,0.3695,spontaneous fission
+63,107,170,170Eu,02,1.93,0.2484,spontaneous fission
+64,107,171,171Gd,04,3.92,0.4328,spontaneous fission
+65,107,172,172Tb,06,5.95,1.096,spontaneous fission
+66,107,173,173Dy,08,7.68,2.063,spontaneous fission
+67,107,174,174Ho,08,7.73,5.338,spontaneous fission
+68,107,175,175Er,09,8.64,103.9,spontaneous fission
+69,107,176,176Tm,07,6.53,160.1,spontaneous fission
+70,107,177,177Yb,07,6.02,9925,spontaneous fission
+72,107,179,179Hf,42,41.84,inf,stock
+64,108,172,172Gd,02,1.35,0.2308,spontaneous fission
+65,108,173,173Tb,04,3.37,0.5771,spontaneous fission
+66,108,174,174Dy,06,5.23,1.443,spontaneous fission
+67,108,175,175Ho,07,6.84,2.712,spontaneous fission
+68,108,176,176Er,06,5.57,17.31,spontaneous fission
+69,108,177,177Tm,05,4.16,137.1,spontaneous fission
+70,108,178,178Yb,04,3.53,6406,spontaneous fission
+72,108,180,180Hf,43,42.25,inf,stock
+73,108,181,181Ta,42,41.83,inf,stock
+74,108,182,182W,43,42.06,inf,stock
+76,108,184,184Os,40,39.64,5.1e+20,stock
+65,109,174,174Tb,01,0.85,0.3462,spontaneous fission
+66,109,175,175Dy,03,2.52,0.5627,spontaneous fission
+67,109,176,176Ho,05,4.26,1.443,spontaneous fission
+68,109,177,177Er,04,3.09,11.54,spontaneous fission
+69,109,178,178Tm,01,0.89,14.43,spontaneous fission
+70,109,179,179Yb,01,0.27,692.5,spontaneous fission
+74,109,183,183W,42,41.79,inf,stock
+66,110,176,176Dy,01,0.27,0.6348,spontaneous fission
+67,110,177,177Ho,02,1.96,1.443,spontaneous fission
+68,110,178,178Er,01,0.49,5.771,spontaneous fission
+74,110,184,184W,43,42.12,inf,stock
+75,110,185,185Re,42,41.80,inf,stock
+76,110,186,186Os,42,41.54,9.106e+22,stock
+76,111,187,187Os,42,41.63,inf,stock
+74,112,186,186W,43,42.09,inf,stock
+75,112,187,187Re,43,42.02,1.894e+18,stock
+76,112,188,188Os,43,42.46,inf,stock
+78,112,190,190Pt,40,39.72,2.199e+19,stock
+76,113,189,189Os,43,42.55,inf,stock
+76,114,190,190Os,43,42.76,inf,stock
+77,114,191,191Ir,43,42.91,inf,stock
+78,114,192,192Pt,42,41.53,inf,stock
+76,116,192,192Os,43,42.95,inf,stock
+77,116,193,193Ir,44,43.13,inf,stock
+78,116,194,194Pt,44,43.16,inf,stock
+80,116,196,196Hg,41,40.22,inf,stock
+78,117,195,195Pt,44,43.17,inf,stock
+78,118,196,196Pt,44,43.04,inf,stock
+79,118,197,197Au,43,42.79,inf,stock
+80,118,198,198Hg,43,42.05,inf,stock
+80,119,199,199Hg,43,42.27,inf,stock
+78,120,198,198Pt,43,42.51,inf,stock
+80,120,200,200Hg,43,42.41,inf,stock
+80,121,201,201Hg,43,42.16,inf,stock
+80,122,202,202Hg,43,42.52,inf,stock
+81,122,203,203Tl,43,42.25,inf,stock
+82,122,204,204Pb,43,42.16,inf,stock
+80,124,204,204Hg,42,41.88,inf,stock
+81,124,205,205Tl,43,42.63,inf,stock
+82,124,206,206Pb,44,43.39,inf,stock
+81,125,206,206Tl,21,20.84,363.7,uranium and thorium series
+82,125,207,207Pb,44,43.36,inf,stock
+80,126,206,206Hg,20,19.29,720.2,uranium and thorium series
+81,126,207,207Tl,26,25.44,412.9,uranium and thorium series
+82,126,208,208Pb,44,43.73,inf,stock
+83,126,209,209Bi,43,42.67,9.152e+26,stock
+84,126,210,210Po,32,31.39,1.725e+07,uranium and thorium series
+81,127,208,208Tl,27,26.21,264.3,uranium and thorium series
+82,127,209,209Pb,21,20.66,1.68e+04,uranium and thorium series
+83,127,210,210Bi,30,29.95,6.247e+05,uranium and thorium series
+84,127,211,211Po,21,20.13,0.7444,uranium and thorium series
+82,128,210,210Pb,34,33.16,1.011e+09,uranium and thorium series
+83,128,211,211Bi,26,25.09,185.2,uranium and thorium series
+84,128,212,212Po,18,17.67,4.247e-07,uranium and thorium series
+81,129,210,210Tl,23,22.53,112.5,uranium and thorium series
+82,129,211,211Pb,27,26.31,3130,uranium and thorium series
+83,129,212,212Bi,28,27.95,5241,uranium and thorium series
+82,130,212,212Pb,29,28.98,5.519e+04,uranium and thorium series
+84,130,214,214Po,21,20.53,0.0002358,uranium and thorium series
+85,130,215,215At,13,12.91,5.338e-05,uranium and thorium series
+83,131,214,214Bi,28,27.39,1723,uranium and thorium series
+84,131,215,215Po,21,20.23,0.002569,uranium and thorium series
+82,132,214,214Pb,28,27.53,2342,uranium and thorium series
+83,132,215,215Bi,20,19.53,659.6,uranium and thorium series
+84,132,216,216Po,24,23.55,0.2077,uranium and thorium series
+85,133,218,218At,21,20.72,1.847,uranium and thorium series
+86,133,219,219Rn,24,23.58,5.713,uranium and thorium series
+84,134,218,218Po,27,26.58,268.1,uranium and thorium series
+85,134,219,219At,19,18.64,80.79,uranium and thorium series
+86,134,220,220Rn,27,26.14,80.21,uranium and thorium series
+88,135,223,223Ra,29,28.97,1.425e+06,uranium and thorium series
+86,136,222,222Rn,30,29.83,4.763e+05,uranium and thorium series
+87,136,223,223Fr,25,24.24,1904,uranium and thorium series
+88,136,224,224Ra,30,29.89,4.527e+05,uranium and thorium series
+90,137,227,227Th,30,29.18,2.33e+06,uranium and thorium series
+88,138,226,226Ra,36,35.02,7.285e+10,uranium and thorium series
+89,138,227,227Ac,32,31.82,9.913e+08,uranium and thorium series
+90,138,228,228Th,33,32.17,8.708e+07,uranium and thorium series
+89,139,228,228Ac,29,28.74,3.194e+04,uranium and thorium series
+88,140,228,228Ra,33,32.65,2.618e+08,uranium and thorium series
+90,140,230,230Th,37,36.69,3.433e+12,uranium and thorium series
+91,140,231,231Pa,35,34.99,1.487e+12,uranium and thorium series
+90,141,231,231Th,28,27.94,1.325e+05,uranium and thorium series
+90,142,232,232Th,43,42.04,6.374e+17,stock
+92,142,234,234U,38,37.20,1.118e+13,uranium and thorium series
+91,143,234,234Pa,27,26.35,157,uranium and thorium series
+92,143,235,235U,40,39.33,3.205e+16,stock
+90,144,234,234Th,31,30.63,3.005e+06,uranium and thorium series
+92,146,238,238U,42,41.46,2.032e+17,stock

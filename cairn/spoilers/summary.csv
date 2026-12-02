@@ -1,0 +1,4 @@
+signal,sender,atoms_held,beam_watts,years,nuclides,max_Z,max_N,top_cell,bytes,sha256,collisions_per_s,neutrons_per_s,fluence_per_cm2,beam_fissions_per_s,thermal_fissions_per_s,spontaneous_fissions_per_s,heavy_atoms,absorption_barns
+A,pilot,1e+54,1e+13,30,3201,101,157,54,39098,3581a220b4388a5884f9fddf34c939d411fa9af132b0fdc52daf2789055c9708,6.24e+22,3.12e+23,8.89e+05,1.89e+14,1.16e+15,7.81e+17,1.45e+51,3.33e+50
+B,works,1e+54,1e+26,3000,3803,112,171,54,39098,515c0288148d94c9d948eaedd9dfb494a0f692bdede709c377c2bc01334bdcf7,6.24e+35,3.12e+36,8.89e+20,1.89e+27,3.93e+28,7.8e+17,1.45e+51,3.33e+50
+C,stack,1e+54,0,0,1148,92,146,54,39098,146c727f17bd062e30a1782f562d08f58aa418e03a3be6c4043e5bcbdd1449d5,0,0,0,0,0,7.81e+17,1.45e+51,3.33e+50
