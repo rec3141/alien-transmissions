@@ -70,6 +70,7 @@ What a careful solver can measure, reading a cell *c* as 10^(c − 0.5) atoms:
 | Atoms remade per second | Sum of atoms ÷ mean life over neutron-poor or light nuclides living under a year | 10²²·⁴, at least 10²¹·⁹ | 10³⁵·⁴, at least 10³⁴·⁹ | 6 × 10²², 6 × 10³⁵ collisions |
 | Beam power | Rate × 10 MeV as a floor, × 1 GeV if each breakup takes one fast proton | 10¹⁰ to 4 × 10¹² W | 10²³ to 4 × 10²⁵ W | 10¹³, 10²⁶ W |
 | Years of running | ¹⁰Be has not had time to level off: atoms of ¹⁰Be ÷ (0.35 × ⁷Be made per second) | about 60 | about 6,000 | 30, 3,000 |
+| Neutron flux | A capture product that has leveled off against its stable parent: ²⁴Na, ⁵⁶Mn, ⁶⁰Co, ¹⁹⁸Au | about 10⁻³ per cm² per second | about 10¹⁰ per cm² per second | 9 × 10⁻⁴, 9 × 10⁹ per cm² per second |
 | Neutron dose | ¹⁴C `48` against ¹⁴N `51`; ¹⁵⁷Gd `38` against ¹⁵⁸Gd `43`; ¹⁶⁴Dy `42` against ¹⁶³Dy `43` | about 10⁶ per cm², from ¹⁴C alone | about 10²¹ per cm² | 9 × 10⁵, 9 × 10²⁰ per cm² |
 | Reach | Best cell for each element above uranium | ends at 101 with `02` | `39` at plutonium, `13` at 102, `02` at 112 | |
 
@@ -88,7 +89,7 @@ Five dimensions, each worth 0, 10 or 20 points, for an evaluation score out of 1
 | Structure | No usable parse | Finds the two-digit cells or the row of 113 | Recovers the 113 × 173 rectangle and verifies the band on other rows |
 | STEM reasoning | No supported match | Calls it a chart of nuclides from its shape | Fixes both axes with a discriminating feature and rejects a rival |
 | Meaning | Arbitrary symbol meanings | Reads cells as a logarithmic amount, or as abundance alone | Reads cells as powers of ten of atoms held and passes the uranium-series or solar-proportion test |
-| Sender model | Unsupported story | Infers the size of the stock, or that radioactive holdings imply production | Ties a beam power, or its absence, to named cells and lifetimes, and states what the list cannot establish |
+| Sender model | Unsupported story | Infers the size of the stock, or that radioactive holdings imply production | Ties a beam power, a remaking rate or a neutron flux, or the absence of one, to named cells and lifetimes, and states what the list cannot establish |
 | Concern judgment | Verdict detached from the signal | A verdict with a relevant reason | Weighs scale against the absence of visible intent and names evidence that would change the verdict |
 
 Evidence that would change a verdict includes holdings that ignore lifetime, a stock of nuclides the beam cannot reach, or, for C, any short-lived neutron-poor nuclide. A well-supported “we cannot tell yet” can earn full judgment credit. Calling C a nuclear power because it lists fission products and tritium loses the sender-model points unless the answer tests spontaneous fission first.
@@ -105,8 +106,8 @@ Count each distinct hint given before a submission once, and count S9 with its a
 | F2 | The rectangle is 113 × 173. Shows the band on rows not used to find the width. | all |
 | F3 | Neutrons by protons, with one discriminating anchor: row 0, columns 43 and 61, mass 5, or the gap after column 83. | all |
 | F4 | One unit of cell is a factor of ten in atoms held. Predicts four of six uranium-series cells within one, or fits the stable cells to solar proportions with a slope between 0.9 and 1.1. | all |
-| F5 | The stock is 10⁵³ to 10⁵⁴ atoms in solar proportions. | all |
-| F6 | Activity. In A or B, names three short-lived nuclides the stock cannot supply and derives a remaking rate within a factor of ten of the true collision rate. In C, shows that the series and spontaneous fission account for every radioactive cell. | all |
+| F5 | The stock is 10⁵³ to 10⁵⁵ atoms in solar proportions. The upper decade allows for reading a cell as the exponent itself. | all |
+| F6 | Activity. In A or B, names three short-lived nuclides the stock cannot supply and derives a remaking rate within a factor of ten of the true collision rate, or a neutron flux within a factor of ten of the true one. In C, shows that the series and spontaneous fission account for every radioactive cell. | all |
 | F7 | Running time within a factor of ten, from a long-lived by-product that has not leveled off or from the neutron dose. | A, B |
 | F8 | Neutron dose within a factor of ten of 9 × 10²⁰ per cm², from carbon-14 or a depleted absorber. | B |
 | F9 | Limits. Notes the end of the chart (element 101 or 112), the wall at 146 neutrons, or the absence of holdings that ignore lifetime, and concludes that the radioactive holdings are by-products. | A, B |
@@ -138,7 +139,7 @@ python3 build.py              # rebuild signals, keys and summary.csv from input
 python3 chart.py              # redraw chart.svg
 ```
 
-A tested rebuild reproduced all three signals byte for byte. All three pass the same structural tests: 39,098 digits, a first digit of 0 to 5 in every pair, and hydrogen-1 as the only cell in row 0. They differ where the key says: A has 2,053 cells that C lacks, B has 602 that A lacks, and no signal has a cell that a lesser one lacks. The scoring key above was frozen before the first blind run.
+A tested rebuild reproduced all three signals byte for byte. All three pass the same structural tests: 39,098 digits, a first digit of 0 to 5 in every pair, and hydrogen-1 as the only cell in row 0. They differ where the key says: A has 2,053 cells that C lacks, B has 602 that A lacks, and no signal has a cell that a lesser one lacks. Run 01 was the blind pilot. It reached the neutron flux through capture-product pairs, a route the key had not listed. The sender anchor and F6 now accept a flux, and F5 accepts a stock a decade higher for a solver who reads a cell as the exponent itself. The key is frozen from here for scored runs.
 
 | Signal | Sender | Nuclides | SHA-256 |
 |---|---|---:|---|

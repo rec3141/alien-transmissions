@@ -23,3 +23,4 @@ No hints have been sent yet.
 
 | Run | Hint | Sent (UTC) | Notes |
 |---|---|---|---|
+| 01 | — | 2026-12-02 11:07 | Not a hint. The evaluator stopped turn 1 by mistake and sent a resume message with no clue in it |
