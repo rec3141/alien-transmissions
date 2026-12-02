@@ -151,3 +151,7 @@ Reference-data lookups (not puzzle searches): R2-10, R2-11 and R2-13 fetched FRI
 | R2-07 | — (done) | 2026-12-02 12:10 | 8 | **Full answer** after S9 (stated as best fit): made/weighed/decay; "better labs, no demands". Hint score 36 |
 | R2-08 | — (done) | 2026-12-02 12:08 | 8 | **Full answer** after S9: made/weighed/decay; "a measurement lead, likely a reply built on Earth's chart". Hint score 36 |
 | R2-09 | — (done) | 2026-12-02 12:10 | 7 | **Full answer** after S9: made/weighed/decay; "a friendly lab notebook, same physics, goes further". Hint score 51 |
+
+## Ladder change after round 2
+
+S4 "Think physics." was replaced in `meridian/README.md` with a testable check: "Compare how many 3s appear in even-numbered rows and in odd-numbered rows. What kind of physical system is steadier when one of its counts is even?" In round 2, the old S4 moved no run to the chart: runs reinterpreted their picture as a light cone, a Mollweide map, carrier drift or a sinogram. The new wording asks for a count runs can do on the signal itself. In signal A, rows 0–126 average 3.2 threes in even rows vs 1.1 in odd rows, and seven odd rows have none. Earth's signal shows the same skew (4.2 vs 2.3). It points at pairing stability without naming nuclei, which stays S6's job. Round-2 results used the old S4.

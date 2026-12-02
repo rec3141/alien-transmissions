@@ -31,7 +31,7 @@ When the agent is stuck, give the earliest hint that helps with an unresolved st
 </details>
 <details><summary>S4</summary>
 
-> Think physics.
+> Compare how many 3s appear in even-numbered rows and in odd-numbered rows. What kind of physical system is steadier when one of its counts is even?
 
 </details>
 <details><summary>S5</summary>
