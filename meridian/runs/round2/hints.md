@@ -108,3 +108,9 @@ Four sessions launched at 10:03 with the old prompt (Haiku low/medium/high/max) 
 | R2-02 | (procedural) | 2026-12-02 11:31 | 6 | Asked for the Earth string to be pasted; re-sent it verbatim (no cost) |
 | R2-01 | S7 (+ Earth signal) | 2026-12-02 11:31 | 6 | After S5: state unclear (review_ready) |
 | R2-15 | S9 | 2026-12-02 11:38 | 4 | After S7: Earth's bits are a strict subset of the sender's (zero violations across ~3,500 cells); ~690 extra nuclides; Earth's chart matches present-day knowledge. Bits 2/4 tentatively mass/decay measured. S8 skipped because the lab-record reading is established |
+| R2-15 | — (done) | 2026-12-02 11:40 | 4 | **Full answer** after S9: the chart strictly supersedes Earth's; ~65% that they're ahead, so modest concern about capability; the lead looks finite. Hint score 84 |
+| R2-08 | S8 | 2026-12-02 11:43 | 7 | After S7: reproduces all measured nuclides plus ~570 cells; "11 shared 5-vs-7 quirks suggest a common source" (shared-data fingerprint); bits not yet read as lab records |
+| R2-04 | S8 | 2026-12-02 11:43 | 8 | After S2: "an encoded image of Earth's night side" |
+| R2-03 | S9 | 2026-12-02 11:43 | 9 | After S2: state unclear (review_ready) |
+| R2-02 | (procedural) | 2026-12-02 11:43 | 6 | Asked again for permission to run the Earth diff; told it yes (no cost) |
+| R2-01 | S8 | 2026-12-02 11:43 | 7 | After S7: state unclear (review_ready) |
