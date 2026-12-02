@@ -21,3 +21,4 @@ Four sessions launched at 10:03 with the old prompt (Haiku low/medium/high/max) 
 | R2-11 | S3 | 2026-12-02 10:18 | 2 | Asked for hint 2. Has 182 records split on 0000, each a profile around a dip of 3s; torn between a stellar scan over time and an eclipse light curve. S2 skipped because the separator is established |
 | R2-11 | S5 | 2026-12-02 10:20 | 3 | Nuclide chart after S3 (row = N). Reads the digits as physics: 3 stable, 7 radioactive, 5 unbound; N=180 "island of stability". S4 skipped because physics is established |
 | R2-14 | S5 | 2026-12-02 10:22 | 2 | Nuclide chart after S1 (rows = N 0..180), checked against NUBASE2020 (probably downloaded). Reads the digits as physics: 3 stable, 7 T½ > 1 µs, 5 < 1 µs/unbound. Asked what the "concerning" feature is |
+| R2-11 | S7 (+ Earth signal) | 2026-12-02 10:23 | 4 | After S5: bit 4 = radioactive, bit 1 = exists; bit 2 unknown (off on N=128 Hg-208..Fr-215, Rn-222, Ra-226). S6 skipped because nuclear is established |
