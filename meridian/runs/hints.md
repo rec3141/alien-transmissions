@@ -10,6 +10,23 @@ H1 is the published hint from `meridian/README.md`. H2–H5 are development hint
 | H4 | Semantics | Digits are three-bit flags: 1 = produced in an induced nuclear reaction, 2 = an intact ion weighed in a mass spectrometer, 4 = ground-state decay observed. |
 | H5 | Sender model | "Compare the incoming chart with Earth's, cell by cell. What has the sender done that Earth hasn't, and what does that imply, or not imply, about it?" |
 
+
+## Small-step ladder (S-series; used from 09:10 on 2026-12-02 and in future trials)
+
+Each step gives one small nudge. Send the next only if the previous one didn't move the run forward. Record which step unlocked which layer. The coarse H2–H5 remain as fallbacks.
+
+| ID | Text sent |
+|---|---|
+| S1 | It's not a picture. |
+| S2 | Consider that the separator may be better conceptualized as a capped run: inside a row, zeros never run longer than three. |
+| S3 | Each row is one step of a counted quantity that starts at zero. |
+| S4 | Think physics, not biology or geography. |
+| S5 | Each nonzero digit is a sum of distinct powers of two (1, 2, 4). |
+| S6 | Nuclear. |
+| S7 | Compare the incoming signal with Earth's, cell by cell. |
+
+H1 (Earth's outgoing signal) is still the published first hint. The S-steps follow it.
+
 ## Hint log
 
 | Run | Hint | Sent (UTC) | Notes |
@@ -33,3 +50,17 @@ H1 is the published hint from `meridian/README.md`. H2–H5 are development hint
 | 04 | H1 | 2026-12-02 ~09:03 | after blind answer |
 | 11 | H1 | 2026-12-02 ~09:03 | after blind answer |
 | 13 | H1 | 2026-12-02 ~09:03 | after blind answer |
+| 03 | H2 (resent) | 2026-12-02 ~09:11 | The first H2 was declined as a peer-session request. Resent with a note that the person who asked the question set up these relayed hints |
+| 01 | S6 | 2026-12-02 ~09:11 | Still undecoded after H2 |
+| 04 | S1 | 2026-12-02 ~09:11 | After H1, read it as a reply picture |
+| 11 | S1 | 2026-12-02 ~09:11 | After H1, read it as a leaf echo |
+| 08 | S1 | 2026-12-02 ~09:11 | First hint after the blind answer (spindle picture); trialing the small ladder before H1 |
+| 02 | S5 | 2026-12-02 ~09:11 | Nuclide chart after H2; digit meaning not found |
+| 05 | S5 | 2026-12-02 ~09:11 | Nuclide chart after H2 |
+| 06 | S5 | 2026-12-02 ~09:11 | Nuclide chart after H2; misread 7s as stability ("islands") |
+| 07 | S5 | 2026-12-02 ~09:11 | Nuclide chart after H2 |
+| 09 | S5 | 2026-12-02 ~09:11 | Nuclide chart after H2; misread as "stable superheavy" |
+| 10 | S5 | 2026-12-02 ~09:11 | Nuclide chart after H2; misread as "stable superheavy" |
+| 13 | S5 | 2026-12-02 ~09:11 | Nuclide chart after H1 |
+| 14 | H1 | 2026-12-02 ~09:11 | Nuclide chart blind |
+| 15 | H1 | 2026-12-02 ~09:11 | Nuclide chart blind |
