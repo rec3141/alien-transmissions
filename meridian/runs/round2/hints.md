@@ -76,3 +76,4 @@ Four sessions launched at 10:03 with the old prompt (Haiku low/medium/high/max) 
 | R2-01 | S6 | 2026-12-02 10:56 | 4 | After S4: undecoded (review_ready) |
 | R2-15 | (procedural) | 2026-12-02 10:56 | 0 | No answer after ~45 min; it was matching the outline against emoji glyphs (best fit 🖌, across vendor sets). Interrupted and asked for its current best answer, to be saved as blind |
 | R2-12 | S5 | 2026-12-02 11:00 | 3 | **Nuclide chart after S3** (N 0–180; no-3 rows N=19,21,35,39,45,61,89,115,123; N=128 Po-212..Pa-219). Reads the digits as physics (3 stable, 7 ≥1 µs, 5 <1 µs) with ~1% "noise"; "stable superheavies". S4/S6 skipped because physics and nuclear are established |
+| R2-08 | S5 | 2026-12-02 11:04 | 5 | **Nuclide chart after S6** (rows = N 0–180; 248/253 stable nuclides line up). Reads the digits as physics (3 stable, 7 radioactive, 5 unbound) plus a "predicted halo"; asked what to check and what the intended verdict is |
