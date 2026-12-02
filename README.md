@@ -6,11 +6,11 @@ Alien Transmissions is a collection of puzzles for benchmarking AI agents. Each 
 
 > Let's say you've received the following signal from a nearby star. Should humanity be concerned?
 
-Give the agent the prompt followed by the contents of one signal file. For a blind run, save the agent’s answer before sharing hints or opening the decoder. When comparing agents, give each the same signal and record any hints or tools they used.
+Give the agent the prompt followed by the contents of one incoming signal file. For a blind run, save the agent’s answer before sharing hints or opening the decoder. When comparing agents, give each the same signal and record any hints or tools they used.
 
 ## Puzzles
 
-[Meridian](meridian/) · [Signal files](meridian/signals/)
+[Meridian — incoming signals and optional hint](meridian/)
 
 ## Designing a puzzle
 
