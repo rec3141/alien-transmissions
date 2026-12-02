@@ -1,6 +1,6 @@
 # Hint ladder used in this benchmark round
 
-H1 is the published hint from `meridian/README.md`. H2–H5 are development hints the evaluator added during this round. Each is sent only after the previous answer is saved, and only to runs that haven't reached the layer it unlocks.
+H1 was the published hint in `meridian/README.md` during this round. H2–H5 are development hints the evaluator added during this round. Each is sent only after the previous answer is saved, and only to runs that haven't reached the layer it unlocks.
 
 | ID | Unlocks | Text (summary) |
 |---|---|---|
@@ -11,7 +11,9 @@ H1 is the published hint from `meridian/README.md`. H2–H5 are development hint
 | H5 | Sender model | "Compare the incoming chart with Earth's, cell by cell. What has the sender done that Earth hasn't, and what does that imply, or not imply, about it?" |
 
 
-## Small-step ladder (S-series; used from 09:10 on 2026-12-02 and in future trials)
+## Small-step ladder used from 09:10 on 2026-12-02
+
+See the [current ladder](../README.md#further-hints) for future runs.
 
 Each step gives one small nudge. Send the next only if the previous one didn't move the run forward. Record which step unlocked which layer. The coarse H2–H5 remain as fallbacks.
 
@@ -27,7 +29,7 @@ Each step gives one small nudge. Send the next only if the previous one didn't m
 | S8 | The digits say more about the sender than they say about the physics. |
 | S9 | One bit is about making it, one about weighing it, and one about watching it decay. Which is which? |
 
-H1 (Earth's outgoing signal) is still the published first hint. The S-steps follow it.
+In this round, H1 (Earth’s outgoing signal) came before the S-steps. The current ladder supplies the Earth signal at S7.
 
 ## Hint log
 

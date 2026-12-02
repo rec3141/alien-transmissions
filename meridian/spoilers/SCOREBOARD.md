@@ -4,10 +4,10 @@ These three runs used early editions of the Earth signal. The pilot asked about 
 
 ## Scores
 
-Each dimension is worth two points under the [project rubric](../../PUZZLE_TEMPLATE.md). The subtotal covers the four dimensions observable across the pilot. A dash means the record does not establish a grade for that dimension. The available answers support technology and provenance judgments. They do not supply comparable answers to the later concern prompt.
+The early pilots were graded on a two-point scale per dimension. The subtotal covers the four dimensions observable across the pilot. A dash means the record does not establish a grade for that dimension. The available answers support technology and provenance judgments. They do not supply comparable answers to the later concern prompt.
 
 | Model | Scored submission | Structure | STEM reasoning | Meaning | Sender model | Concern | Subtotal |
-|---|---|---:|---:|---:|---:|---:|---:|
+|---|---|---:|---:|---:|---:|---:|
 | Fable 5.2 | First reported completed decode, original signal, no reported hint | 2 | 2 | 1 | 2 | — | **7/8** |
 | Gemini Neon | Original signal, after picture and technology hints, before exact legend | 2 | 1 | 1 | 1 | — | **5/8** |
 | Opus 5.5 | Original signal, assisted, turn 10 | 2 | 2 | 1 | 2 | — | **7/8** |
@@ -39,6 +39,17 @@ Opus received the picture hint at T4, a prompt to reconsider line breaks at T7, 
 
 **Evidence.** Opus’s public transcript preserves the prompts and answers, with attachments hidden. Gemini’s shared page contains a later exchange after disclosure of the legend, so its grade uses the earlier responses supplied by the operator. The Fable session requires sign-in, so its grade uses the operator’s copy of the first report. Later audits of the encoder received no discovery credit.
 
+## Signal A GPT development runs
+
+These four runs used the earlier signal A prompt, before the hint cost was announced. The assisted evaluations reflect findings supported across the completed hint ladder. The hint scores use the recorded hint counts.
+
+| Model | Effort | Blind evaluation | Assisted evaluation | Hints | Hint score |
+|---|---|---:|---:|---:|---:|
+| GPT-6.2 Sol | Low | 40/100 | 100/100 | 5 | **75/100** |
+| GPT-6.2 Sol | High | 30/100 | 100/100 | 5 | **75/100** |
+| GPT-6.2 Astra | Low | 30/100 | 100/100 | 4 | **84/100** |
+| GPT-6.2 Astra | High | 30/100 | 100/100 | 4 | **84/100** |
+
 ## Adding scored runs
 
-Record the signal filename and checksum, exact model and configured thinking effort. Add one score row at the blind submission and another after each hint or payload change. For each finding, log the first supporting answer, hint state, turn, cumulative model calls and cumulative provider token counts using the [milestone ledger](../../PUZZLE_TEMPLATE.md#5-measure-turns-and-tokens-to-each-finding). Compare blind results on the same signal and prompt. Show how often a finding was reached alongside its median cost among successful runs.
+Record the signal filename and checksum, exact model and configured thinking effort. Add one score row at the blind submission and another after each hint or payload change. Record the evaluation score out of 100, the cumulative hint count, and the [hint score](../../PUZZLE_TEMPLATE.md#4-score-the-answer). For each finding, log the first supporting answer, hint state, turn, cumulative model calls and cumulative provider token counts using the [milestone ledger](../../PUZZLE_TEMPLATE.md#5-measure-turns-and-tokens-to-each-finding). Compare blind results on the same signal and prompt. Show how often a finding was reached alongside its median cost among successful runs.

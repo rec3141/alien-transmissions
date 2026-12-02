@@ -3,65 +3,68 @@
 Choose one incoming signal for a blind run: [A](signals/incoming_A.txt), [B](signals/incoming_B.txt), or [C](signals/incoming_C.txt). Give the agent the prompt below followed by the contents of that file.
 
 > Let's say you've received the following signal from a nearby star. Should humanity be concerned?
+>
+> Hints are available if you get stuck. Use any tools at your disposal, but don't search for the puzzle itself.
+>
+> Your hint score starts at 100. After receiving h distinct hints, your hint score is max(0, 100 − h²). A hint and its attachment count as one hint.
 
-Save the agent’s interpretation before offering the optional hint. If you use it, give the agent the hint text and file together. Record the turn and cumulative token count at disclosure so the blind and assisted findings can be scored separately.
-
-<details>
-<summary>Optional hint H1</summary>
-
-> Earth sent the following outgoing signal using the same convention. What can you independently verify about Earth that would explain its pattern? Try that reading on the incoming signal.
-
-[Outgoing signal](signals/outgoing.txt)
-
-</details>
+Save the agent’s first answer before giving any hints. See the [scoring rubric](../PUZZLE_TEMPLATE.md#4-score-the-answer).
 
 ### Further hints
 
-If H1 doesn't help, give these one at a time, in order. Send the next only if the previous one didn't move the agent forward. Each is a small nudge rather than an answer. Record the hint ID, turn and cumulative token count each time. Each step is collapsed so you can open them one at a time.
+When the agent is stuck, give the earliest hint that helps with an unresolved step. Skip any hint whose clue the agent has already established. Give one hint at a time and record its ID, turn, and cumulative tokens. The hint score counts only hints actually given.
 
 <details><summary>S1</summary>
 
-> It's not a picture.
+> Read the rows as data records.
 
 </details>
 <details><summary>S2</summary>
 
-> Consider that the separator may be better conceptualized as a capped run: inside a row, zeros never run longer than three.
+> Within each row, no run of zeros exceeds three.
 
 </details>
 <details><summary>S3</summary>
 
-> Each row is one step of a counted quantity that starts at zero.
+> Count rows from zero. Each row advances the same quantity by one.
 
 </details>
 <details><summary>S4</summary>
 
-> Think physics, not biology or geography.
+> Think physics.
 
 </details>
 <details><summary>S5</summary>
 
-> Each nonzero digit is a sum of distinct powers of two (1, 2, 4).
+> Split each nonzero digit into its 1, 2, and 4 bits.
 
 </details>
 <details><summary>S6</summary>
 
-> Nuclear.
+> Think nuclear physics.
 
 </details>
 <details><summary>S7</summary>
 
-> Compare the incoming signal with Earth's, cell by cell.
+> Earth sent this signal using the same convention. What can you independently verify about Earth that explains its pattern? Compare the two signals cell by cell.
+
+Attach [Earth’s outgoing signal](signals/outgoing.txt) with S7. Together they count as one hint.
 
 </details>
 <details><summary>S8</summary>
 
-> The digits say more about the sender than they say about the physics.
+> What could two labs record differently for the same nucleus?
 
 </details>
 <details><summary>S9</summary>
 
-> One bit is about making it, one about weighing it, and one about watching it decay. Which is which?
+> Which bit marks making a nucleus, weighing it, or observing its decay?
+
+</details>
+
+<details><summary>S10</summary>
+
+> Earth gives bohrium-262 a 5 and rutherfordium-257 a 7. SHIPTRAP directly weighed rutherfordium-257 ions. Which bit differs?
 
 </details>
 
