@@ -21,3 +21,6 @@ Launched 20:31 UTC on 2026-12-02. See PROTOCOL-BDM.md. The u column is the run's
 | R3B-fable-med | 9 | 8 | 1 | 0.816489 | 0.816 | won | 3.577 | 20:45 | Ceiling bid on S9 |
 | R3B-opus-med | 3 | 2 | 1 | 0.379897 | 0.380 | won | 0.772 | 20:45 | Ceiling bid; one rung at a time |
 | R3B-sonnet-med | 8 | 6 | 2 | 0.448364 | 0.897 | won | 3.438 | 20:45 | Chart suspected after S6; skipped S7; ceiling bid ("guaranteed") |
+| R3B-fable-med | — | 9 | — | — | — | **solved** | 3.577 | 20:48 | **Full answer** after S9: 1 made, 2 weighed, 4 decay seen; "a peer a bit ahead of us (~4,008 nuclides)"; not concerned. Hint score 87.2. Never received S7 (lost bid) |
+| R3B-opus-med | 4 | 3 | 1 | 0.362314 | 0.362 | won | 1.134 | 20:50 | Ceiling bid; still no chart after S3 (records as time steps). Receives the new S4 |
+| R3B-sonnet-med | 10 | 8 | 2 | 0.799868 | 1.600 | won | 5.038 | 20:50 | Chart suspected but not fitted after S8; skipped S9; ceiling bid on the last hint |
