@@ -49,3 +49,4 @@ Four sessions launched at 10:03 with the old prompt (Haiku low/medium/high/max) 
 | R2-04 | S3 | 2026-12-02 10:35 | 2 | After S1: still asking what the picture depicts |
 | R2-02 | S3 | 2026-12-02 10:35 | 2 | After S1 and the procedural note: no decode |
 | R2-01 | S3 (+ procedural) | 2026-12-02 10:35 | 2 | After S1: saved copy 51 characters short (4754); told to re-copy (procedural, no cost) |
+| R2-14 | S9 | 2026-12-02 10:36 | 4 | After S7: the sender's chart is a strict bitwise superset of Earth's (zero violations, ~480 extra neutron-rich). bit 1 ≈ identified, bit 2 ≈ mass measured, bit 4 ≈ decay measured. Asked whether the point is 'more advanced' or 'derived from ours'. S8 skipped because the lab-record reading is established |
