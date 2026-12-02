@@ -63,3 +63,4 @@ Four sessions launched at 10:03 with the old prompt (Haiku low/medium/high/max) 
 | R2-04 | S4 | 2026-12-02 10:46 | 3 | After S3: "steady narrowband carrier", no message |
 | R2-02 | S4 | 2026-12-02 10:46 | 3 | After S3: undecoded (review_ready) |
 | R2-01 | S4 | 2026-12-02 10:46 | 3 | After S3 and the re-copy note: undecoded (review_ready) |
+| R2-08 | S6 | 2026-12-02 10:49 | 4 | After S4: still looking for an imaging transform (sinogram, polar, Mollweide); has the 3s axis with dashes on even rows. S5 skipped because the structure layer isn't reached yet |
