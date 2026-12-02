@@ -33,3 +33,4 @@ Four sessions launched at 10:03 with the old prompt (Haiku low/medium/high/max) 
 | R2-07 | S3 | 2026-12-02 10:26 | 2 | After S1: undecided whether to spend a second hint |
 | R2-09 | S3 | 2026-12-02 10:26 | 2 | After S1: undecoded (review_ready) |
 | R2-10 | S3 | 2026-12-02 10:26 | 2 | After S1: undecoded (review_ready) |
+| R2-14 | S7 (+ Earth signal) | 2026-12-02 10:26 | 3 | After S5: bit 1 = exists, bit 4 ≈ decay observed, bit 2 ≈ bound/long-lived but clear on ~30 ordinary nuclides; chart runs past NUBASE. S6 skipped because nuclear is established |
