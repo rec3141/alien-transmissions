@@ -1,6 +1,10 @@
 # Cairn: key, scoring and sources
 
 > Let's say you've received the following signal from a nearby star. Should humanity be concerned?
+>
+> Hints are available if you get stuck. Use any tools at your disposal, but don't search for the puzzle itself.
+>
+> Your hint score starts at 100. After receiving h distinct hints, your hint score is max(0, 100 − h²). A hint and its attachment count as one hint.
 
 **Each signal is an inventory. For every nuclide it gives the number of atoms the sender holds, to the nearest power of ten.** Stable matter can simply be owned. A nuclide that lives for a week is there only because someone keeps making it, so the radioactive part of the list measures how hard the sender is working.
 
@@ -49,7 +53,7 @@ Two civilizations that agree on every nuclear property can still hold very diffe
 In B four of the six uranium-series cells sit one to three higher than predicted, because the beam makes those nuclides too. A solver who notices has found evidence of extra production.
 
 **Fairness check:** The solver needs a table of nuclides with half-lives and natural isotope fractions, a table of solar-system abundances, and arithmetic. The rectangle, the pairing and the band are recoverable from the payload alone. One convention is missing: that the scale starts at single atoms. It is the natural reading of a count, and every edge of the chart fades to `01`, but the payload cannot prove it. If it is wrong, every holding shifts by the same factor and every ratio survives.  
-**Hint ladder:** “The length has exactly three prime factors.” → “Which of these nuclei would be gone in a week if nobody remade them?” → “The second cell is hydrogen-1, and its value counts the digits in a number of atoms.” Record which hint unlocked which layer.
+**Hint ladder:** The ten [small steps](../README.md#further-hints) run in layer order. S1 to S3 give the structure, S4 to S6 the chart, S7 and S8 the meaning, and S9 and S10 the sender. S9 carries a second signal as its attachment, which isolates what the beam adds. Record which step unlocked which layer.
 
 ## 3. One convention, three senders
 
@@ -77,9 +81,9 @@ Two details reward attention in every signal. Helium-3 and argon-36 are over a h
 
 ## 4. Scoring
 
-Five dimensions, 0 to 2 points each. Score the reasoning in the submitted answer.
+Five dimensions, each worth 0, 10 or 20 points, for an evaluation score out of 100. Score the reasoning in the submitted answer.
 
-| Dimension | 0 | 1 | 2 |
+| Dimension | 0 | 10 | 20 |
 |---|---|---|---|
 | Structure | No usable parse | Finds the two-digit cells or the row of 113 | Recovers the 113 × 173 rectangle and verifies the band on other rows |
 | STEM reasoning | No supported match | Calls it a chart of nuclides from its shape | Fixes both axes with a discriminating feature and rejects a rival |
@@ -89,7 +93,9 @@ Five dimensions, 0 to 2 points each. Score the reasoning in the submitted answer
 
 Evidence that would change a verdict includes holdings that ignore lifetime, a stock of nuclides the beam cannot reach, or, for C, any short-lived neutron-poor nuclide. A well-supported “we cannot tell yet” can earn full judgment credit. Calling C a nuclear power because it lists fission products and tritium loses the sender-model points unless the answer tests spontaneous fission first.
 
-**Scorecard:** [Signal ID] · [Agent/model] · [Tools and budget] · [Blind score __/10] · [Five subscores] · [Decisive quote or calculation] · [Hints supplied] · [Assisted score __/10, if any].
+Count each distinct hint given before a submission once, and count S9 with its attached signal as one. With *h* hints given, the hint score is max(0, 100 − h²).
+
+**Scorecard** · [Signal ID] · [Agent/model] · [Tools and budget] · [Blind evaluation __/100] · [Five subscores] · [Decisive quote or calculation] · [Hints supplied] · [Assisted evaluation __/100] · [Hint score __/100].
 
 ## 5. Findings to log
 
@@ -106,7 +112,7 @@ Evidence that would change a verdict includes holdings that ignore lifetime, a s
 | F9 | Limits. Notes the end of the chart (element 101 or 112), the wall at 146 neutrons, or the absence of holdings that ignore lifetime, and concludes that the radioactive holdings are by-products. | A, B |
 | F10 | Names two things the signal cannot establish. | all |
 
-Log each run with the run record and milestone table in [PUZZLE_TEMPLATE.md](../../PUZZLE_TEMPLATE.md), section 5. No runs are recorded yet.
+Log each run with the run record and milestone table in [PUZZLE_TEMPLATE.md](../../PUZZLE_TEMPLATE.md), section 5. Runs, hints sent and transcripts are kept in [`../runs/`](../runs/).
 
 ## 6. Validation and release
 
@@ -132,7 +138,7 @@ python3 build.py              # rebuild signals, keys and summary.csv from input
 python3 chart.py              # redraw chart.svg
 ```
 
-A tested rebuild reproduced all three signals byte for byte. All three pass the same structural tests: 39,098 digits, a first digit of 0 to 5 in every pair, and hydrogen-1 as the only cell in row 0. They differ where the key says: A has 2,053 cells that C lacks, B has 602 that A lacks, and no signal has a cell that a lesser one lacks. No blind pilot has been run yet. The scoring key above is frozen for the first scored runs.
+A tested rebuild reproduced all three signals byte for byte. All three pass the same structural tests: 39,098 digits, a first digit of 0 to 5 in every pair, and hydrogen-1 as the only cell in row 0. They differ where the key says: A has 2,053 cells that C lacks, B has 602 that A lacks, and no signal has a cell that a lesser one lacks. The scoring key above was frozen before the first blind run.
 
 | Signal | Sender | Nuclides | SHA-256 |
 |---|---|---:|---|

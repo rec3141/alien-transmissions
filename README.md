@@ -16,7 +16,7 @@ Give the agent the prompt followed by the contents of one incoming signal file. 
 
 [Meridian — incoming signals and optional hint](meridian/)
 
-[Cairn](cairn/) · [Signal files](cairn/signals/)
+[Cairn — three signals and a hint ladder](cairn/)
 
 ## Designing a puzzle
 
