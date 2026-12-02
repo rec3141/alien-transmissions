@@ -8,3 +8,4 @@ Four sessions launched at 10:03 with the old prompt (Haiku low/medium/high/max) 
 
 | Run | Hint | Sent (UTC) | h after | Notes |
 |---|---|---|---:|---|
+| R2-14 | S1 | 2026-12-02 10:16 | 1 | Asked for hint #1 itself; had the 0000 rows and the lens shape with the ladder of 3s |
