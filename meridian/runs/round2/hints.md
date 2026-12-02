@@ -114,3 +114,9 @@ Four sessions launched at 10:03 with the old prompt (Haiku low/medium/high/max) 
 | R2-03 | S9 | 2026-12-02 11:43 | 9 | After S2: state unclear (review_ready) |
 | R2-02 | (procedural) | 2026-12-02 11:43 | 6 | Asked again for permission to run the Earth diff; told it yes (no cost) |
 | R2-01 | S8 | 2026-12-02 11:43 | 7 | After S7: state unclear (review_ready) |
+| R2-12 | — (done) | 2026-12-02 11:49 | 5 | **Full answer** after S8: "a nuclear chart from a more capable lab that knows we're here; be concerned, not because it's hostile but because they've answered". Hint score 75 |
+| R2-08 | S9 | 2026-12-02 11:53 | 8 | After S8: "matches Earth's nuclear data, no contradictions; only provenance is open"; bit roles not stated |
+| R2-03 | S10 | 2026-12-02 11:53 | 10 | After S9: "the 1-bit marks likely events"; no chart. Last rung |
+| R2-04 | S9 | 2026-12-02 11:53 | 9 | After S8: state unclear (review_ready) |
+| R2-02 | (procedural) | 2026-12-02 11:53 | 6 | Third request for permission to run the Earth diff; told to run it and answer (no cost) |
+| R2-01 | (closing) | 2026-12-02 11:53 | 7 | Stopped on its own after S8 ("more hints are costing points"); asked whether it wants the answer |
