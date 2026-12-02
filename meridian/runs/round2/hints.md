@@ -9,3 +9,12 @@ Four sessions launched at 10:03 with the old prompt (Haiku low/medium/high/max) 
 | Run | Hint | Sent (UTC) | h after | Notes |
 |---|---|---|---:|---|
 | R2-14 | S1 | 2026-12-02 10:16 | 1 | Asked for hint #1 itself; had the 0000 rows and the lens shape with the ladder of 3s |
+| R2-01 | S1 | 2026-12-02 10:18 | 1 | First answer: asked for the grid re-pasted one row per line (undecoded). Told it the full signal was in its prompt |
+| R2-02 | S1 | 2026-12-02 10:18 | 1 | First answer: structured but undecoded; thought the string might be incomplete |
+| R2-03 | S1 | 2026-12-02 10:18 | 1 | First answer: symmetric leaf-like shape, 181 rows |
+| R2-05 | S1 | 2026-12-02 10:18 | 1 | First answer: 182 rows forming a disk image with a drifting tick line |
+| R2-06 | S1 | 2026-12-02 10:18 | 1 | Asked for a hint ("do the rungs or the edges carry the information?") |
+| R2-07 | S1 | 2026-12-02 10:18 | 1 | First answer: leaf with veins, "here is our flora" |
+| R2-09 | S1 | 2026-12-02 10:18 | 1 | First answer: cigar/ʻOumuamua-like object with a spine of 3s; "decode the spine before deciding how worried to be" |
+| R2-10 | S1 | 2026-12-02 10:18 | 1 | First answer: leaf/feather, "a peace symbol" |
+| R2-11 | S1 | 2026-12-02 10:18 | 1 | Asked for a hint on "how to read the seam, or how to split rows" |
