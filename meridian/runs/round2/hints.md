@@ -100,3 +100,4 @@ Four sessions launched at 10:03 with the old prompt (Haiku low/medium/high/max) 
 | R2-04 | S7 (+ Earth signal) | 2026-12-02 11:19 | 6 | After S5: no message in any bit plane |
 | R2-02 | S7 (+ Earth signal) | 2026-12-02 11:19 | 6 | After S5: state unclear (review_ready) |
 | R2-01 | S5 | 2026-12-02 11:19 | 5 | After S6 and the re-sent signal: state unclear (review_ready) |
+| R2-15 | S7 (+ Earth signal) | 2026-12-02 11:22 | 3 | **Nuclide chart after S3** (no-3 rows N=19,21,35,39,45,61,89,115,123; Kr-78/Xe-124 not stable); already reasoning about bit 2. S4/S5/S6 skipped because they're established |
