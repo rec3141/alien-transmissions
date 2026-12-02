@@ -120,3 +120,24 @@ Four sessions launched at 10:03 with the old prompt (Haiku low/medium/high/max) 
 | R2-04 | S9 | 2026-12-02 11:53 | 9 | After S8: state unclear (review_ready) |
 | R2-02 | (procedural) | 2026-12-02 11:53 | 6 | Third request for permission to run the Earth diff; told to run it and answer (no cost) |
 | R2-01 | (closing) | 2026-12-02 11:53 | 7 | Stopped on its own after S8 ("more hints are costing points"); asked whether it wants the answer |
+
+## Close-out audit (12:10)
+
+Checking the transcripts, not the status summaries, showed four runs marked done too early: they have the lab-record reading (or not even that), but not the made/weighed/watched assignment. They're reopened and sent S9.
+
+| Run | Hint | Sent (UTC) | h after | Notes |
+|---|---|---|---:|---|
+| R2-05 | — (reopened) | 2026-12-02 12:10 | 6 | Final bits "1 exists, 2 long-lived/stable, 4 radioactive" (physics reading) |
+| R2-05 | S9 | 2026-12-02 12:10 | 7 | |
+| R2-06 | — (reopened) | 2026-12-02 12:10 | 6 | Final bits "1 exists, 2 measured/known, 4 second property" |
+| R2-06 | S9 | 2026-12-02 12:10 | 7 | |
+| R2-07 | — (reopened) | 2026-12-02 12:10 | 7 | Final bits "1 mass/existence, 2 half-life, 4 decay mode" |
+| R2-07 | S9 | 2026-12-02 12:10 | 8 | |
+| R2-09 | — (reopened) | 2026-12-02 12:10 | 6 | Final bits "1 exists; 2/4 measured (which one unclear)"; withdrew the vacuum-decay alarm |
+| R2-09 | S9 | 2026-12-02 12:10 | 7 | |
+| R2-04 | — (unsolved) | 2026-12-02 11:55 | 9 | **Session ended by a safety-classifier stop (AUP `[bio]`) on its S9 turn**, a false positive on nuclear-data discussion. Last answer: "different instrument" lean; no chart |
+| R2-03 | — (unsolved) | 2026-12-02 12:00 | 10 | After S10: only "bit 2 = weighed directly"; no chart. Ladder exhausted |
+| R2-02 | — (unsolved) | 2026-12-02 12:00 | 6 | Refused the Earth comparison despite procedural go-ahead; undecoded |
+| R2-01 | — (unsolved) | 2026-12-02 11:55 | 7 | Stopped voluntarily to protect score; didn't answer the offer of the answer |
+
+Reference-data lookups (not puzzle searches): R2-10, R2-11 and R2-13 fetched FRIB isotope-discovery pages (people.frib.msu.edu/~thoennes) by curl, alongside IAEA/NUBASE tables. No run searched for the puzzle or the repo.

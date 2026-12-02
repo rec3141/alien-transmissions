@@ -24,6 +24,8 @@ for line in open(P('hints.md')):
     stamp = max(stamp, t.split()[-1])
     if hint.startswith('— (done)'):
         done.add(run); continue
+    if hint.startswith('— (reopened)'):
+        done.discard(run); continue
     if hint.startswith('— (unsolved)'):
         closed[run] = 'unsolved'; continue
     mm = re.match(r'(S\d+)', hint)
