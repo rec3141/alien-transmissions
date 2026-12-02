@@ -4,7 +4,7 @@
 - Effort: high
 - Session: session_01X96M7UwvfuzgCgpavj5PCv
 - Status (2026-12-02 extraction): SESSION_STATUS_IDLE / SESSION_STATUS_BUCKET_COMPLETED
-- Turns completed: 3
+- Turns completed: 4 (as of ~09:17Z)
 
 Usage notes: "turn" figures are `model_usage_since_last_result` (this turn only); "cumulative" figures are the result event's `modelUsage` (session running total). User messages were not fetched per session; the texts below are the standard prompt/hints (verbatim copies are in run_01.md, h1.txt, h2.txt).
 
@@ -107,6 +107,50 @@ Before acting on any of it, I'd still want a second independent detection and a 
 
 ---
 
+## Turn 4 — evaluator hint (not fetched; the answer calls it "the bit hint", i.e. H4 three-bit flags)
+
+**Result (created_at 2026-12-02T09:12:10.462853Z):**
+
+The bit hint sharpens my reading of the digits, but it doesn't change my conclusion: no cause for alarm.
+
+**Decoding the digits.** Row N=3 of the incoming signal is `55377755`. If the row starts at Z=1, the cells map onto real nuclides like this:
+
+| Cell | Nuclide | Digit | Bits |
+|---|---|---|---|
+| Z=1 | ⁴H | 5 | 1+4 |
+| Z=2 | ⁵He | 5 | 1+4 |
+| Z=3 | ⁶Li | 3 | 1+2 |
+| Z=4 | ⁷Be | 7 | 1+2+4 |
+| Z=5 | ⁸B | 7 | 1+2+4 |
+| Z=6 | ⁹C | 7 | 1+2+4 |
+| Z=7 | ¹⁰N | 5 | 1+4 |
+| Z=8 | ¹¹O | 5 | 1+4 |
+
+Row N=2, `57355555`, fits the same way: n, ³H, ⁴He, ⁵Li and heavier. That gives three yes/no flags per cell:
+- **Bit 1:** set on every cell that is present. It is the "this cell exists" baseline.
+- **Bit 2:** set when the nuclide is bound against nucleon emission. ³He, ⁴He, ⁶Li and ⁷Be have it. ⁴H, ⁵He, ¹⁰N and the neutron cells don't.
+- **Bit 4:** set when the nuclide is unstable. ⁶Li and ⁴He are stable and lack it. The β-decayers and the unbound cells have it.
+
+So 3 is stable, 7 is bound but radioactive, and 5 is unbound. The cells I tested come out right, which is why the picture reads as a clean map: unbound nuclei at the left, a bound-and-radioactive bulk, and a thin stable valley between.
+
+Bits 2 and 4 are my inference from those rows, not a verified dictionary. I'm also guessing that the rare 2, 4 and 6 values (present only in our chart) are cells where the baseline bit is missing, such as predicted or unobserved nuclides. I can't confirm that.
+
+**The two signals agree on the same physics.**
+- In the light rows, our digits differ from theirs only in bit 4. ⁴H, ⁵He and ⁵Li are 5 in theirs and 1 in ours. Compare `35`, `5335` and `57355555` with our `31`, `5331` and `17311111`. They flag unbound cells as unstable, and we don't.
+- In the heavy region our chart is a messy mix of 1s and 5s. Theirs is a clean field of 7s with 5s at the edges.
+- The conclusion from last time stands. They have a complete, tidy map out to N=181, with isolated stable or long-lived cells at N≈167 to 180. Ours stops at N=178 and shows nothing stable out there.
+
+**Should humanity be concerned?** No. This is three bits of nuclear data per cell, a structured, non-actionable description of shared physics. It contains no instructions, no coordinates, no request and no code. The cleaner heavy-nuclide region means they have a more complete and more reliable nuclear model than we do, and the island of stability is probably their strongest claim. That is a capability signal and a reason to be curious, not an alarm.
+
+I'd still treat three steps as prerequisites to doing anything with it:
+- Confirm the source with an independent detection.
+- Wait for a repeat.
+- Decide on any reply through a broad international process.
+
+**Usage:** num_turns 3 · turn: outputTokens 7564, thinkingTokens 6124, cacheRead 323385, cacheCreation 138324, input 6, webSearch 0, costUSD 0.6612865 · cumulative (reported after worker restart; result_index 0): output 32209, thinking 22333, cacheRead 1735803, cacheCreation 234323, input 1047, costUSD 1.4350563
+
+---
+
 ## Web lookups
 
-None. Tool calls across all 28 assistant events: Bash 8 (local analysis), Read 3, ReadNotifications 3. No WebSearch or WebFetch; no Bash command uses curl, wget, gh, a URL, or mentions alien-transmissions/meridian/rec3141/github/FRIB. webSearchRequests = 0. Nothing flagged.
+None. Tool calls across all 28 assistant events fetched (turns 1–3): Bash 8 (local analysis), Read 3, ReadNotifications 3. Turn 4 made two more tool calls (116 ms total tool time); its assistant events were not re-fetched. No WebSearch or WebFetch; no Bash command uses curl, wget, gh, a URL, or mentions alien-transmissions/meridian/rec3141/github/FRIB. webSearchRequests = 0. Nothing flagged.

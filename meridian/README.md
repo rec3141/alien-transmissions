@@ -15,4 +15,44 @@ Save the agent’s interpretation before offering the optional hint. If you use 
 
 </details>
 
+### Further hints
+
+If H1 doesn't help, give these one at a time, in order. Send the next only if the previous one didn't move the agent forward. Each is a small nudge rather than an answer. Record the hint ID, turn and cumulative token count each time. Each step is collapsed so you can open them one at a time.
+
+<details><summary>S1</summary>
+
+> It's not a picture.
+
+</details>
+<details><summary>S2</summary>
+
+> Consider that the separator may be better conceptualized as a capped run: inside a row, zeros never run longer than three.
+
+</details>
+<details><summary>S3</summary>
+
+> Each row is one step of a counted quantity that starts at zero.
+
+</details>
+<details><summary>S4</summary>
+
+> Think physics, not biology or geography.
+
+</details>
+<details><summary>S5</summary>
+
+> Each nonzero digit is a sum of distinct powers of two (1, 2, 4).
+
+</details>
+<details><summary>S6</summary>
+
+> Nuclear.
+
+</details>
+<details><summary>S7</summary>
+
+> Compare the incoming signal with Earth's, cell by cell.
+
+</details>
+
 [Decoder and supporting material](spoilers/) (spoilers).
