@@ -5,6 +5,8 @@ Rubric: PUZZLE_TEMPLATE §4, with five dimensions scored 0, 10 or 20 (Structure,
 | Run | Model / effort | Turns (model calls) | Out tok (think) | Blind reading | S | STEM | M | Snd | J | Total | Hints | Hint score |
 |---|---|---:|---:|---|---|---|---|---|---|---:|---:|---:|
 | 01 | fable high | 2 (26) | 130,732 (99,065) | Chart of nuclides holding counts of atoms. A 12-Jupiter body in solar proportions, held in a thermal-neutron flux of 10¹⁰ per cm² per second for 1,500 to 4,000 years, with fast-particle bombardment. "Concerned … because of what it describes" | 20 | 20 | 20 | 20 | 10 | 90 | 0 | 100 |
+| 03 | sonnet high | 1 (31) | 24,745 (16,042) | Two-digit values and the factors 2 × 113 × 173, but it rejects the 113-wide grid as "sheared" and reads a train of about 170 pulses with a period of 113.64. "I can't say yet" | 10 | 0 | 0 | 0 | 10 | 20 | 0 | 100 |
+| 04 | haiku high | 1 (21) | 26,920 (20,970) | A 173 × 113 grid of two-digit cells with one diagonal feature and a bright ridge. Encoding unknown. "I can't say yet" | 20 | 0 | 0 | 0 | 10 | 30 | 0 | 100 |
 
 Run 01 was the blind pilot. The evaluator interrupted its first turn by mistake and asked it to resume; see the [transcript](transcripts/run_01.md).
 
@@ -36,3 +38,11 @@ Every finding below first appears in the submitted answer, at turn 2 and 26 cumu
 - The sender anchor and F6 accept a neutron flux as well as a remaking rate or a beam power.
 - F5 accepts 10⁵³ to 10⁵⁵ atoms. The payload cannot fix the zero of the scale, and a solver who reads a cell as the exponent lands a decade high.
 - Section 3 of the key lists the capture-pair route to the flux.
+
+## Runs 02 to 04
+
+- **Run 02 (opus high)** has not submitted an answer. At 11:36Z it stopped on a question to the user asking for the first hint. Its question says it has the grid, the chart of nuclides, values as log₁₀ of an atom count, a stock of about 10⁵⁴ atoms in solar proportions (1.3 Jupiter masses), depleted ¹⁴⁹Sm, ¹⁵⁵Gd, ¹⁵⁷Gd and ¹¹³Cd, bred plutonium to curium, a superheavy tail and enhanced Li, Be and B, and that it "can't yet tell what it means". That covers F1 to F5. Nothing is scored until it answers. By the ladder its next hint would be S9.
+- **Run 03 (sonnet high)** measured the band's drift of 0.64 cells per row and took it for a period that is not a whole number. It also saw that even and odd rows differ, three high spikes against one, which is the odd–even pattern of stable nuclides. F1 reached; F2 found and then rejected. Next hint: S3.
+- **Run 04 (haiku high)** noticed that "rows 147 onward start a different block, sparse and shifted". That is the wall at 146 neutrons and the tail above uranium. F1 and F2 reached. Next hint: S4.
+
+Both 03 and 04 ended their first answer by asking whether to take a hint. None has been sent.
