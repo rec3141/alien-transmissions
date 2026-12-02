@@ -11,3 +11,4 @@ Launched 20:25 UTC on 2026-12-02. See PROTOCOL.md. "Rung" is the hint the run re
 | R3-opus-med | S2 | 1 | 2026-12-02 20:35 | 2 | — | Went one rung at a time |
 | R3-sonnet-med | S3 | 0 | 2026-12-02 20:35 | 3 | S1, S2 | Same skip as its BDM twin |
 | R3-haiku-med | S2 | 1 | 2026-12-02 20:35 | 2 | — | Asked ~20 s after receiving S1, before any visible work on it |
+| R3-opus-med | S3 | 2 | 2026-12-02 20:35 | 3 | — | Asked ~40 s after S2 |
