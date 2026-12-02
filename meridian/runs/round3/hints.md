@@ -16,3 +16,4 @@ Launched 20:25 UTC on 2026-12-02. See PROTOCOL.md. "Rung" is the hint the run re
 | R3-opus-med | (offer) | 3 | 2026-12-02 20:41 | 3 | — | **Nuclide chart after S3** (rows = N, IAEA alignment, double-beta detail); reads digits as physics; verdict "no". Offered higher rungs once |
 | R3-haiku-med | (decline to choose) | 3 | 2026-12-02 20:41 | 3 | — | Asked "do you want me to request S4?"; told it the choice is its own |
 | R3-sonnet-med | — (stopped) | 3 | 2026-12-02 20:36 | 3 | S1, S2 | Stopped after S3: "a body measurement, probably not a concern"; unsolved |
+| R3-haiku-med | S4 (new) | 3 | 2026-12-02 20:39 | 4 | — | First run to receive the new testable S4 |
