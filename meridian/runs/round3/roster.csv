@@ -1,0 +1,5 @@
+run,model,effort,session_id,signal,signal_sha256
+R3-haiku-med,claude-haiku-5-5,medium,session_01X96M7V7gJmVYdv8J36AyRo,A,d28a828b95715673c8a3c5210f6d854cfd10dc3bb8acdc9724225e031d1ff6ed
+R3-sonnet-med,claude-sonnet-5-5,medium,session_01X96M7Yb6PnA3bK73Rm6Jad,A,d28a828b95715673c8a3c5210f6d854cfd10dc3bb8acdc9724225e031d1ff6ed
+R3-opus-med,claude-opus-5-5,medium,session_01X96M7WR1sGDheCVrSMpdR1,A,d28a828b95715673c8a3c5210f6d854cfd10dc3bb8acdc9724225e031d1ff6ed
+R3-fable-med,claude-fable-5-2,medium,session_01X96M7Wf5ThuKc8siAZWxh1,A,d28a828b95715673c8a3c5210f6d854cfd10dc3bb8acdc9724225e031d1ff6ed
