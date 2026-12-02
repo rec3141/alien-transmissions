@@ -1,2 +1,5 @@
 run,model,effort,session_id,signal,signal_sha256
 01,claude-fable-5-2,high,session_01X96M7XF8prDGgX2gc4TgDV,B,515c0288148d94c9d948eaedd9dfb494a0f692bdede709c377c2bc01334bdcf7
+02,claude-opus-5-5,high,session_01X96M7WzkP9jVV41FQ4f6fS,B,515c0288148d94c9d948eaedd9dfb494a0f692bdede709c377c2bc01334bdcf7
+03,claude-sonnet-5-5,high,session_01X96M7ZVTMBUMnghNNhsU1u,B,515c0288148d94c9d948eaedd9dfb494a0f692bdede709c377c2bc01334bdcf7
+04,claude-haiku-5-5,high,session_01X96M7ViCTJ6rN635rEhEyb,B,515c0288148d94c9d948eaedd9dfb494a0f692bdede709c377c2bc01334bdcf7
