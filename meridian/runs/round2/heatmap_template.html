@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Meridian signal A: hints given per run</title>
+<style>
+.viz-root{--surface-1:#fff;--surface-2:#f4f4f4;--text-primary:#191919;--text-secondary:#666;--grid:#e3e3e3;
+ --o1:#84b9f3;--o2:#519ced;--o3:#257de0;--o4:#1b64be;--o5:#0f4a96;--on1:#191919;--on2:#191919;--on3:#fff;--on4:#fff;--on5:#fff;--good:#0aac23}
+@media (prefers-color-scheme:dark){:root:where(:not([data-theme="light"])) .viz-root{color-scheme:dark;--surface-1:#191919;--surface-2:#222;--text-primary:#efefef;--text-secondary:#9c9c9c;--grid:#333;
+ --o1:#2370cd;--o2:#338ced;--o3:#6aabf1;--o4:#9dc8f7;--o5:#cce3fd;--on1:#fff;--on2:#191919;--on3:#191919;--on4:#191919;--on5:#191919}}
+:root[data-theme="dark"] .viz-root{color-scheme:dark;--surface-1:#191919;--surface-2:#222;--text-primary:#efefef;--text-secondary:#9c9c9c;--grid:#333;
+ --o1:#2370cd;--o2:#338ced;--o3:#6aabf1;--o4:#9dc8f7;--o5:#cce3fd;--on1:#fff;--on2:#191919;--on3:#191919;--on4:#191919;--on5:#191919}
+body{margin:0}
+.viz-root{background:var(--surface-1);color:var(--text-primary);font:14px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif;padding:24px;min-height:100vh;box-sizing:border-box}
+h1{font-size:18px;margin:0 0 4px;font-weight:600}
+.sub{color:var(--text-secondary);margin:0 0 16px;max-width:760px}
+.legend{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin:0 0 14px;color:var(--text-secondary);font-size:12px}
+.legend .sw{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-3px;margin-right:4px}
+table{border-collapse:separate;border-spacing:2px}
+th{font-weight:500;color:var(--text-secondary);font-size:12px;padding:2px 6px}
+th.row{text-align:left;white-space:nowrap;color:var(--text-primary);font-weight:400}
+th.row .m{color:var(--text-secondary)}
+td.c{width:44px;height:30px;border-radius:4px;text-align:center;font-size:12px;font-variant-numeric:tabular-nums;background:var(--surface-2);cursor:default;position:relative}
+td.c:hover{outline:2px solid var(--text-primary);outline-offset:-2px}
+td.h,td.s{padding:0 8px;font-variant-numeric:tabular-nums;white-space:nowrap}
+td.h{text-align:right}
+.ok{color:var(--text-primary)} .ok::before{content:"✓ ";color:var(--good);font-weight:700}
+.prog{color:var(--text-secondary)} .prog::before{content:"… "} .part{color:var(--text-primary)} .part::before{content:"◑ ";color:var(--text-secondary)} .uns{color:var(--text-secondary)} .uns::before{content:"✗ "}
+td.r1{width:58px;height:30px;border-radius:4px;text-align:center;font-size:12px;font-variant-numeric:tabular-nums;border:1px dashed var(--grid);color:var(--text-secondary)} td.r1.hit{border:1px solid var(--good);color:var(--text-primary);font-weight:600} td.gap{width:10px}
+tr.grp th{text-align:left;font-size:12px;font-weight:600;color:var(--text-secondary);padding:14px 6px 4px;text-transform:uppercase;letter-spacing:.04em}
+tr.sep th,tr.sep td{border-top:1px solid var(--grid)}
+#tip{position:fixed;pointer-events:none;background:var(--text-primary);color:var(--surface-1);padding:8px 10px;border-radius:6px;font-size:12px;max-width:320px;display:none;z-index:9;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+details{margin-top:20px;color:var(--text-secondary)} details table{border-spacing:0} details td,details th{padding:3px 8px;text-align:left;border-bottom:1px solid var(--grid);font-size:12px}
+</style></head>
+<body><div class="viz-root">
+<h1>Meridian signal A: which hints each run needed, and in what order</h1>
+<p class="sub">Same signal, prompt and S1–S10 ladder (revision c5a1fe8) for every run. Claude runs are round 2 from this session (log through __STAMP__ UTC). GPT runs come from the Codex ledgers on <code>main</code>. The number in each cell is the order a hint was given, and darker cells came later. Blank means the hint was skipped (its clue was already established) or not reached. F1 is a supplementary coordinate hint used once. Procedural notes are excluded. <b>R1 blind</b> is the same Claude configuration's unhinted one-shot score in round 1 (10-point rubric, before the hint-score prompt); a green border means it found the nuclide chart blind. Round-1 hints aren't shown because that round used a different ladder.</p>
+<div class="legend"><span>Order given:</span>
+<span><i class="sw" style="background:var(--o1)"></i>1st</span><span><i class="sw" style="background:var(--o2)"></i>2nd</span><span><i class="sw" style="background:var(--o3)"></i>3rd</span><span><i class="sw" style="background:var(--o4)"></i>4th</span><span><i class="sw" style="background:var(--o5)"></i>5th or later</span>
+<span><i class="sw" style="background:var(--surface-2);outline:1px solid var(--grid)"></i>not given</span></div>
+<table id="t"></table>
+<details><summary>Table view</summary><table id="tv"></table></details>
+<div id="tip"></div>
+</div>
+<script>
+const DATA=__DATA__;
+const HINTS=["S1","S2","S3","S4","S5","S6","S7","S8","S9","S10","F1"];
+const LABEL={S1:"Read the rows as data records",S2:"Within each row, no run of zeros exceeds three",S3:"Count rows from zero; each row advances the same quantity by one",S4:"Think physics",S5:"Split each nonzero digit into its 1, 2, and 4 bits",S6:"Think nuclear physics",S7:"Earth's signal + compare cell by cell",S8:"What could two labs record differently for the same nucleus?",S9:"Which bit marks making, weighing, or observing decay?",S10:"Bh-262 = 5, Rf-257 = 7: which bit differs?",F1:"Supplementary coordinate anchor"};
+const ord=n=>n+(["th","st","nd","rd"][(n%100>10&&n%100<14)?0:(n%10<4?n%10:0)]);
+const t=document.getElementById('t'),tip=document.getElementById('tip');
+const esc=s=>s.replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;');
+let h='', grp=null, prev=null;
+const hdr=g=>'<tr><th></th><th>'+(g==='Claude'?'R1 blind':'')+'</th><th></th>'+HINTS.map(x=>`<th>${x}</th>`).join('')+'<th>Hints</th><th>Score</th><th style="text-align:left">Status</th></tr>';
+for(const r of DATA){
+  if(r.group!==grp){grp=r.group;prev=null;h+=`<tr class="grp"><th colspan="${HINTS.length+6}">${r.group}</th></tr>`+hdr(r.group);}
+  const sep=prev&&prev!==r.label?' class="sep"':''; prev=r.label;
+  h+=`<tr${sep}><th class="row">${r.label} <span class="m">${r.effort}</span></th>`;
+  if(r.r1){h+=`<td class="r1${r.r1.chart?' hit':''}" data-tip="${esc(r.label+' '+r.effort+', round 1, no hints\nBlind score '+r.r1.score+'/10\n'+r.r1.reading)}">${r.r1.score}/10</td>`}else{h+='<td></td>'}
+  h+='<td class="gap"></td>';
+  for(const x of HINTS){
+    const i=r.seq.findIndex(s=>s.hint===x);
+    if(i<0){h+=`<td class="c" data-tip="${esc(r.run+' · '+x+': not given')}"></td>`;continue}
+    const b=Math.min(i+1,5), s=r.seq[i];
+    const tx=`${r.run}\n${x} given ${ord(i+1)} (${s.when})\n“${LABEL[x]}”\n${r.group.startsWith('GPT')?'Finding at this step':'State before'}: ${s.note}`;
+    h+=`<td class="c" style="background:var(--o${b});color:var(--on${b})" data-tip="${esc(tx)}">${i+1}</td>`;
+  }
+  const n=r.seq.length, cls={solved:'ok',partial:'part',unsolved:'uns','in progress':'prog'}[r.status];
+  h+=`<td class="h">${n}</td><td class="h">${Math.max(0,100-n*n)}</td><td class="s"><span class="${cls}">${r.status}${r.statusNote?' ('+r.statusNote+')':''}</span></td></tr>`;
+}
+t.innerHTML=h;
+document.getElementById('tv').innerHTML='<tr><th>Run</th><th>Group</th><th>R1 blind</th><th>Hints in order</th><th>h</th><th>Status</th></tr>'+DATA.map(r=>`<tr><td>${r.run}</td><td>${r.group}</td><td>${r.r1?r.r1.score+'/10':'—'}</td><td>${r.seq.map(s=>s.hint).join(' → ')||'—'}</td><td>${r.seq.length}</td><td>${r.status}</td></tr>`).join('');
+t.addEventListener('mousemove',e=>{const c=e.target.closest('td[data-tip]');if(!c){tip.style.display='none';return}
+ tip.textContent=c.dataset.tip;tip.style.whiteSpace='pre-line';tip.style.display='block';
+ const x=Math.min(e.clientX+14,innerWidth-tip.offsetWidth-8),y=Math.min(e.clientY+14,innerHeight-tip.offsetHeight-8);tip.style.left=x+'px';tip.style.top=y+'px'});
+t.addEventListener('mouseleave',()=>tip.style.display='none');
+</script></body></html>
