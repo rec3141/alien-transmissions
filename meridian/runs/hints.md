@@ -99,3 +99,16 @@ Reached the full answer, with no more hints: 09 (after S8, original wording), 10
 | 08 | S3 | 2026-12-02 ~09:40 | Still a "lens image" after S1 and S2 |
 | 11 | S4 | 2026-12-02 ~09:40 | Sunlight log of a tilted planet; skips S3, which could reinforce the days reading |
 | 12 | S1 | 2026-12-02 ~09:40 | After H1, "a black leaf built from Earth's leaf" |
+
+## Round 5 (~09:52)
+
+Reached the full answer: 05, 06 and 07 (after S9).
+
+| Run | Hint | Sent (UTC) | Notes |
+|---|---|---|---|
+| 01 | S8 (new wording) | 2026-12-02 ~09:52 | After S5, a "three-layer table"; decomposes the bits but never checks the chart |
+| 02 | S9 | 2026-12-02 ~09:52 | After S8, an "ordered chart", undecoded |
+| 04 | S4 | 2026-12-02 ~09:52 | After S3, structure it can't decode; 34 rows match Earth's |
+| 08 | S4 | 2026-12-02 ~09:52 | After S3, an "image or time series" |
+| 11 | S6 | 2026-12-02 ~09:52 | After S4, still a sunlight log; skips S5 because the structure layer isn't reached yet |
+| 12 | S2 | 2026-12-02 ~09:52 | After S1, switched to a "daily sunlight log, maybe our echo" |
