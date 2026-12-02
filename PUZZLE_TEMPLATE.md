@@ -59,7 +59,24 @@ A well-supported “we cannot tell yet” can earn full judgment credit. Award c
 
 **Scorecard:** [Signal ID] · [Agent/model] · [Tools and budget] · [Blind score __/10] · [Five subscores] · [Decisive quote or calculation] · [Hints supplied] · [Assisted score __/10, if any].
 
-## 5. Validate and release
+## 5. Measure turns and tokens to each finding
+
+**Run record:** [Run ID and signal checksum] · [Provider and exact model ID/snapshot] · [Thinking effort as configured, e.g. high, auto, or undisclosed] · [Agent/harness and tools] · [Turn and token budgets] · [Usage source: API, harness, UI, or unavailable]. Record configuration changes or model handoffs at the call where they occur. A thinking-effort setting and a measured reasoning-token count are separate fields.
+
+Before the run, give each scorable finding a short ID and an observable acceptance test. For example, “F2: correctly predicts the field order on a held-out record.” Start the counters with the model call that receives the puzzle. One **turn** begins with a user message and includes the assistant’s work until the next user message or the end of the run. The initial prompt starts turn 1. Tool calls, retries and subagent calls consume resources within that turn. Track **model calls** separately so a long autonomous run remains visible even when it takes one conversational turn.
+
+| Finding ID and test | First supported evidence (quote, calculation or artifact) | Blind or hint ID | Turn | Cumulative model calls | Cumulative input tokens | Cumulative output tokens | Cumulative total tokens | Reasoning tokens, if reported |
+|---|---|---|---:|---:|---:|---:|---:|---:|
+| [F1 …] | [Transcript or artifact locator] | [Blind] | […] | […] | […] | […] | […] | […] |
+| [F2 …] | [Locator or “unreached”] | […] | […] | […] | […] | […] | […] | […] |
+| **Run end** | [Completion or budget stop] | […] | […] | […] | […] | […] | […] | […] |
+
+- Credit a finding at the **first observable point where the agent meets its test**. An unsupported guess can be logged as a hypothesis. If the agent later retracts a finding, preserve its first-hit record and mark the retraction; the quality rubric scores the submitted answer. A hint that supplies the answer earns no blind discovery credit.
+- Sum provider-reported usage from the start through the call that establishes the finding, including repeated input context and all metered tool-loop or delegated model calls. Use the provider’s total-token field or its documented input/output accounting. Record cached input and reasoning tokens as breakdowns where available, avoiding double-counting. Note any unmetered calls or incomplete coverage.
+- Use the finest **observed** boundary. If two findings appear in one response and usage is reported per call, they share the same end-of-call count. If only run totals are available, enter them on the run-end row and mark milestone token counts unavailable. Use “unreached” for an unsolved milestone and retain the budget consumed. A hidden thinking trace is unnecessary.
+- Continue the same counters after hints and record the turn each hint arrived. Report the 10-point quality score alongside the milestone log. For repeated runs, report the fraction reaching each finding blind as well as median tokens and turns among those that reached it. That keeps a quick failure from looking efficient.
+
+## 6. Validate and release
 
 - Check the science independently. Record source versions, units, uncertainty, simulation parameters and any deliberately fictional assumptions.
 - Decode each final payload with the reference decoder. Save a checksum and one worked example. Confirm that each variant passes the shared structural tests and differs where its key says it does.
