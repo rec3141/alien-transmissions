@@ -11,3 +11,7 @@ Give the agent the prompt followed by the contents of one signal file. For a bli
 ## Puzzles
 
 [Meridian](meridian/) · [Signal files](meridian/signals/)
+
+## Designing a puzzle
+
+Use the [authoring and scoring template](PUZZLE_TEMPLATE.md) to design a layered STEM signal, vary the sender, and score blind and assisted runs.
