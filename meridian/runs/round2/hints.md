@@ -19,3 +19,4 @@ Four sessions launched at 10:03 with the old prompt (Haiku low/medium/high/max) 
 | R2-10 | S1 | 2026-12-02 10:18 | 1 | First answer: leaf/feather, "a peace symbol" |
 | R2-11 | S1 | 2026-12-02 10:18 | 1 | Asked for a hint on "how to read the seam, or how to split rows" |
 | R2-11 | S3 | 2026-12-02 10:18 | 2 | Asked for hint 2. Has 182 records split on 0000, each a profile around a dip of 3s; torn between a stellar scan over time and an eclipse light curve. S2 skipped because the separator is established |
+| R2-11 | S5 | 2026-12-02 10:20 | 3 | Nuclide chart after S3 (row = N). Reads the digits as physics: 3 stable, 7 radioactive, 5 unbound; N=180 "island of stability". S4 skipped because physics is established |
