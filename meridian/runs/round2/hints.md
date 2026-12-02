@@ -107,3 +107,4 @@ Four sessions launched at 10:03 with the old prompt (Haiku low/medium/high/max) 
 | R2-03 | S2 | 2026-12-02 11:31 | 8 | After S8: "the same object with different calibration" (picture). S2 is the only earlier hint not yet given |
 | R2-02 | (procedural) | 2026-12-02 11:31 | 6 | Asked for the Earth string to be pasted; re-sent it verbatim (no cost) |
 | R2-01 | S7 (+ Earth signal) | 2026-12-02 11:31 | 6 | After S5: state unclear (review_ready) |
+| R2-15 | S9 | 2026-12-02 11:38 | 4 | After S7: Earth's bits are a strict subset of the sender's (zero violations across ~3,500 cells); ~690 extra nuclides; Earth's chart matches present-day knowledge. Bits 2/4 tentatively mass/decay measured. S8 skipped because the lab-record reading is established |
