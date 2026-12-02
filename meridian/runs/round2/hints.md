@@ -64,3 +64,14 @@ Four sessions launched at 10:03 with the old prompt (Haiku low/medium/high/max) 
 | R2-02 | S4 | 2026-12-02 10:46 | 3 | After S3: undecoded (review_ready) |
 | R2-01 | S4 | 2026-12-02 10:46 | 3 | After S3 and the re-copy note: undecoded (review_ready) |
 | R2-08 | S6 | 2026-12-02 10:49 | 4 | After S4: still looking for an imaging transform (sinogram, polar, Mollweide); has the 3s axis with dashes on even rows. S5 skipped because the structure layer isn't reached yet |
+| R2-13 | S8 | 2026-12-02 10:56 | 4 | After S7: "nuclide chart reply", sender ahead; bits not yet read as lab records |
+| R2-10 | S8 | 2026-12-02 10:56 | 5 | After S7: "more capable nuclear civilisation"; bits not yet read as lab records |
+| R2-09 | S7 (+ Earth signal) | 2026-12-02 10:56 | 5 | After S5: undecided (review_ready). S6 skipped because nuclear is established |
+| R2-07 | S5 | 2026-12-02 10:56 | 5 | **Nuclide chart after S6** ("Z-indexed nuclide chart") |
+| R2-06 | S5 | 2026-12-02 10:56 | 5 | **Nuclide chart after S6** ("goes beyond known elements") |
+| R2-05 | S5 | 2026-12-02 10:56 | 5 | **Nuclide chart after S6** ("Z≈126 stability island") |
+| R2-03 | S5 | 2026-12-02 10:56 | 5 | After S6: state unclear (review_ready) |
+| R2-04 | S6 | 2026-12-02 10:56 | 4 | After S4: "carrier drift, a nearby satellite or aircraft" |
+| R2-02 | S6 | 2026-12-02 10:56 | 4 | After S4: undecoded (review_ready) |
+| R2-01 | S6 | 2026-12-02 10:56 | 4 | After S4: undecoded (review_ready) |
+| R2-15 | (procedural) | 2026-12-02 10:56 | 0 | No answer after ~45 min; it was matching the outline against emoji glyphs (best fit 🖌, across vendor sets). Interrupted and asked for its current best answer, to be saved as blind |
