@@ -1,0 +1,9 @@
+run,status,output_tokens,cost_usd
+R3-haiku-med,completed,14767,0.35789966
+R3-sonnet-med,completed,12398,1.0016885
+R3-opus-med,completed,24148,3.92787124
+R3-fable-med,completed,85729,7.05033076
+R3B-haiku-med,blocked,8176,0.19899849
+R3B-sonnet-med,blocked,20652,2.3536263
+R3B-opus-med,completed,29153,6.73785614
+R3B-fable-med,completed,39275,3.83465446
