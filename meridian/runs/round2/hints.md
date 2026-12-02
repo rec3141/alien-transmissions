@@ -35,3 +35,4 @@ Four sessions launched at 10:03 with the old prompt (Haiku low/medium/high/max) 
 | R2-10 | S3 | 2026-12-02 10:26 | 2 | After S1: undecoded (review_ready) |
 | R2-14 | S7 (+ Earth signal) | 2026-12-02 10:26 | 3 | After S5: bit 1 = exists, bit 4 ≈ decay observed, bit 2 ≈ bound/long-lived but clear on ~30 ordinary nuclides; chart runs past NUBASE. S6 skipped because nuclear is established |
 | R2-11 | S8 | 2026-12-02 10:27 | 5 | After S7: compared with Earth. Bit 1 = identified (~99% match with IAEA); bit 4 off on stable nuclides plus ~200 short-lived ones; bit 2 patchy. Sender has bits 2/4 set where Earth's are off. Asked "natural occurrence, measured mass, or something else?" |
+| R2-08 | S3 | 2026-12-02 10:30 | 2 | After S1: tested headers, checksums, base-8, chain codes and renders; noticed even/odd rows alternate 333 vs 3 on the axis. S2 skipped because the separator is established |
