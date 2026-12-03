@@ -43,3 +43,5 @@ For a first-contact benchmark, I would give more weight to the observation a sol
 Each cell contains at most two replicates. Signal 17 makes the held-out arithmetic easier than the scientific interpretation, and the solver had no general calculator. The single automated grader can reward phrasing or miss equivalent reasoning. Use the numerical record to find runs worth reading. A difference of ten rubric points in one cell is a reason to inspect the two submissions before drawing a conclusion about a model.
 
 [Per-run scores](scores.csv) · [Unscored assignments](unscored.csv) · [Submission text and grader notes](submissions.jsonl)
+
+The 14 safeguard-stopped sessions reported 325,627 input-plus-output tokens in aggregate. The timed-out session had no end-of-run usage report. These costs sit in the unscored ledger so that a model's cost per completed answer can include failed attempts.

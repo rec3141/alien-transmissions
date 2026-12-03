@@ -1,16 +1,16 @@
-assigned_run,exit_code,status
-fable-high-31-1,1,provider safeguard
-fable-high-31-2,1,provider safeguard
-fable-max-17-1,1,provider safeguard
-fable-max-17-2,124,timeout
-fable-max-31-2,1,provider safeguard
-fable-xhigh-17-1,1,provider safeguard
-fable-xhigh-17-2,1,provider safeguard
-fable-xhigh-31-1,1,provider safeguard
-fable-xhigh-31-2,1,provider safeguard
-opus-max-17-1,1,provider safeguard
-opus-max-31-1,1,provider safeguard
-opus-max-31-2,1,provider safeguard
-opus-medium-31-1,1,provider safeguard
-opus-xhigh-31-1,1,provider safeguard
-opus-xhigh-31-2,1,provider safeguard
+assigned_run,exit_code,status,input_tokens,output_tokens,duration_ms,wall_limit_seconds
+fable-high-31-1,1,provider safeguard,12225,4763,54004,900
+fable-high-31-2,1,provider safeguard,12225,8348,96729,900
+fable-max-17-1,1,provider safeguard,12223,43818,485477,900
+fable-max-17-2,124,timeout,NA,NA,NA,900
+fable-max-31-2,1,provider safeguard,12225,22111,236274,900
+fable-xhigh-17-1,1,provider safeguard,12229,9248,105989,900
+fable-xhigh-17-2,1,provider safeguard,12229,27564,304399,900
+fable-xhigh-31-1,1,provider safeguard,12231,8329,93217,900
+fable-xhigh-31-2,1,provider safeguard,12231,18180,203502,900
+opus-max-17-1,1,provider safeguard,9507,12167,122004,900
+opus-max-31-1,1,provider safeguard,9509,3755,37660,900
+opus-max-31-2,1,provider safeguard,9509,6091,61617,900
+opus-medium-31-1,1,provider safeguard,9511,798,13429,900
+opus-xhigh-31-1,1,provider safeguard,9515,2573,31066,900
+opus-xhigh-31-2,1,provider safeguard,9515,2998,34231,900
