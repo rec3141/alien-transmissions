@@ -1,0 +1,82 @@
+{
+ "long_records": [
+  "Esch5268",
+  "MadJanna",
+  "BclS4531",
+  "HbtSalin",
+  "TtgMarit",
+  "SflAcido"
+ ],
+ "glyph": {
+  "A": "Y",
+  "C": "W",
+  "G": "Z",
+  "U": "X"
+ },
+ "core_segments": [
+  "GGAGGAAGG",
+  "GCCGCGGUAAUAC",
+  "GGAUUAGAUACCC",
+  "CCGCCUGGG",
+  "ACACACCGCCCGUC",
+  "AAGUCGUAACAAGGUA",
+  "UGGAUCACCUC"
+ ],
+ "bacterial_segments": [
+  "GGCGGACGGGUGAGUAA",
+  "CUACGGGAGGCAGCAGU",
+  "CGUGCCAGCAGCCGCGGUAAUACG",
+  "GAAUUGACGGGGGCCCGCACAAGCGGUGGAGC",
+  "GUCGUCAGCUCGUG",
+  "UGUUGGGUUAAGUCCCGCAACGAGCGCAACCC",
+  "GGAAUCGCUAGUAAUCG",
+  "CGGUGAAUACGUUCCCGGGCCUUGUACACACCGCCCGUCAC"
+ ],
+ "signals": {
+  "A": {
+   "sha256": "956ee31de6aaf4fcc86a61eeae4d4023f25017c844f36f1f6c0e499158221f9d",
+   "short_records": [
+    "GGAGGAAGG",
+    "GCCGCGGUAAUAC",
+    "GGAUUAGAUACCC",
+    "CCGCCUGGG",
+    "ACACACCGCCCGUC",
+    "AAGUCGUAACAAGGUA",
+    "UGGAUCACCUC"
+   ]
+  },
+  "B": {
+   "sha256": "685299cf4113c7e139f5d3590cfa9aac2e5756aed0db4db5e5fd49b81847b9e5",
+   "short_records": [
+    "CCUUCCUCC",
+    "GUAUUACCGCGGC",
+    "GGGUAUCUAAUCC",
+    "CCCAGGCGG",
+    "GACGGGCGGUGUGU",
+    "UACCUUGUUACGACUU",
+    "GAGGUGAUCCA"
+   ]
+  },
+  "C": {
+   "sha256": "b7a1a27cbe3a3b64ba728cbaf873269ab267f1a1248083baa7308bf08e2da6e0",
+   "short_records": [
+    "UUACUCACCCGUCCGCC",
+    "ACUGCUGCCUCCCGUAG",
+    "CGUAUUACCGCGGCUGCUGGCACG",
+    "GCUCCACCGCUUGUGCGGGCCCCCGUCAAUUC",
+    "CACGAGCUGACGAC",
+    "GGGUUGCGCUCGUUGCGGGACUUAACCCAACA",
+    "CGAUUACUAGCGAUUCC",
+    "GUGACGGGCGGUGUGUACAAGGCCCGGGAACGUAUUCACCG"
+   ]
+  }
+ },
+ "lengths": {
+  "Esch5268": 1537,
+  "MadJanna": 1478,
+  "BclS4531": 1547,
+  "HbtSalin": 1473,
+  "TtgMarit": 1562,
+  "SflAcido": 1493
+ }
+}
