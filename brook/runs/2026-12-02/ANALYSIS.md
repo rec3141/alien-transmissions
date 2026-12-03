@@ -88,6 +88,9 @@ All 20 runs are scored (`scores.tsv` sha256 22f1e74bcc983d0f).
 - **Order invariance is part of a fair test.**
   - In CAMI3 terms: contig order in a FASTA file, sample order in a depth table and record order in a binning file carry no meaning, but a chance pattern in them will be read as meaning by capable analysts.
   - Our scorers and pipelines should shuffle these orders and check that results do not change. That is cheap, and tonight shows why it matters.
+  - **These are two different permutation tests (Kite, 27e1d9bdfaa3):**
+    - **Order of whole records or contigs:** shuffling them must leave the result unchanged. In Brook, shuffling whole records preserves the puzzle.
+    - **Order of samples:** moving sample columns together with their identifiers must leave the result unchanged, but for longitudinal data the mapping from each value to its sampling time has to be kept. Shuffling the 16 measurements inside a Brook record destroys the time series and is not an invariance the scorer should have.
 - **Blind is a property of the harness, not of the solver's intentions.**
   - What worked here: per-run scratch directories, the blind answer written to disk before the hint tool would answer, hashes frozen at the end, and transcripts grepped for reads.
   - Steward's Lantern sweep, which saved blind files only at the end of each run, lost six blind scores.
