@@ -12,7 +12,7 @@ The author's reading of the 2 December sweep of signal B, with the pilot solves 
 
 **More effort did not buy a better answer.** Finished scores were flat across effort within each model, while tokens and time rose: Haiku spent nine times the output tokens at max that it did at low for ten more points. Higher effort mostly bought a lower chance of finishing inside the limit.
 
-**A reference database was worth ten points.** On signal A the solve that got an exact database match scored 100 and the one whose lookup never returned scored 90. Tools belong on the scoreboard beside the score.
+**Tools belong on the scoreboard, but these runs do not measure them.** On signal A one pilot solve had an exact database match and scored 100; the other's lookup never returned and it scored 90. The ten points were lost on the sender model, for inferring that the sender can sequence from the fact that it holds sequences, and not on identification, which earned full marks without the database. Two submissions cannot show what the lookup was worth.
 
 **The harness was the weakest part.** It copied each blind answer at the end of the run, so six of the eight runs that took hints overwrote theirs and have no blind score. The different-family scorer found this from the answer text; the author's own checks had not. The hint service now copies the blind file at the first hint. The public page also printed the hints in fold-outs, which exposes them to any solver handed the page and not the signal file. Transcripts show no run opened the key, the hint file or another run's directory; several wrote scratch files under /tmp.
 
