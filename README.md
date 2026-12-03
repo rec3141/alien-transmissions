@@ -15,6 +15,7 @@ Give the agent the prompt followed by the contents of one incoming signal file. 
 ## Puzzles
 
 [Meridian — incoming signals and optional hint](meridian/)
+[Vesper — incoming signals](vesper/)
 
 ## Designing a puzzle
 
