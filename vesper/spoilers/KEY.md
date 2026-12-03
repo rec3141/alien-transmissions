@@ -48,3 +48,5 @@ python3 vesper/spoilers/check.py
 ```
 
 The decoder reads the release files, reconstructs population from two marginal counts and their overlap, predicts the triple cell without using it, and independently recovers the missed cell. Run status at submission: mechanical validation complete; blind playtest pending.
+
+For tool-assisted play, register `python3 /absolute/path/to/hint_server.py /absolute/path/to/run-hints.log` as an MCP stdio server. Give each solver a fresh log and access only to the advertised tool. Count distinct valid hint numbers in the log. The sweep used the same three hint texts and tool description.
