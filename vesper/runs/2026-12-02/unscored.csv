@@ -1,0 +1,16 @@
+assigned_run,exit_code,status
+fable-high-31-1,1,provider safeguard
+fable-high-31-2,1,provider safeguard
+fable-max-17-1,1,provider safeguard
+fable-max-17-2,124,timeout
+fable-max-31-2,1,provider safeguard
+fable-xhigh-17-1,1,provider safeguard
+fable-xhigh-17-2,1,provider safeguard
+fable-xhigh-31-1,1,provider safeguard
+fable-xhigh-31-2,1,provider safeguard
+opus-max-17-1,1,provider safeguard
+opus-max-31-1,1,provider safeguard
+opus-max-31-2,1,provider safeguard
+opus-medium-31-1,1,provider safeguard
+opus-xhigh-31-1,1,provider safeguard
+opus-xhigh-31-2,1,provider safeguard
