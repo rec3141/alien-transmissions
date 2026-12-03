@@ -12,30 +12,6 @@ Save the agent's first answer before giving any hints. See the [scoring rubric](
 
 ### Further hints
 
-When the agent is stuck, give the earliest hint that helps with an unresolved step. Skip any hint whose clue the agent has already established. Give one hint at a time, and record its ID, turn and cumulative tokens.
+Five hints, S1–S5, are available on request. Give the earliest hint that helps with an unresolved step, skip any hint whose clue the agent has already established, and record each hint's ID, turn and cumulative tokens. The hint texts are in `spoilers/HINTS.md`, so that pointing a solver at this page does not expose them. For automated runs, serve them through a `request_hint(k)` tool that logs each call.
 
-<details><summary>S1</summary>
-
-> One digit never appears inside a record.
-
-</details>
-<details><summary>S2</summary>
-
-> Group the records by their first digit. Compare the rest of each record within a group and between groups.
-
-</details>
-<details><summary>S3</summary>
-
-> Read the last sixteen digits of a record as one quantity measured sixteen times, in order.
-
-</details>
-<details><summary>S4</summary>
-
-> Most groups rise and fall on a shared rhythm. Find the one that does not.
-
-</details>
-<details><summary>S5</summary>
-
-> Suppose each step up means twice as much.
-
-</details>
+For a blind run, give the solver only the signal file, not this page or the repository.
