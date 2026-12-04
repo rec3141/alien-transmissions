@@ -16,6 +16,8 @@ Give the agent the prompt followed by the contents of one incoming signal file. 
 
 [Meridian — incoming signals and optional hint](meridian/)
 
+[Lantern — three incoming signals and hints](lantern/)
+
 ## Designing a puzzle
 
 Use the [authoring and scoring template](PUZZLE_TEMPLATE.md) to design a layered STEM signal, vary the sender, and score blind and assisted runs.

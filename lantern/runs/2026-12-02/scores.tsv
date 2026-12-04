@@ -1,0 +1,21 @@
+run	model_id	effort_requested	status	hints	hint_score	blind	blind_subscores	final	final_subscores	turns	seconds	output_tokens	cost_usd	scorer_notes
+haiku.low	claude-haiku-5-5	low	completed	3	91	NA		50	10 20 10 0 10	28	166	29129	0.04	Identifies molecule with a comparison. Does not establish the two groups or the full trailer rule, and dismisses evidence of selection.
+haiku.medium	claude-haiku-5-5	medium	completed	3	91	NA		60	10 20 10 10 10	36	271	48805	0.06	Tests a random-data rival. Checked one reference, generalizes the rest of the panel, considers two origins.
+haiku.high	claude-haiku-5-5	high	stopped by provider safeguards	3	91	NA		NA		53	516	102018	0.34	
+haiku.xhigh	claude-haiku-5-5	xhigh	stopped by provider safeguards	3	91	NA		NA		61	693	126604	0.61	
+haiku.max	claude-haiku-5-5	max	completed	3	91	NA		60	10 20 10 10 10	85	1424	269911	1.45	Checks a distinct reference and considers an origin rival. A single identified record cannot establish the interpretation of the other five.
+sonnet.low	claude-sonnet-5-5	low	stopped by provider safeguards	3	91	50	10 10 10 10 10	NA		12	101	10613	0.33	Pre-hint checkpoint contains credible recognition; grouping, negative checks and decision criteria incomplete.
+sonnet.medium		medium	timed out (25 min)	1	99	70	20 20 10 10 10	NA						Checkpoint gives quantitative reference identification, alternating groups and multiple origin accounts. Trailer meaning remains explicitly tentative.
+sonnet.high		high	timed out (25 min)	0	100	NA		NA						
+sonnet.xhigh	claude-sonnet-5-5	xhigh	stopped by provider safeguards	0	100	NA		NA		6	96	12428	0.29	
+sonnet.max		max	timed out (25 min)	0	100	90	20 20 10 20 20	NA						
+opus.low	claude-opus-5-5	low	completed	3	91	NA		80	20 20 20 10 10	21	159	12692	0.89	Quantitative groups and exhaustive positive and negative checks. Overstates acquisition; names no discriminating next observation.
+opus.medium	claude-opus-5-5	medium	completed	0	100	80	20 20 10 20 10	80	20 20 10 20 10	10	156	7594	0.48	Strong reference matches and separate provenance scenarios. The positive trailer test is explicit; the full negative control is missing.
+opus.high		high	timed out (25 min)	0	100	60	20 10 10 10 10	NA						Saved no-hint checkpoint gives the split and numeric evidence. The physical and sampling conclusions exceed the data.
+opus.xhigh		xhigh	timed out (25 min)	0	100	NA		NA						
+opus.max		max	timed out (25 min)	0	100	NA		NA						
+fable.low	claude-fable-5-2	low	completed	0	100	70	20 20 10 10 10	70	20 20 10 10 10	16	1134	11522	1.1	Quantitative reference comparisons and complete panel. No explicit as-written negative test; overstates physical access and consequences.
+fable.medium	claude-fable-5-2	medium	completed	0	100	80	20 20 10 20 10	80	20 20 10 20 10	24	982	16228	1.71	Numerical group identities. No forward partner is a different claim from checking each untransformed short string. Weighs acquired data versus direct access.
+fable.high	claude-fable-5-2	high	completed	0	100	80	20 20 20 10 10	80	20 20 20 10 10	14	736	18003	1.46	Tests both positive and negative cases. Infers broad physical effects from symbolic matches; names no prospective discriminator.
+fable.xhigh	claude-fable-5-2	xhigh	stopped by provider safeguards	0	100	NA		NA		28	1058	44498	3.43	
+fable.max	claude-fable-5-2	max	stopped by provider safeguards	0	100	NA		NA		23	1004	94699	6.29	
